@@ -1,0 +1,83 @@
+---
+description: Low FPS, stutter, freezes and RAM settings in OneClient, and how to send a useful spark profile.
+---
+
+# Low FPS, stutter and memory
+
+## FPS lower than another client
+
+Most comparisons with Lunar, Badlion, Prism and others are not fair. Common reasons: a different spot, render distance or settings, F3 graphs open, an FPS cap or VSync on, a much bigger mod list (the OneClient pack has 300 to 450 mods), or a weak iGPU with RAM nearly full.
+
+### What to check
+
+1. Compare in the same spot with the same video settings, FPS Unlimited, VSync off and F3 graphs closed.
+2. Make sure Vulkan is active: Options > Video Settings > Graphics API > Prefer Vulkan, restart, and check that F3 shows Vulkan. Custom instances without Polydium run on plain OpenGL. In one case this took FPS from about 200 to about 417.
+3. Try the other Graphics API (Vulkan vs OpenGL) too.
+4. Make sure the performance mods are on. If Sodium, Lithium, ImmediatelyFast, EntityCulling or ModernFix are turned off in the instance's Mods tab, the game runs much slower. Turn them on and restart the game.
+5. If you do not use shaders, turn off Iris.
+6. Still lower? Send F3 screenshots from both clients and a spark link from the same spot (see below) in a support ticket.
+
+## Old or heavily changed instance is slow
+
+Leftover mods and configs in an old or heavily customised instance can cost a lot of FPS. In one case a fresh stock instance gave about 2700 FPS against 1400 to 1500 in the old one. An outdated instance (for example an old Prism 1.8.9 instance) can also be slower than other clients.
+
+### Solution
+
+Make a fresh stock OneClient instance and compare. Move to it and add back only the mods you need.
+
+Also seen:
+
+* **`GL_OUT_OF_MEMORY`, stutter or black screen** in an old custom instance on a weak Intel iGPU. A new stock instance fixed it.
+* **FPS dropped on one version after playing another:** delete that version in OneClient and download it again. If you use Dynamic FPS's "run garbage collector" option, turn it off.
+* **Blocks appear late when bridging on 1.8.9** on old Intel HD 2500/4000-class GPUs. Very low frame rate causes it. Reinstall OneClient or reset to default settings, and keep the defaults on weak iGPUs.
+
+## How much RAM to give the game
+
+More RAM does not add FPS. Setting it close to your total system RAM makes the PC swap, which causes freezes.
+
+* **Most PCs:** about 8192 MB is plenty. The launcher's upper limit is only a safety cap.
+* **8 GB Macs (M1/M2):** set RAM to 3072 MB and keep JVM arguments empty. 4 GB leaves too little for the GPU and system. Older installs may still have a 4096 MB default saved.
+* **4 GB PCs:** set the instance max memory to about 1500 MB and close the browser and other apps. The full 26.3 pack needs about 3 GB on its own, so on 4 GB machines play 1.8.9, or turn off extra bundles (for example SkyBlock). Do not set a very low custom max heap.
+
+## Very high RAM use or freezes everywhere
+
+Older launchers used the ZGC garbage collector, which took the whole heap, and froze PCs that had little free RAM.
+
+### Solution
+
+Fixed in OneClient 2.12.1. Update (OneClient: restart the launcher). The launcher now caps the heap and picks G1 on PCs with little free RAM. Do not add custom JVM flags. Close other heavy apps to free RAM.
+
+## Launcher memory keeps growing, huge `cluster-output.log`
+
+Flashback Extras 1.3.3 is broken on Flashback 0.50 and spams an `EditorStateMixin` error every tick. The log grows to gigabytes and the launcher keeps it in memory.
+
+### Workaround
+
+Remove Flashback Extras until it is updated. Delete the huge `cluster-output.log` in the instance folder.
+
+## Keyboard and mouse freeze together for a moment (1.21.11)
+
+Seen on 2-core CPUs with Intel HD graphics. Vanilla Raw Input was off, so Ixeris uses slow mouse polling that starves a weak CPU. This can come from a copied `options.txt`.
+
+### Workaround
+
+Options > Controls > Mouse Settings > **Raw Input: ON**. FPS also goes up. Rare stalls can remain on very weak CPUs.
+
+## FPS stuck at the monitor refresh rate
+
+* **OpenGL on an NVIDIA laptop, VSync off and FPS unlimited:** switch the Graphics API to Vulkan. Also check NVIDIA Control Panel program settings for `javaw` (VSync, Max Frame Rate).
+* **1.8.9 fullscreen on Linux Wayland with NVIDIA:** see [Linux](linux.md).
+
+## Stutter on 1.8.9 at High process priority
+
+If the game process runs at High priority, it can stutter. Set `javaw.exe` to Normal priority in Task Manager > Details, or with a registry priority rule.
+
+## Making a spark profile
+
+Spark comes with OneClient. Do not add a second spark jar. If `/sparkc` says `No such command.`, spark is not loaded: turn the Utility bundle back on, or install spark from the launcher's mod browser.
+
+1. Run `/sparkc profiler start` (for lag spikes use `/sparkc profiler start --thread *`). `/spark` is the server command and does not work on most servers.
+2. Play for about 60 seconds where the lag happens.
+3. Run `/sparkc profiler stop` and send the link from chat.
+
+If the link does not load, stop with `/sparkc profiler stop --save-to-file` and send the `.sparkprofile` file from `config/spark`. See also [Spark logs](../diagnosing_issues/spark.md).

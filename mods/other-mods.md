@@ -1,0 +1,75 @@
+---
+description: Known issues and answers for smaller mods found in Polyfrost packs.
+---
+
+# Other mods
+
+## Gnetum: low FPS on Intel integrated graphics
+
+Gnetum's HUD cache is expensive on low-end integrated GPUs.
+
+### Workaround
+
+Remove or disable Gnetum. A version optimised for integrated GPUs is in progress.
+
+## Gnetum: a huge item texture covers the screen after resizing the hotbar
+
+Gnetum's HUD downscale misdraws after scaling the hotbar in the HUD editor. Seen on Intel integrated graphics.
+
+### Workaround
+
+Turn off downscale in Gnetum settings.
+
+## Gnetum: first-person hand drawn over the hotbar (26.3)
+
+Gnetum HUD draw order bug. A fix is coming in the next Gnetum release (after 4.6.5).
+
+## ForgeCompat: zoom does not work on 1.8.9
+
+### Workaround
+
+Disable ForgeCompat.
+
+## ForgeCompat: Ears does not work
+
+Fixed in ForgeCompat 1.1.7. Update (in Prism, reimport the pack).
+
+## PolyZoom: zoom sensitivity not lowered with Aim Utils (1.8.9)
+
+Aim Utils 1.5 overrides mouse sensitivity, which drops PolyZoom's sensitivity change. A fix is coming in the next PolyZoom release (after 1.0.4). Until then, remove Aim Utils.
+
+## Freelook zooms out instead of switching instantly
+
+**Smooth camera** is on by default. Turn it off in Freelook settings.
+
+## MountOpacity: hide the horse or camel head while riding
+
+Update to MountOpacity 1.2.8 or newer, then turn on **Hide Horse Head** or **Hide Camel Head**. First person only.
+
+## PolyNametag: nametag shows in the inventory preview
+
+Fixed in PolyNametag 1.2.7. Update and remove any test jar.
+
+## BlockHighlight: outline edges wrong or delayed (1.8.9)
+
+Fixed in BlockHighlight 2.95. Update.
+
+## DamageTint: small white or yellow dots on the floor (1.8.9)
+
+Seen on Linux with NVIDIA. Cause unknown.
+
+### Workaround
+
+Turn off DamageTint.
+
+## OverflowParticles: multiplied particles stack in one spot
+
+Fixed in the next OverflowParticles release. Update.
+
+## ChatTweaks: chat cut off at 100 characters on Hypixel (1.8.9)
+
+1.8.9 limits chat to 100 characters. Hypixel accepts 256. **Extended Chat Length** in ChatTweaks (1.8.9, on by default) allows 256 on Hypixel. It is coming in the next ChatTweaks release.
+
+## Better Screens: no fractional or custom GUI scale (1.8.9)
+
+Better Screens **Container GUI Scale** only takes whole numbers, and vanilla 1.8.9 has no custom GUI scale. Vanilla also caps the scale so the screen stays at least 320x240, so windowed mode can drop 4x to 3x. A **Custom GUI Scale** option (fractional, for example 3.5) is coming in the next Better Screens and OneConfig releases.

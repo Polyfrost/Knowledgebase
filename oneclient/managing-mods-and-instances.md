@@ -1,0 +1,131 @@
+---
+description: How to add, update, remove and import mods, modpacks and instances in OneClient, and why some mods come back or turn off.
+---
+
+# Managing mods and instances
+
+## Adding your own mods
+
+Yes, you can add your own mods to any instance.
+
+* Drag the jar onto the launcher window, or use **Add from file** in the instance's Mods tab.
+* To swap a jar by hand: open the instance folder > `mods`, delete the old jar of that mod, add the new one, restart the game.
+* If the pack already ships that mod, turn off or delete the bundled copy first. If your jar is older than the bundled one, the launcher loads the newer bundled jar instead.
+* You can turn off OneClient's mods. To start clean, make a new instance without the OneClient mods and add your own.
+
+Some mods are not in every pack. For example, Litematica is not bundled for 26.3: add Litematica and malilib yourself from the instance's Mods tab. Vitrail is not coming to OneClient; use Iris for shaders.
+
+## Updating mods or picking a version
+
+* **All mods:** Instance Settings > **Check for Updates**. Update each row, or Proceed to update all.
+* **One mod:** right-click the mod > **Check for update**.
+* **A specific version:** right-click the mod > **View in browser** > Versions > Install the version you want. It replaces the installed one.
+
+Mods that come with the pack are updated with the pack. Your configs stay when OneClient updates bundled mods.
+
+## Removing mods
+
+Use the launcher, not the file explorer. The launcher keeps its own list of installed mods and rebuilds the mods folder from that list at every launch.
+
+* Deleting a jar by hand does not remove it. A bundled mod is switched off instead ("...has been switched off. Turn it back on in OneClient to restore it."), and the mod browser still says "Installed".
+* Turning a mod off and on, or deleting the file by hand, keeps it on the list, so it comes back at launch.
+* On OneClient 2.14.1, mods deleted by hand can come back as `.jar.disabled` on every launch.
+
+### Solution
+
+Use the mod's **Delete** / **Remove** action in the launcher, then launch once. If the mod replaced a bundled one (for example a custom PolyPlus jar), the bundled version comes back by itself.
+
+To clear greyed-out "Local file" cards left after deleting jars by hand, delete them from the mod card menu. To bring back a switched-off bundled mod, use the card toggle or the Enable button in the browser.
+
+## Hand-added copies of bundled mods
+
+A hand-added jar of a mod the pack already ships (for example a test build from a developer) causes trouble:
+
+* It can hide the bundled version, so the bundled one never updates and old bugs stay.
+* A bundle update can replace or switch off your copy before launch.
+* A hand-added VanillaHUD can show an update popup every launch.
+
+### Solution
+
+Once a fix is released, delete hand-added copies of bundled mods and restart the launcher. If you still need your copy, add it again after the update. A launcher fix that lets newer bundle versions take over is in progress. For crashes caused by this, see [Game crashes or will not launch](game-wont-launch.md).
+
+## Custom instance has no OneClient features
+
+Symptoms: no OneClient main menu, no Right Shift menu or socials, no performance mods (Slipstream, Ixeris, ModernFix, Gnetum), or no bundle categories in the Mods tab.
+
+The instance does not use OneClient bundles (custom or imported instance).
+
+### Solution
+
+* Instance > Settings > **OneClient Features** > Turn On. Pick the optional bundles on the next launch, then turn on the Performance section in the Mods tab.
+* Or play the stock instance (for example "1.21.11 Fabric") and drag your own mods into it.
+* At minimum, add OneConfig (and PolyPlus for socials) to the instance.
+
+## Launch button greyed out ("syncing")
+
+The launcher syncs the modpack bundles at startup and keeps Launch disabled until it is done. You may also see `No bundles ship for this version yet.`
+
+### Solution
+
+Wait for the sync to finish. Launch turns back on by itself. If it does not, restart the launcher. A server-side cause of long syncs was fixed.
+
+## Importing modpacks and other launchers
+
+* **Modpack file:** download the CurseForge `.zip` or Modrinth `.mrpack`, then New Instance > Modpack > Import a file. Do not copy its mods into an existing instance.
+* **Prism Launcher or Modrinth App:** use **Import instances** and pick the instance.
+* **Share an instance:** open the instance page > Share > save as file. Tick **Include settings** to export settings too. Import that file in the launcher.
+
+### "Invalid URL: relative URL without a base"
+
+Error: `Install failed — Invalid URL: relative URL without a base`
+
+The mod or modpack author turned off third-party downloads on CurseForge, so CurseForge gives the launcher no download link.
+
+* **For a mod:** download the file from its CurseForge page in your browser and add it to the instance's mods folder by hand.
+* **For a modpack:** it cannot be installed automatically yet. A launcher fix with a manual-download flow is in progress.
+
+## Moving to a newer Minecraft version
+
+You do not update an instance in place. Each version is its own instance: pick the new version (for example 26.4) in the version list. Settings carry over because instances share the game folder by default. Mods you added yourself are not moved automatically yet.
+
+## Changing the game folder
+
+OneClient copies your vanilla `.minecraft` only once, during onboarding.
+
+* **Per instance:** instance settings > **Game Directory** (dedicated, shared, or a new shared one).
+* **Whole launcher:** Launcher settings > Folders and files > **Launcher Folder**.
+
+A new game folder starts with fresh options, so set your settings again.
+
+### Litematica opens the wrong schematics folder
+
+After switching an instance from Shared to Dedicated, or importing from another launcher, Litematica keeps the old folder path. In the load browser, go to the root and open the instance's `schematics` folder, or delete `last_directories` from `config/litematica/litematica_*.json`. A launcher fix is in progress.
+
+## Resource packs deleted
+
+* **Deleting an instance also deleted shared resource packs:** fixed in OneClient 2.11.0.
+* **Hand-added packs removed on launch:** fixed in OneClient 2.13.0.
+* **Packs with different names removed as duplicates:** fixed in OneClient 2.14.1.
+
+Update (OneClient: restart the launcher).
+
+## Other fixed launcher bugs
+
+* **"Migrate to a new instance" crashes the launcher:** fixed in OneClient 2.14.1.
+* **Game window opens at the wrong size on 1.8.9 and other old versions:** fixed in OneClient 2.13.0.
+
+Update (OneClient: restart the launcher).
+
+## Mods show the wrong version after downloading
+
+Mods were left over from an older install or added to the wrong instance.
+
+### Workaround
+
+Run the OneClient migration for the instance, then turn off Zoomify.
+
+## Using the OneClient pack in Prism or other launchers
+
+* **1.21.1 and newer:** in your launcher, Add Instance > Modrinth > search "oneclient" and install the OneClient modpack. Instances made without the Modrinth pack link never update.
+* **Prism:** to update, reimport the pack from its link. Do not use Prism's own update-mods, it can crash the game.
+* **1.8.9 Prism/MultiMC zip:** it has no auto-update. Import the new zip as another instance, then copy `config`, `resourcepacks`, `options.txt` and `servers.dat` from the old one.

@@ -1,5 +1,5 @@
 ---
-description: Settings that cause behaviour users often report as bugs.
+description: Settings and intended behaviour in OneClient that users often report as bugs.
 ---
 
 # Settings that look like bugs
@@ -14,4 +14,82 @@ Starting a Flashback recording does nothing and no replay is saved. Flashback is
 
 ## Game crashes right away after adding JVM arguments
 
-Some JVM flags only work on newer Java versions. For example, `-XX:+UseCompactObjectHeaders` needs Java 24 or newer, and makes the game crash instantly on Java 21. Remove any custom JVM arguments you added in the instance settings and launch again.
+Some JVM flags only work on newer Java versions. For example, `-XX:+UseCompactObjectHeaders` needs Java 24 or newer, and makes the game fail to start on Java 21 (unrecognized VM option). Remove any custom JVM arguments you added in the instance settings and launch again. Only use that flag on Java 25 instances.
+
+## Friends list empty in game
+
+A leftover `polyplus.apiUrl` JVM argument points PolyPlus at a test server. Remove it from both the instance and the global JVM arguments. An empty instance JVM argument list is filled from the global one, so check both.
+
+## Settings changed in one instance show up in all instances
+
+This is intended. Instances share one game folder by default, so game settings (`options.txt`) are the same everywhere. To keep separate settings, give the instance its own folder: instance settings > **Game Directory** > Dedicated.
+
+## Resource packs unequipped or lobby layout reset after playing another version
+
+Instances share one game folder by default. Running an older Minecraft version drops resource packs that are too new for it. An older PolyPlus also cannot read a lobby config saved by a newer one, so it resets it (`Failed to load config ID polyplus-lobby.json, marking file as corrupted`).
+
+### Solution
+
+Re-enable the resource packs once. Keep PolyPlus up to date in every instance that shares the folder.
+
+## One instance is much slower than another with the same mods
+
+Video settings differ per game folder. Check render distance, simulation distance, anisotropic filtering, biome blend and cloud range. The launcher does not set these. Lower them, or copy the options from the fast instance.
+
+## Bundled mods missing in game (motion blur, toggle sprint, etc.)
+
+The mods were unticked during onboarding, or turned off on the Mods page. Open the instance > Mods, search the mod (for example PolyBlur or PolySprint), turn it on, then launch. Turning it on installs it.
+
+## Huge FPS loss with Iris but no shaders
+
+Iris costs FPS even with no shader pack active. Turn off Iris in the mod list if you do not use shaders. Iris is now off by default in OneClient.
+
+## Loot beams on dropped items
+
+They come from the Loot Beams mod in the pack. Turn off Loot Beams (or its setting) in the mods list.
+
+## Block or entity info tooltip at the top of the screen
+
+It comes from the Jade mod. Turn off Jade on the instance's Mods page.
+
+## Server list scrolls very slowly on 1.8.9
+
+Smooth Scrolling Refurbished limits scroll speed. Open OneConfig > Smooth Scrolling Refurbished and raise **Scroll Strength** from 0.5 to about 1.0.
+
+## Mouse feels smoothed or sensitivity feels wrong on 1.8.9
+
+Raw input is on by default. Players used to Badlion or Lunar may feel this as smoothing. Turn raw input off in the mouse settings if you prefer the old feel.
+
+## Camera feels floaty on macOS with VSync off
+
+On 26.3 on Apple Silicon, VSync off makes Slipstream drop and repeat frames, which looks like mouse smoothing. Turn VSync on.
+
+## Borderless fullscreen on macOS covers the menu bar
+
+Intended. Borderless mode fills the whole screen, including the notch area. Use windowed mode if you want to see the menu bar.
+
+## Giant item texture after shrinking the hotbar in the HUD editor
+
+Gnetum's HUD downscaling causes it on some Intel GPUs. Turn off downscaling in Gnetum's settings.
+
+## "Cloud sync is not available right now"
+
+Error: `Cloud sync failed: Cloud sync is unavailable: Cloud sync is not available right now`
+
+Cloud sync is not live yet. Leave it off. Other instance settings work. A launcher update greys the toggle out while the service is off.
+
+## Game process uses about 5 GB in Task Manager
+
+Normal. The default max memory is 4 GB on PCs with 12 GB or more RAM, and Java uses some memory on top of that.
+
+## "Check for updates" says Polydium (or another pack mod) could not be checked
+
+Mods that come with the modpack are updated through the modpack, so the per-mod check skips them. Do not install those mods separately.
+
+## New version card shows the wrong picture
+
+When a new Minecraft version comes out, the launcher keeps old cached art until restart. Fully restart the launcher.
+
+## "BLClient" folders on my PC
+
+These belong to Badlion Client. OneClient does not create them.

@@ -1,0 +1,53 @@
+---
+description: Smaller PolyPlus issues, missing features and settings questions.
+---
+
+# Other PolyPlus issues
+
+## "Now playing" media card missing
+
+The PolyPlus media card needs EvergreenHUD, and EvergreenHUD is disabled.
+
+### Solution
+
+Turn EvergreenHUD back on in the launcher mod list and restart.
+
+## HUD editor in the main menu is missing vanilla HUD parts
+
+The lobby and title screen are not a world. Vanilla HUD parts (hotbar, chat, title, boss bar, scoreboard, tab list and so on) are not drawn in the editor there.
+
+### Solution
+
+Open Edit HUD from inside a world to see and move every element. A later OneConfig update shows samples outside a world.
+
+## Settings or resource packs reset after switching game versions
+
+Instances that share one `options.txt` and config can clash. A newer mod version writes settings an older one can't read, and OneConfig 1.10.4 then reset the whole file. Vanilla 26.2 also drops packs that are too new from a shared `options.txt`.
+
+### Solution
+
+Keep the same mod versions across instances that share settings, or give each version its own settings. A OneConfig fix for the full reset is pending.
+
+## Shader Packs tab missing on 1.8.9
+
+### Solution
+
+Fixed in PolyPlus 2.6.1. Update (OneClient: restart the launcher).
+
+## Compact pause menu: Mods button or mod list problem
+
+### Solution
+
+Fixed in PolyPlus 2.5.0. Update (OneClient: restart the launcher).
+
+## Shield height has no preview
+
+### Solution
+
+Added in PolyPlus 2.5.0. Update (OneClient: restart the launcher).
+
+## Text-to-speech popup problem
+
+### Solution
+
+Fixed in PolyPlus 2.1.3. Update (OneClient: restart the launcher).

@@ -1,0 +1,95 @@
+---
+description: EvergreenHUD questions and known issues, including Keystrokes, FPS, Inventory and Media HUDs.
+---
+
+# EvergreenHUD
+
+## Show 1% low FPS
+
+The FPS HUD format string supports statistics.
+
+### Solution
+
+Add a second FPS HUD and set its format to `#low1` (1% low). Other tokens: `#low01` (0.1% low), `#p95`, `#p99`, `#avg`, `#med`. Each HUD can be placed on its own.
+
+## The FPS HUD updates slowly
+
+`#fps` is vanilla's counter and updates once a second.
+
+### Solution
+
+Use the FPS HUD **Update Rate** slider (EvergreenHUD 3.10.2+), or use `#avg`. A further fix for the refresh rate is coming in the next EvergreenHUD release.
+
+## Keystrokes "Custom" mode only shows one "G" key
+
+This is intended. Custom mode draws one key per HUD, and the default key is G.
+
+### Solution
+
+Add one Keystrokes HUD per extra key and set the key and label on each. For the usual WASD layout, use Normal mode with rows.
+
+## Keystrokes HUD does not show each jump
+
+Fixed in EvergreenHUD 3.10.1. Update.
+
+## Keystrokes HUD still shows the old key after rebinding
+
+The Keystrokes HUD only refreshed key names when its own config changed.
+
+### Solution
+
+Fixed in the EvergreenHUD release after 3.10.2. Update. The same release adds custom labels per key (for example LMB and RMB).
+
+## Keystrokes light up and CPS counts while a GUI or chat is open
+
+Keystrokes read raw keyboard and mouse state, so they count clicks even with a screen open. A fix is coming in the next EvergreenHUD release.
+
+## A white dot drifts away from the crosshair when turning
+
+The box with a red center dot and a moving white dot is the **Mouse Strokes** HUD (Dot mode). The white dot shows mouse speed and moves on every turn by design. It is not the game cursor.
+
+### Solution
+
+Nothing is broken. Turn off or restyle Mouse Strokes if it is confusing.
+
+## Inventory HUD "Held" key mode hides the HUD instead of showing it
+
+The HUD visibility keybind flips visibility. While held, it shows a hidden HUD or hides a shown one.
+
+### Solution
+
+Turn the Inventory HUD off in the HUD list and keep the key mode on **Held**. It then shows only while the key is held.
+
+## Make the Inventory HUD look like Lunar's
+
+Inventory HUD settings > **Style: Vanilla** (uses your resource pack's container texture with item counts), then turn off **Show Title**.
+
+## Inventory HUD loses its height after relaunch
+
+### Workaround
+
+In the Inventory HUD designer tab, turn **Static Size** on and off again.
+
+## Position HUD shows real coordinates in the HUD editor
+
+It showed live coordinates instead of placeholders while editing, which can leak your location on stream.
+
+### Solution
+
+Fixed in EvergreenHUD 3.10.3. Update.
+
+## Show only the Y level
+
+Add the Position HUD and turn off **Show X** and **Show Z**.
+
+## Media Player HUD bar can't be clicked
+
+This is intended. The media bar is display only.
+
+## Arabic or right-to-left song titles show reversed in the media HUD
+
+Fixed in the EvergreenHUD release after 3.10.2. Update (OneClient: restart the launcher).
+
+## Armor HUD
+
+EvergreenHUD includes an armor HUD, so you do not need a separate armor HUD mod.

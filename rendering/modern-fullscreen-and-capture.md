@@ -1,0 +1,107 @@
+---
+description: Fullscreen FPS drops, alt-tab problems, and Discord, OBS or Medal capture issues on 1.21.11 and 26.x with Polydium.
+---
+
+# Fullscreen, alt-tab and screen capture (1.21.11 and 26.x)
+
+Fullscreen modes are set in **Video Settings > Fullscreen Mode** (Cubes Without Borders). The options that matter here:
+
+* **Borderless:** fast. On Windows the GPU driver may send the game straight to the screen, which skips the Windows compositor.
+* **Capture-Friendly Borderless:** a Polydium option in Video Settings (Polydium 1.4.28 and newer, off by default). Use it with Borderless so capture apps see the live game.
+* **Compatibility Borderless:** Windows composes the window. Capture always works but FPS is lower.
+* **Exclusive:** minimizes the game when you alt-tab.
+
+For 1.8.9, see [1.8.9 fullscreen and window issues](legacy-fullscreen-and-window.md).
+
+## Discord stream, Medal or OBS shows a frozen, black or choppy game
+
+The game looks fine on your screen, but Discord screen share is choppy or frozen, Medal records black, or FPS drops near zero while sharing. Mostly NVIDIA on Vulkan.
+
+In borderless fullscreen the NVIDIA driver can flip the game straight to the screen, which bypasses the Windows capture these apps use.
+
+### Solution
+
+1. Update Polydium to 1.4.28 or newer (OneClient: restart the launcher). Remove any Polydium test jar you added by hand.
+2. Set **Fullscreen Mode** to **Borderless**.
+3. Turn on **Capture-Friendly Borderless** in Video Settings (also in OneConfig).
+4. Restart the game.
+
+Other options:
+
+* NVIDIA Control Panel > **Vulkan/OpenGL present method** = **Prefer layered on DXGI swapchain** (setting it to **Auto** also helped one user).
+* Switch the Graphics API to OpenGL.
+
+Experimental Borderless can freeze Discord streams. Turn it off if you stream.
+
+## OBS game capture does not hook the game (Intel iGPU, Vulkan)
+
+OBS Vulkan capture needs shared-texture support that some Intel drivers do not have.
+
+### Workaround
+
+Use OBS **Window Capture** instead, or switch the Graphics API to OpenGL. Updating the Intel driver may also help.
+
+## Snipping Tool (Win+Shift+S) shows an old frame (AMD)
+
+The AMD driver takes the fullscreen window into direct flip mode, so Windows stops composing it. Screen capture then shows the last composed frame, often from before your last alt-tab. Happens on Vulkan and OpenGL.
+
+### Workaround
+
+* Vulkan: use Borderless and turn on **Capture-Friendly Borderless**.
+* OpenGL: set Fullscreen Mode to **Compatibility Borderless**.
+
+Both cost FPS (about 20% on an AMD iGPU), so only use them if you need live screenshots or recording. Alt-tabbing once also makes capture work again until the next fullscreen switch.
+
+## Big FPS drop in fullscreen on NVIDIA, windowed is fine
+
+For example 3000+ FPS windowed but 200 to 300 in fullscreen. Seen on RTX cards, often with high refresh or G-SYNC monitors. It also happens in vanilla. Alt-tab can briefly restore FPS.
+
+The NVIDIA Control Panel forces vsync on the fullscreen path, so frames are paced by the monitor.
+
+### Solution
+
+1. NVIDIA Control Panel > **Manage 3D settings**: set **Vertical sync** to **Off**, both in Global and in any javaw or Minecraft program profile. Check **Max Frame Rate** is off too. Driver updates can reset these.
+2. If it still drops, set Fullscreen Mode to **Borderless** and turn on **Capture-Friendly Borderless** (Polydium 1.4.28 and newer).
+3. On Optimus laptops where that still drops, play in a maximized normal window, or try **Compatibility Borderless**.
+
+Borderless being somewhat lower than windowed (for example 1 to 2k vs 3 to 4k) is the normal cost of composition.
+
+## Low FPS in borderless fullscreen
+
+Normal borderless is composed by Windows, which costs FPS.
+
+### Solution
+
+Turn on Polydium **Experimental Borderless** (OneConfig > Performance > Polydium). It disables G-Sync and FreeSync, and can freeze Discord streams.
+
+## Low FPS in Compatibility Borderless
+
+Compatibility Borderless makes Windows compose the window, which lowers and caps FPS (a laptop dropped from about 3600 to 200 FPS). Use normal **Borderless** or fullscreen if you don't need capture apps to see the live game.
+
+## Game minimizes when you alt-tab
+
+Fullscreen Mode is set to **Exclusive**, which minimizes on alt-tab. Set **Video Settings > Fullscreen Mode** to **Borderless**.
+
+## Screen frozen after alt-tab in exclusive fullscreen (AMD, Vulkan)
+
+When the game minimizes in exclusive fullscreen, the AMD driver keeps showing the last game frame.
+
+### Workaround
+
+A fix is coming in a Polydium update. Until then, use Borderless fullscreen or switch the Graphics API to OpenGL.
+
+## Whole PC freezes in a world, Win key and alt-tab dead (AMD, Vulkan)
+
+Seen on an AMD Radeon iGPU. The log ends right after "Saving and pausing game". Likely the Vulkan fullscreen swapchain keeps control of the screen after focus is lost.
+
+### Workaround
+
+Switch the Graphics API to OpenGL.
+
+## Game process keeps running after quitting (Vulkan)
+
+A GPU crash or a leftover game process after quitting on Vulkan. A Polydium shutdown bug.
+
+### Solution
+
+Fixed in a Polydium update after 1.4.23. Update (OneClient: restart the launcher).

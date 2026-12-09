@@ -1,0 +1,53 @@
+---
+description: macOS-specific issues, mostly blank windows and mods that misbehave on Apple Silicon.
+---
+
+# macOS issues
+
+## Window is blank, navy, light blue or black, or menus are invisible (macOS older than 15.4)
+
+The log shows `[gla] running pass-through because: gla does not support AppleMetalOpenGLRenderer`, or the game runs fine but nothing is drawn. On 1.8.9 the menus and GUI are invisible. The gla mod does not support the OpenGL renderer on macOS below 15.4. Navy is the OneClient lobby sky colour, so only the background clears reach the screen.
+
+### Workaround
+
+Disable gla in the instance's Mods page and relaunch, or update macOS to 15.4 or newer. Still present in gla 1.1.3.
+
+## Magenta or pink title screen with Vulkan
+
+Essential (seen with 1.5.2) does not render on the Vulkan backend on macOS (MoltenVK).
+
+### Workaround
+
+Switch the graphics API to OpenGL while Essential is installed, or remove Essential. Report it to Essential.
+
+## Black strip at the top of the screen in borderless fullscreen
+
+On MacBooks with a camera notch, Cubes Without Borders "Borderless" places the window below the notch on purpose. The hidden menu bar leaves that row black. This is normal. Use Windowed or Exclusive mode if you want the full screen.
+
+## Voxy freezes the game when joining a world (Apple Silicon)
+
+Log shows `librocksdbjni-osx-arm64.jnilib was not found inside JAR`, then a black screen or beachball. The Modrinth Voxy build (0.2.20-beta) leaves out the macOS storage library, and a Voxy bug then hangs the game instead of crashing.
+
+### Solution
+
+Remove Voxy on Apple Silicon Macs until Voxy ships macOS natives. `GL_INVALID_VALUE` / `gldCopyBufferSubData` warnings in the log are harmless.
+
+## Flashback replay editor is black
+
+Slipstream presents frames itself, so Flashback's editor UI drawn after that never shows.
+
+### Workaround
+
+Disable Slipstream while using the Flashback editor. A fixed Slipstream build is in progress.
+
+## `NoSuchMethodError` or `Ticking Particle` crash (QuickDraw)
+
+The QuickDraw mod caches transformed classes between launches and breaks mixin names (`...$polydium_$md$...`, `...$fabric-particles-v1_$md$...`). Remove QuickDraw and relaunch.
+
+## MacOS Input Fixes reported as incompatible
+
+Fabric Loader wrongly reports MacOS Input Fixes as incompatible. This is a known Fabric Loader bug. Ignore it.
+
+## Big FPS drop with the inventory or chat open (Blur+)
+
+Blur+ blurs the whole screen behind in-game menus, which is costly at high Mac resolutions. Remove Blur+ or turn its blur off for in-game screens.

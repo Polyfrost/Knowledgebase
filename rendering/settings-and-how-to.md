@@ -1,0 +1,115 @@
+---
+description: Where to find Polydium, Argentum and other rendering settings, and common how-to questions.
+---
+
+# Rendering settings and how-tos
+
+Answers to common questions about Polydium, Argentum and the other rendering mods. Most of these are not bugs.
+
+## Switch between Vulkan and OpenGL
+
+Polydium has its own Vulkan renderer on 1.21.11 and newer.
+
+1. Open **Video Settings > General > Graphics API**.
+2. Pick **Vulkan** or **OpenGL**.
+3. Restart the game.
+
+F3 shows which backend is in use.
+
+Notes:
+
+* Vulkan is only available on 1.21.11 and newer. On older versions, stay on OpenGL.
+* Polydium switches NVIDIA GPUs to Vulkan on its own. If Vulkan gives you problems, switch back to OpenGL here.
+* Do not install VulkanMod to get Vulkan. See [Crashes](modern-crashes.md#game-wont-launch-with-vulkanmod-installed).
+
+## Where are the Polydium settings?
+
+**OneConfig > Performance > Polydium**. Some Polydium options, such as **Capture-Friendly Borderless**, are also in **Video Settings**.
+
+**Experimental Borderless** (Polydium 1.4.22 and newer):
+
+* Off by default.
+* Applies the next time the game enters fullscreen. No restart needed.
+* Disables G-Sync and FreeSync.
+* Can fix low FPS in normal borderless fullscreen, because normal borderless is composed by Windows.
+
+## Shader packs
+
+* **Iris** shader packs do not work on Vulkan yet. Switch the Graphics API to **OpenGL** to use them.
+* **Beryl** shaders need VulkanMod and cannot run on Polydium's Vulkan renderer. Use Iris shaders on OpenGL instead.
+* **Voxy** does not render on Polydium's Vulkan backend yet. Support is in progress. Switch the Graphics API to **OpenGL** while using Voxy.
+
+## F3 shows "T0: Fallback" on NVIDIA (OpenGL)
+
+On 26.3, vanilla turns off persistent buffer mapping on all NVIDIA OpenGL drivers, so Sodium uses its fallback path. This is expected.
+
+To change it, turn on **NVIDIA Persistent Buffers** in the Polydium settings (Polydium 1.4.38 and newer) and restart. F3 then shows "Mapped". It is off by default because it causes lag spikes on some setups, and the FPS gain on Windows was small in testing.
+
+## `/polydium gpuprofile` command is missing
+
+The GPU profiler is off by default. Add this to the instance's JVM arguments, restart, then run `/polydium gpuprofile`:
+
+```
+-Dpolydium.gpuProfiler=true
+```
+
+## Change the HUD FPS on 1.8.9 Polydium
+
+Polydium for 1.8.9 has no in-game settings screen yet.
+
+1. Open the instance folder, then `config/polydium.json`.
+2. Set `"hudFps"` to the value you want. `0` turns it off.
+3. Restart the game.
+
+## F3 coordinates update only a few times per second (1.8.9)
+
+Argentum Extras **Steady Debug HUD** is on by default. It refreshes F3 info every 250 ms to save CPU.
+
+Go to **Video Settings > Argentum Extras > Debug HUD** and either set **Debug HUD Refresh Interval** to `0` (every frame) or `50`, or turn off **Steady Debug HUD**.
+
+## OptiFine capes on 1.8.9
+
+OptiFine capes and cosmetics already work in OneClient 1.8.9 through Cera (part of the performance bundle). They are on by default. You do not need to install OptiFine.
+
+If capes are missing:
+
+* Check that the performance bundle is enabled.
+* Check **Video Settings > Entities > OptiFine Cosmetics** is on.
+
+Your own cape only shows if your account owns an OptiFine cape.
+
+## Can't find Shader Packs on 1.8.9
+
+Newer PolyPlus versions (after 2.5.4) add a **Shader Packs** page to the OneClient settings when Cera is installed. Restart the launcher to update.
+
+On older PolyPlus versions:
+
+1. In Settings, click the gear icon at the top right ("Switch to the vanilla screen").
+2. Go to **Screens** and turn off **Settings**.
+3. Open **Options > Video Settings**, scroll the left list to **Cera > Shader Packs**.
+
+## Armor is invisible on 1.8.9
+
+The Argentum setting **Equipment > Armor** is off. Turn it back on.
+
+## Custom sky disappears in rain or snow (1.8.9)
+
+This is intended and matches OptiFine. Custom sky layers default to `weather=clear` and fade out in rain. Shader packs also make the sky overcast in rain.
+
+To keep a layer in bad weather, edit the pack's `mcpatcher/sky/world0/skyN.properties` and set:
+
+```
+weather=clear rain thunder
+```
+
+## Sky flashes when you kill someone or die (1.8.9)
+
+The server spawns a lightning bolt as a kill effect, and lightning brightens the sky for 2 ticks. **RenderTweaks > Lightning Bolt > Disable Lightning** hides the bolt. A RenderTweaks update will also remove the sky flash.
+
+## Hide a fishing bobber hooked onto you
+
+Update RenderTweaks to 2.3.0 or newer (1.21.11 and 26.1 to 26.3), then turn on **Render Tweaks > Fishing Bobber > Hide Bobbers Hooked On You**.
+
+## Keep Vulkan when you also play 1.8.9
+
+If 1.8.9 and a modern version share the same `.minecraft` folder, launching 1.8.9 rewrites `options.txt` and Polydium falls back to OpenGL. Use a separate game folder for 1.8.9 and for modern versions.

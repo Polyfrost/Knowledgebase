@@ -1,0 +1,108 @@
+---
+description: Answers for common OneConfig menu, keybind and HUD questions.
+---
+
+# Menu, keybinds and HUDs
+
+## The OneConfig menu does not open
+
+The menu key is **Right Shift**.
+
+### Solution
+
+* Press Right Shift in game.
+* If nothing opens, make sure all bundled mods are turned on in the launcher's mods tab, then restart.
+* Custom instances without OneConfig have no menu. Install OneConfig there, or create a new OneClient instance. The main menu lobby comes from PolyPlus, so install that too if you want the lobby.
+* A fresh install made while bundles were down can be missing these mods. Create a new instance.
+
+## The OneConfig key opens the HUD editor instead of closing the menu
+
+This is intended. Pressing the OneConfig key while the menu is open opens the HUD editor.
+
+### Solution
+
+Turn on **Keybind Closes GUI** in OneConfig settings to make the key close the menu instead.
+
+## Do combo (multi-key) keybinds work?
+
+Yes. Hold the keys together while setting the keybind.
+
+## Reset a HUD's position
+
+Open the HUD editor, hover the HUD and press `Ctrl+R`.
+
+## A HUD disappears when chat is open
+
+That HUD has **Show in Chat** turned off. Turn it on for that HUD.
+
+## Hearts and armor draw over chat
+
+OneConfig draws all HUDs, including VanillaHUD hearts and armor, after vanilla chat. Disabling Gnetum does not change this.
+
+### Workaround
+
+Move the hearts and armor HUDs away from chat in the HUD editor, or make the chat smaller (chat width setting, or drag Chatting's Chat Window). A **Draw HUDs Under Chat** option (Preferences > HUDs) is coming in a OneConfig update.
+
+## HUD drawn over the tab list or chat with Gnetum
+
+Gnetum's cached HUD and the OneConfig HUD layer draw in the wrong order. A fix is coming in the next OneConfig, VanillaHUD and Gnetum releases. Update when they are out.
+
+## HUD drawn behind the Mods button
+
+OneConfig draw order bug. A fix is coming in the next OneConfig release.
+
+## Text HUD background misaligned or HUD position drifts
+
+OneConfig text HUD alignment bug, seen on 26.3. A fix is coming in the next OneConfig release.
+
+## HUD editor quirks
+
+The island swaps on hover, new HUDs are placed under the launcher bar, or the launcher shows when the editor is opened from OneConfig.
+
+### Solution
+
+Fixed in OneConfig 1.10.4. Update.
+
+## HUD positions reset after closing the game from the launcher
+
+Closing through the launcher skipped the save on shutdown.
+
+### Solution
+
+Fixed in OneConfig 1.10.1. Update.
+
+## The same HUD layout shows on 1.8.9 and 26.x
+
+OneClient instances share one `.minecraft` folder by default, so OneConfig configs and HUDs are shared.
+
+### Solution
+
+In the launcher, open instance settings > **Game Directory** and pick **Dedicated** (or a separate shared folder). That version then gets its own configs and HUDs.
+
+## The OneConfig window is bigger with Poppins than with the Minecraft font
+
+This is intended. The Minecraft font snaps the UI to pixel-crisp sizes, which rounds the window down.
+
+### Solution
+
+To get the smaller size with Poppins, lower **Themes > GUI > UI Scale** to about 85.
+
+## Glass theme text looks wrong with the Minecraft font
+
+Fixed in OneConfig 1.10.3. Update.
+
+## Emote wheel glass looks square
+
+The custom theme corners are set to Square or Soft. Set the theme corners to **Rounded**.
+
+## A mod does not show up in Mod Menu
+
+The mod has no config screen, so there is nothing to list. This is not a bug. A mod only shows a config entry in Mod Menu if it ships a config screen.
+
+## Flashback recording never starts
+
+The record button closes the menu and nothing happens. Flashback is turned off in the OneConfig mods menu. Clicking a mod card's name bar toggles it, so it is easy to turn off by accident.
+
+### Solution
+
+Open the OneConfig mods menu and turn Flashback back on.

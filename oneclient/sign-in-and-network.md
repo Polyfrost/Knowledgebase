@@ -1,0 +1,59 @@
+---
+description: Microsoft sign-in, Discord linking, "No internet connection" and download errors in OneClient.
+---
+
+# Sign-in and network problems
+
+## Accounts
+
+OneClient needs a Microsoft account that owns Minecraft Java. Cracked or offline accounts are not supported.
+
+### Sign in from your phone
+
+Start sign-in in the launcher to get a code. Open microsoft.com/link on your phone, enter the code and sign in.
+
+### Microsoft login fails with a 404
+
+Errors: a 404 during login, or `MinecraftProfile ... 404`.
+
+* The Microsoft account does not own Minecraft (wrong account, or a family member's account). Sign in with the account that owns it.
+* If it is the right account, the problem is on Microsoft's side (for example after changing the account email). It fails on other launchers too. Sign in through the official Minecraft Launcher first, or contact Microsoft.
+
+### Discord linking says "you must verify your account"
+
+This is Discord's own check, not OneClient. Verify your Discord account (email or phone), then try the link again, or in another browser.
+
+## "No internet connection" or social features do not load
+
+Error: `No internet connection`, and socials or the marketplace do not load while normal internet works.
+
+Your ISP blocks or cannot reach Cloudflare. The launcher's connection check and Polyfrost online services are behind Cloudflare.
+
+### Workaround
+
+Use a VPN (for example ProtonVPN). Cloudflare WARP helps for some users, but not when the ISP blocks Cloudflare itself. A VPN adds ping, so use split tunneling for the launcher only, or turn it off for PvP.
+
+## Game files fail to download
+
+Errors such as:
+
+* `No such host is known (os error 11001)`
+* connect timeouts or "forcibly closed" for `resources.download.minecraft.net` or `piston-data.mojang.com`
+* a "Polyfrost services are experiencing issues" banner (shown when the launcher cannot reach the Polyfrost status page)
+
+The network or DNS drops the connections. A VPN is a common cause.
+
+### Solution
+
+1. Turn off the VPN, or restart the PC and router.
+2. Launch again.
+
+## Black screen on first launch, `PKIX path building failed` in the log
+
+The router, ISP filter or antivirus intercepts secure connections, so downloads fail and game files are missing.
+
+### Solution
+
+1. Connect through another network, for example a phone hotspot.
+2. Run **Verify Files** on the instance.
+3. Launch again.
