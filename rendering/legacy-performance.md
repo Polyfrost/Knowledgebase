@@ -14,6 +14,14 @@ PolyBlur's default Hybrid blur ran about 6 full-screen passes every frame on 1.8
 
 Turn off motion blur in PolyBlur. A reworked blur is coming in a PolyBlur update (about +50 FPS in testing).
 
+## Low FPS on a low-end PC with connected textures on
+
+Cera's **Connected Textures** is on by default. On weak CPUs (for example a dual-core laptop i3) it can cost a lot of FPS.
+
+### Workaround
+
+Turn off **Connected Textures** in Cera's settings. A faster connected textures path is in progress.
+
 ## Stutter and motion blur tearing with RGSS Texture Filtering
 
 **RGSS Texture Filtering** (off by default) adds a heavy GPU cost on terrain.

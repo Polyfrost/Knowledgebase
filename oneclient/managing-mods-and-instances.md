@@ -126,6 +126,6 @@ Run the OneClient migration for the instance, then turn off Zoomify.
 
 ## Using the OneClient pack in Prism or other launchers
 
-* **1.21.1 and newer:** in your launcher, Add Instance > Modrinth > search "oneclient" and install the OneClient modpack. Instances made without the Modrinth pack link never update.
+* **1.21.1 and newer:** in your launcher, Add Instance > Modrinth > search "oneclient" and install the OneClient modpack. Instances made without the Modrinth pack link never update. Your old instance stays as it is. To move over, copy `saves`, `servers.dat` and any mods you added yourself into the new instance.
 * **Prism:** to update, reimport the pack from its link. Do not use Prism's own update-mods, it can crash the game.
 * **1.8.9 Prism/MultiMC zip:** it has no auto-update. Import the new zip as another instance, then copy `config`, `resourcepacks`, `options.txt` and `servers.dat` from the old one.
