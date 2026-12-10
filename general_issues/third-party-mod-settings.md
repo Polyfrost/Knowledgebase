@@ -60,7 +60,9 @@ HQ Tiers rebuilds the whole chat history each time it fetches tier data (about 3
 
 ## Hypixel text colours switch back to vanilla colours (Tekst)
 
-Tekst's **String Quads** option bakes text colour into a texture, so the Hypixel pack's text shader cannot recolour it. Turn off String Quads, or remove Tekst.
+Tekst's **String Quads** option bakes text colour into a texture, so the Hypixel pack's text shader cannot recolour it.
+
+Fixed in Tekst 2.2.0. Update Tekst. On older versions, turn off **String Quads** in Tekst's settings.
 
 ## SkyBlock: left click acts like middle click in chests
 
