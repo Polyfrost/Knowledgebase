@@ -70,3 +70,11 @@ The spear stab animation keeps playing on the next item if you swap back within 
 
 * A `NullPointerException` inside spark's own output is a spark bug. It does not affect the game.
 * TierTagger API parse warnings are harmless.
+
+## Chat text is invisible or very faint
+
+Chat Text Opacity is set very low (for example 10%).
+
+### Solution
+
+Open Options > Chat Settings and raise **Chat Text Opacity**.

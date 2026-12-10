@@ -46,6 +46,14 @@ The inventory player preview shows a wrong texture (atlas, glyph noise, white he
 
 A fix is coming in the Argentum release after 1.1.2. Until then, disable Argentum.
 
+## Leather or dyed armour shows grey or white
+
+On 1.8.9, coloured leather armour draws grey or white, like iron or white wool. An Argentum 1.1.2 bug.
+
+### Workaround
+
+A fix is coming in the Argentum release after 1.1.2. Until then, disable Argentum.
+
 ## Blocks invisible or white (old Intel GPU)
 
 `sodium:blocks` shader fails to compile, `GL_EXT_gpu_shader4` not supported.
