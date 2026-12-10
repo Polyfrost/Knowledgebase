@@ -70,6 +70,14 @@ The friend system needs a real (premium) Minecraft account.
 
 Use a premium account.
 
+## Party voice cuts out every few minutes
+
+Party voice drops about every 5 minutes, then comes back or stays silent.
+
+### Solution
+
+Fixed in PolyPlus 2.6.2. Update (OneClient: restart the launcher). A server-side part of the fix is still in progress, so short drops may still happen until it is live.
+
 ## Change a party member's voice volume
 
 ### Solution
