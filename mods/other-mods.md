@@ -4,6 +4,18 @@ description: Known issues and answers for smaller mods found in Polyfrost packs.
 
 # Other mods
 
+## Shield Statuses: opponent's disabled shield stays green (26.x)
+
+Your own disabled shield turns red, but an opponent's stays green. Raise Sound Limit Simplified handles sound packets off the game thread, so Shield Statuses never sees the shield-disable sound. Both ship with OneClient.
+
+Known bug, being fixed.
+
+## Steam opens "Spacewar" when the game starts (Controlify)
+
+Controlify 4.0.0 starts Steam's controller support by default, and Steam shows it as the app "Spacewar".
+
+Fixed in Controlify 4.1.0, which asks first. Update (OneClient: restart the launcher).
+
 ## Gnetum: low FPS on Intel integrated graphics
 
 Gnetum's HUD cache is expensive on low-end integrated GPUs.

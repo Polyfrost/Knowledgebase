@@ -18,7 +18,7 @@ If the problem only happens with mods you added, see [Known mod conflicts](../on
 
 ## Monitor plugged into the motherboard
 
-On a desktop with a graphics card, the monitor cable is in the motherboard port. The game is then shown through the CPU's integrated GPU (iGPU at 100%, graphics card half idle). FPS can drop from about 1000 to 200.
+On a desktop with a graphics card, the monitor cable is in the motherboard port. The game is then shown through the CPU's integrated GPU (iGPU at 100%, graphics card half idle). FPS can drop from about 1000 to 200. On AMD with Vulkan it can also make the game freeze.
 
 ### Solution
 
