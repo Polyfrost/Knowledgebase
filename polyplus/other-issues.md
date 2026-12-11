@@ -34,6 +34,22 @@ Instances that share one `options.txt` and config can clash. A newer mod version
 
 The full reset is a known bug. Fixed in the next OneConfig update. Restart the launcher once it is out. Vanilla dropping too-new packs is vanilla behaviour: give each version its own settings.
 
+## Stats "This week" bars look like flat blobs
+
+A day with little playtime, or none, is drawn as a flat oval instead of a short bar.
+
+### Solution
+
+Fixed in PolyPlus 2.6.3. Update (OneClient: restart the launcher).
+
+## Head squished in the lobby party bar
+
+With one party member, their head in the party bar is squeezed and the online dot is cut off.
+
+### Solution
+
+Fixed in PolyPlus 2.6.3. Update (OneClient: restart the launcher).
+
 ## Shader Packs tab missing on 1.8.9
 
 ### Solution
