@@ -109,6 +109,8 @@ OneClient copies your vanilla `.minecraft` only once, during onboarding.
 
 A new game folder starts with fresh options, so set your settings again.
 
+Switching an instance from Shared to Dedicated makes your configs, servers and worlds seem to vanish. Nothing is deleted: they stay in the shared folder. Switch back to Shared to get them back.
+
 ### Litematica opens the wrong schematics folder
 
 After switching an instance from Shared to Dedicated, or importing from another launcher, Litematica keeps the old folder path. In the load browser, go to the root and open the instance's `schematics` folder, or delete `last_directories` from `config/litematica/litematica_*.json`. A launcher fix is in progress.

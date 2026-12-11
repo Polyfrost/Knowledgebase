@@ -110,6 +110,14 @@ Polydium shows a toast for raw OpenGL calls from mods. When it could not tell wh
 
 Fixed in Polydium 1.4.27. Toasts now name the mod or jar, and unknown callers share one "An unknown mod" toast.
 
-## Flashback camera or mouse doesn't work (26.2)
+## Shaderpack shadows missing (Iris, Vulkan)
 
-An Ixeris clash with Flashback's mouse and camera handling. A fix is coming in an Ixeris update.
+With Iris shaders on Vulkan, terrain is fully lit and trees and blocks cast no shadows. Seen on AMD with RADV on Linux.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Flashback camera or mouse doesn't work (26.2, 26.3)
+
+In the replay editor the camera follows the mouse with no button held. An Ixeris clash with Flashback's mouse and camera handling. Known bug. Fixed in the next Ixeris update. Restart the launcher once it is out.

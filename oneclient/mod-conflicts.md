@@ -68,6 +68,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | VulkanMod (and RRLS) | Crash or hang at startup (xaerolib mixin clash) | Remove VulkanMod and RRLS. OneClient has its own Vulkan backend (Polydium). |
 | Essential | Random JVM crash (heap corruption in a compiler thread) | Disable Essential. |
 | Old Tekst jar | Game will not launch | Delete the old Tekst file from the mods folder. |
+| Cart Optimizer | `ConcurrentModificationException` in `ExplosionOptimizer.processPendingExplosions` | Remove Cart Optimizer. |
+| Opticore 1.1.2.3 (26.2) | `NoClassDefFoundError: ...LevelRenderPassRenderContext` at startup | Remove Opticore. |
 | Dawn or Feather client jars (for example `dawn-standalone.jar`) | Crash on launch, misleading Sodium, mixin or "Failed to open pack" errors | Remove the other client's jars from the mods folder. |
 
 ## Low FPS or freezes
@@ -81,6 +83,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Bobby with BactroMod | 1-2 second freezes | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Bobby with Hold That Chunk | Lower FPS on big packs | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Xaero's World Map and Simple Voice Chat | Short freeze on every server join, switch or disconnect | Known bug, being fixed. Open a support ticket with a spark profile. |
+| Simple Voice Chat (1.21.11) | Input freezes for a few seconds on the first singleplayer world join | Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
 | Krypton | Hard freezes on servers | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Legacy Dynamic FPS (1.8.9) | FPS problems when the window is unfocused | Remove it. It clashes with the client's own background FPS handling. |
 | Blur+ | Big FPS drop with inventory or chat open | Known bug, being fixed. Open a support ticket with a spark profile. |

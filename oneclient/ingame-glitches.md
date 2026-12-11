@@ -51,3 +51,11 @@ Sarcio's `fast_random` option changed the world's random generator. This moves s
 ## Game runs on the integrated GPU on Linux
 
 See [Linux](linux.md).
+
+## Elytra firework boost stops for about a second on servers
+
+The rocket stops boosting for about a second, then picks up again. Fine in singleplayer. Entity Culling's tick culling pauses the attached rocket.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.

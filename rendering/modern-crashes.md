@@ -18,7 +18,7 @@ Seen on 26.3 with Render Chest, which is bundled in SkyBlock mods like Skyblocke
 
 ### Solution
 
-Fixed in Polydium 1.4.37. Update (OneClient: restart the launcher).
+Fixed in Polydium 1.4.42. Update (OneClient: restart the launcher).
 
 ## Crash: "Pipeline is not valid" (Vulkan)
 
