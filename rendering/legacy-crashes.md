@@ -14,20 +14,13 @@ Argentum 1.1.0's default "overhanging" fullscreen mode crashes the NVIDIA OpenGL
 
 Fixed in Argentum 1.1.1. Borderless is the default there. Update (OneClient: restart the launcher).
 
-### Workaround
-
-On Argentum 1.1.0:
-
-* Open **Video Settings > Fullscreen Mode**, pick **Exclusive** or another mode, then turn fullscreen on.
-* To get into the game at all, set `fullscreen:false` in the instance's `options.txt`.
-
 ## Crash on every launch with Exclusive fullscreen
 
 Exclusive fullscreen fails on some setups (seen on an NVIDIA RTX laptop). Cause not pinned yet.
 
 ### Workaround
 
-Set the fullscreen mode back to **Borderless** in Video Settings.
+Temporary, until the fix ships: set the fullscreen mode back to **Borderless** in Video Settings. Open a support ticket with your latest.log so we can track it.
 
 ## Argentum glint or instancing crash: `uItemGlintMatrix1`
 

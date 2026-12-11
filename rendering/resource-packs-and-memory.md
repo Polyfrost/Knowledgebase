@@ -50,10 +50,6 @@ Big pack textures fill the small video memory of integrated GPUs (mostly AMD Ryz
 
 Fixed in Polydium 1.4.30. Update (OneClient: restart the launcher).
 
-### Workaround
-
-If it still happens with a very large server pack, switch the Graphics API to OpenGL for that server, or raise allocated RAM to about 6 GB.
-
 ## Crash: "Could not load image: Out of memory"
 
 `Could not load image: Out of memory`
@@ -62,7 +58,7 @@ Polydium texture upscaling makes atlases bigger, and 4 GB of RAM is too little w
 
 ### Workaround
 
-Raise allocated RAM to 6 GB in the launcher.
+Temporary, until the fix ships: raise allocated RAM to 6 GB in the launcher. Open a support ticket with your latest.log so we can track it.
 
 ## Sky pack runs out of video memory (Nuit + Hyper Realistic Sky)
 
@@ -80,8 +76,4 @@ All sound is gone after a resource pack reload.
 
 Fixed in Polydium 1.4.28. Update (OneClient: restart the launcher).
 
-If you use the **Record-able** mod and still lose sound, Record-able shuts its audio down on reload and never restarts it. Remove Record-able, or add this JVM argument:
-
-```
--Dpolydium.disable=AudioDeviceReuse
-```
+If you use the **Record-able** mod and still lose sound, Record-able shuts its audio down on reload and never restarts it. Known incompatibility, being looked at. Open a support ticket with your latest.log so we can track it.

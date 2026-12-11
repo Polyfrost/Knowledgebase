@@ -8,9 +8,9 @@ description: Problems with PolyPlus cosmetics, emotes, the ping wheel and skins.
 
 Emotes stay in the idle pose in the preview and in the world. **Cosmetics > Cosmetic Motion** is set to Off, which freezes emotes at their first frame.
 
-### Workaround
+### Solution
 
-Set Cosmetic Motion to Reduced or Full. A PolyPlus update lets emotes play with Motion set to Off.
+Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
 
 ## Grey patch inside boot cosmetics
 
@@ -18,23 +18,23 @@ The pants layer of the skin (2D, or 3D skin layers) sits outside the boot and co
 
 ### Solution
 
-Fixed in PolyPlus 2.5.4. Boots now fit over the pants layer. Update (OneClient: restart the launcher). On older versions, turn off **Pants** in Skin Customization.
+Fixed in PolyPlus 2.5.4. Boots now fit over the pants layer. Update (OneClient: restart the launcher).
 
 ## Capes look stretched with WaveyCapes
 
 An unknown conflict with WaveyCapes on some setups.
 
-### Workaround
+### Solution
 
-Disable WaveyCapes.
+Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
 
 ## Essential sweater shows skin layers over it
 
 3D skin layers draw over the Essential cosmetic.
 
-### Workaround
+### Solution
 
-Turn skin layers off.
+Known incompatibility, being looked at. Open a support ticket with your `latest.log` so we can track it.
 
 ## All head styles look the same
 
@@ -60,17 +60,17 @@ Update PolyCompose to a version newer than 3.0.10.
 
 The wheel used the theme's corner shape, so it turned square with a square-corner theme.
 
-### Workaround
+### Solution
 
-Use a rounded theme. The fix ships in a OneConfig design update.
+Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
 
 ## Alt account skin does not change
 
-The third-party mods `skinchanger` and `secureskins` keep the old skin.
+The mods `skinchanger` and `secureskins` keep the old skin.
 
 ### Solution
 
-Remove skinchanger and secureskins.
+Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
 
 ## Skin change fails with 429
 

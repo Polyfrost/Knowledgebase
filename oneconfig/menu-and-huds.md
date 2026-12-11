@@ -93,7 +93,7 @@ Fixed in OneConfig 1.10.3. Update.
 
 ## Emote wheel glass looks square
 
-The custom theme corners are set to Square or Soft. Set the theme corners to **Rounded**.
+The wheel used the theme's corner shape, so it turned square with Square or Soft corners. Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
 
 ## A mod does not show up in Mod Menu
 

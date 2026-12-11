@@ -8,23 +8,19 @@ For the launcher window itself being black, see [Launcher window is black or bla
 
 ## Rainbow horizontal lines over the whole screen (26.3, AMD, Vulkan)
 
-Seen on AMD Radeon RX 6000 series GPUs with Vulkan. It is linked to the launcher's force fullscreen option. The exact cause is not known yet.
+Seen on AMD Radeon RX 6000 series GPUs with Vulkan. It is linked to the launcher's force fullscreen option.
 
-### Workaround
-
-Turn off **Force fullscreen** in the launcher instance settings. Use F11 in game for fullscreen instead.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Scrambled textures on Vulkan (NVIDIA MX250)
 
-The vanilla Vulkan renderer also scrambles textures on this GPU and driver, so it is a driver problem, not Polydium.
+The vanilla Vulkan renderer also scrambles textures on this GPU and driver.
 
-### Workaround
-
-Set Graphics API to OpenGL.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Block outline draws black with some resource packs
 
-The resource pack changes vanilla's line shader, and Custom Block Highlight's outline used it. Fixed in an upcoming Custom Block Highlight update. Until then, turn off the resource pack that changes line shaders.
+The resource pack changes vanilla's line shader, and Custom Block Highlight's outline used it. Known bug. Fixed in the next Custom Block Highlight update. Restart the launcher once it is out.
 
 ## 1.8.9: opening a menu in a world turns the window black or sky blue (AMD)
 

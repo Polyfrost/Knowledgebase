@@ -30,7 +30,7 @@ The log shows `NoClassDefFoundError: org/polyfrost/oneconfig/api/ui/v1/item/Poly
 
 ### Solution
 
-Fixed in OneConfig 1.11.0. Update (or remove Mint), then clear the Mods filter.
+Fixed in OneConfig 1.11.0. Update (OneClient: restart the launcher), then clear the Mods filter.
 
 ## Grey screen with TierTagger
 

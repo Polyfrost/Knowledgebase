@@ -120,9 +120,9 @@ Update (OneClient: restart the launcher).
 
 Mods were left over from an older install or added to the wrong instance.
 
-### Workaround
+### Solution
 
-Run the OneClient migration for the instance, then turn off Zoomify.
+Run the OneClient migration for the instance. If it still happens, this is a known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Using the OneClient pack in Prism or other launchers
 

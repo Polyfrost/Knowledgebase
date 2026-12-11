@@ -4,7 +4,7 @@ description: Visual glitches on 1.21.11 and 26.x with Polydium, ColorSaturation,
 
 # Graphics glitches (1.21.11 and 26.x)
 
-Many Vulkan glitches come from old GPU drivers. Update the GPU driver first (from NVIDIA, AMD or Intel's site), then update Polydium (OneClient: restart the launcher). If a glitch only happens on Vulkan, switching to OpenGL (**Video Settings > General > Graphics API**) is the quick workaround.
+Many Vulkan glitches come from old GPU drivers. Update the GPU driver first (from NVIDIA, AMD or Intel's site), then update Polydium (OneClient: restart the launcher).
 
 ## Corrupted GUI or stray triangles (Intel, Vulkan)
 
@@ -18,33 +18,25 @@ Seen on a GTX 1060 with an old driver. Update the NVIDIA driver.
 
 GUI item icons, the inventory player preview and the menu blur show tile noise. The world looks fine. Seen on a GTX 1050 laptop. Still under investigation.
 
-### Workaround
-
-Switch the Graphics API to OpenGL.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Striped backgrounds or scrambled terrain (old NVIDIA, Vulkan)
 
 Large textures are garbled on Vulkan but fine on OpenGL. Seen on an MX250 (Pascal) with the legacy 582.x driver. Polydium switches NVIDIA GPUs to Vulkan on its own.
 
-### Workaround
-
-Switch the Graphics API to OpenGL.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Black flashes (Intel Iris Xe, Vulkan)
 
 Cause not pinned yet.
 
-### Workaround
-
-Switch the Graphics API to OpenGL.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Vulkan uses the Intel GPU instead of NVIDIA on a laptop
 
 Low FPS and F3 shows the Intel GPU. Polydium's early Vulkan setup hid the NVIDIA GPU on Optimus laptops.
 
-### Workaround
-
-A fix is coming in a Polydium update. Until then, switch the Graphics API to OpenGL, which uses the NVIDIA GPU.
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
 
 ## World freezes after F5 or spectator, black lobby (Intel UHD 620)
 
@@ -58,9 +50,7 @@ Fixed in Polydium 1.4.33 (OneClient pack v2.0.626 and newer). Update (OneClient:
 
 Any non-default saturation uses a texture copy that the Intel OpenGL driver drops, so the screen goes black. A related bug makes F5 show a frozen world.
 
-### Workaround
-
-A fix is coming in the ColorSaturation release after 1.3.4. Until then, set saturation back to default or turn ColorSaturation off.
+Known bug. Fixed in the next ColorSaturation update. Restart the launcher once it is out.
 
 ## PolyBlur blur not drawn (Intel UHD 620)
 
@@ -76,7 +66,7 @@ Shade & Saturation Slider adds something to the terrain shader that Polydium's V
 
 ### Workaround
 
-Remove Shade & Saturation Slider, or use OpenGL.
+Remove Shade & Saturation Slider.
 
 ## Shade or saturation slider does nothing (Vulkan)
 
@@ -90,9 +80,7 @@ Fixed in Polydium 1.4.28. Update (OneClient: restart the launcher).
 
 Chunks that should be visible are hidden (for example while spectating duels), or terrain shows up late behind blocks. A Polydium occlusion culling bug.
 
-### Workaround
-
-A fix is coming in a Polydium release after 1.4.39. Until then, turn Polydium occlusion culling off.
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
 
 ## Versefall sky covers the ground
 
@@ -100,7 +88,7 @@ Polydium draws the sky after terrain, and Versefall's sky effect has no depth te
 
 ### Solution
 
-A fix is coming in the next Polydium update. Versefall also crashes on Vulkan by itself, so use OpenGL with it.
+A fix is coming in the next Polydium update. Versefall also crashes on Vulkan by itself. That is a known incompatibility being looked at. Open a support ticket with your latest.log so we can track it.
 
 ## Distant Horizons terrain moves with the camera
 

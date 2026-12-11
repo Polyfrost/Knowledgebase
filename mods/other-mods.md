@@ -8,17 +8,17 @@ description: Known issues and answers for smaller mods found in Polyfrost packs.
 
 Gnetum's HUD cache is expensive on low-end integrated GPUs.
 
-### Workaround
+### Solution
 
-Remove or disable Gnetum. A version optimised for integrated GPUs is in progress.
+Known bug, being fixed. Open a support ticket with your `latest.log` and a spark profile so we can track it.
 
 ## Gnetum: a huge item texture covers the screen after resizing the hotbar
 
 Gnetum's HUD downscale misdraws after scaling the hotbar in the HUD editor. Seen on Intel integrated graphics.
 
-### Workaround
+### Solution
 
-Turn off downscale in Gnetum settings.
+Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
 
 ## Gnetum: first-person hand drawn over the hotbar (26.3)
 
@@ -26,9 +26,9 @@ Gnetum HUD draw order bug. A fix is coming in the next Gnetum release (after 4.6
 
 ## ForgeCompat: zoom does not work on 1.8.9
 
-### Workaround
+### Solution
 
-Disable ForgeCompat.
+Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
 
 ## ForgeCompat: Ears does not work
 
@@ -36,11 +36,11 @@ Fixed in ForgeCompat 1.1.7. Update (in Prism, reimport the pack).
 
 ## PolyZoom: zoom sensitivity not lowered with Aim Utils (1.8.9)
 
-Aim Utils 1.5 overrides mouse sensitivity, which drops PolyZoom's sensitivity change. A fix is coming in the next PolyZoom release (after 1.0.4). Until then, remove Aim Utils.
+Aim Utils 1.5 overrides mouse sensitivity, which drops PolyZoom's sensitivity change. Known incompatibility. Fixed in the next PolyZoom update. Restart the launcher once it is out.
 
 ## Freelook zooms out instead of switching instantly
 
-**Smooth camera** is on by default. Turn it off in Freelook settings.
+Freelook's **Smooth camera** default makes it ease out instead of switching instantly. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## MountOpacity: hide the horse or camel head while riding
 
@@ -58,9 +58,9 @@ Fixed in BlockHighlight 2.95. Update.
 
 Seen on Linux with NVIDIA. Cause unknown.
 
-### Workaround
+### Solution
 
-Turn off DamageTint.
+Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
 
 ## OverflowParticles: multiplied particles stack in one spot
 

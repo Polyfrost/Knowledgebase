@@ -19,7 +19,7 @@ F3 shows which backend is in use.
 Notes:
 
 * Vulkan is only available on 1.21.11 and newer. On older versions, stay on OpenGL.
-* Polydium switches NVIDIA GPUs to Vulkan on its own. If Vulkan gives you problems, switch back to OpenGL here.
+* Polydium switches NVIDIA GPUs to Vulkan on its own. If Vulkan gives you problems, open a support ticket with your latest.log.
 * Do not install VulkanMod to get Vulkan. See [Crashes](modern-crashes.md#game-wont-launch-with-vulkanmod-installed).
 
 ## Where are the Polydium settings?
@@ -81,12 +81,6 @@ Your own cape only shows if your account owns an OptiFine cape.
 ## Can't find Shader Packs on 1.8.9
 
 Newer PolyPlus versions (after 2.5.4) add a **Shader Packs** page to the OneClient settings when Cera is installed. Restart the launcher to update.
-
-On older PolyPlus versions:
-
-1. In Settings, click the gear icon at the top right ("Switch to the vanilla screen").
-2. Go to **Screens** and turn off **Settings**.
-3. Open **Options > Video Settings**, scroll the left list to **Cera > Shader Packs**.
 
 ## Armor is invisible on 1.8.9
 

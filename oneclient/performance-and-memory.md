@@ -12,10 +12,8 @@ Most comparisons with Lunar, Badlion, Prism and others are not fair. Common reas
 
 1. Compare in the same spot with the same video settings, FPS Unlimited, VSync off and F3 graphs closed.
 2. Make sure Vulkan is active: Options > Video Settings > Graphics API > Prefer Vulkan, restart, and check that F3 shows Vulkan. Custom instances without Polydium run on plain OpenGL. In one case this took FPS from about 200 to about 417.
-3. Try the other Graphics API (Vulkan vs OpenGL) too.
-4. Make sure the performance mods are on. If Sodium, Lithium, ImmediatelyFast, EntityCulling or ModernFix are turned off in the instance's Mods tab, the game runs much slower. Turn them on and restart the game.
-5. If you do not use shaders, turn off Iris.
-6. Still lower? Send F3 screenshots from both clients and a spark link from the same spot (see below) in a support ticket.
+3. Make sure the performance mods are on. If Sodium, Lithium, ImmediatelyFast, EntityCulling or ModernFix are turned off in the instance's Mods tab, the game runs much slower. Turn them on and restart the game.
+4. Still lower? Send F3 screenshots from both clients and a spark link from the same spot (see below) in a support ticket.
 
 ## Old or heavily changed instance is slow
 
@@ -37,7 +35,7 @@ More RAM does not add FPS. Setting it close to your total system RAM makes the P
 
 * **Most PCs:** about 8192 MB is plenty. The launcher's upper limit is only a safety cap.
 * **8 GB Macs (M1/M2):** set RAM to 3072 MB and keep JVM arguments empty. 4 GB leaves too little for the GPU and system. Older installs may still have a 4096 MB default saved.
-* **4 GB PCs:** set the instance max memory to about 1500 MB and close the browser and other apps. The full 26.3 pack needs about 3 GB on its own, so on 4 GB machines play 1.8.9, or turn off extra bundles (for example SkyBlock). Do not set a very low custom max heap.
+* **4 GB PCs:** set the instance max memory to about 1500 MB and close the browser and other apps. The full 26.3 pack needs about 3 GB on its own. Do not set a very low custom max heap.
 
 ## Very high RAM use or freezes everywhere
 

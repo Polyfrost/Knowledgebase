@@ -44,11 +44,9 @@ Add `DRI_PRIME=pci-0000_03_00_0` to the instance's wrapper command or environmen
 
 ## 1.8.9: FPS capped at the refresh rate in fullscreen (Wayland, NVIDIA)
 
-Native Wayland fullscreen with the NVIDIA driver caps FPS at the monitor refresh rate even with VSync off. Windowed mode is not capped.
+Native Wayland fullscreen with the NVIDIA driver caps FPS at the monitor refresh rate even with VSync off.
 
-### Workaround
-
-Launch with the environment variable `SDL_VIDEO_DRIVER=x11` (runs through XWayland), or play windowed.
+Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## 26.3 freezes or logs you out on a 4 GB machine
 

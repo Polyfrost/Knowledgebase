@@ -29,9 +29,8 @@ In borderless fullscreen the NVIDIA driver can flip the game straight to the scr
 Other options:
 
 * NVIDIA Control Panel > **Vulkan/OpenGL present method** = **Prefer layered on DXGI swapchain** (setting it to **Auto** also helped one user).
-* Switch the Graphics API to OpenGL.
 
-Experimental Borderless can freeze Discord streams. Turn it off if you stream.
+Experimental Borderless can freeze Discord streams.
 
 ## OBS game capture does not hook the game (Intel iGPU, Vulkan)
 
@@ -39,7 +38,7 @@ OBS Vulkan capture needs shared-texture support that some Intel drivers do not h
 
 ### Workaround
 
-Use OBS **Window Capture** instead, or switch the Graphics API to OpenGL. Updating the Intel driver may also help.
+Use OBS **Window Capture** instead. Updating the Intel driver may also help.
 
 ## Snipping Tool (Win+Shift+S) shows an old frame (AMD)
 
@@ -62,9 +61,7 @@ The NVIDIA Control Panel forces vsync on the fullscreen path, so frames are pace
 
 1. NVIDIA Control Panel > **Manage 3D settings**: set **Vertical sync** to **Off**, both in Global and in any javaw or Minecraft program profile. Check **Max Frame Rate** is off too. Driver updates can reset these.
 2. If it still drops, set Fullscreen Mode to **Borderless** and turn on **Capture-Friendly Borderless** (Polydium 1.4.28 and newer).
-3. On Optimus laptops where that still drops, play in a maximized normal window, or try **Compatibility Borderless**.
-
-Borderless being somewhat lower than windowed (for example 1 to 2k vs 3 to 4k) is the normal cost of composition.
+3. On Optimus laptops where that still drops, open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## Low FPS in borderless fullscreen
 
@@ -86,9 +83,7 @@ Fullscreen Mode is set to **Exclusive**, which minimizes on alt-tab. Set **Video
 
 When the game minimizes in exclusive fullscreen, the AMD driver keeps showing the last game frame.
 
-### Workaround
-
-A fix is coming in a Polydium update. Until then, use Borderless fullscreen or switch the Graphics API to OpenGL.
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
 
 ## Whole PC freezes in a world, Win key and alt-tab dead (AMD, Vulkan)
 
@@ -96,7 +91,7 @@ Seen on an AMD Radeon iGPU. The log ends right after "Saving and pausing game". 
 
 ### Workaround
 
-Switch the Graphics API to OpenGL.
+Temporary, until the fix ships: switch the Graphics API to OpenGL. Open a support ticket with your latest.log so we can track it.
 
 ## Game process keeps running after quitting (Vulkan)
 

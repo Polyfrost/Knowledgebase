@@ -16,17 +16,13 @@ Fullscreen Mode got set to **Exclusive** (Polydium 1.4.28 could switch it). On m
 
 The game keeps running, but the picture stops updating after you return to it. Still under investigation.
 
-**Workaround:** Press F3+P to turn off pause on lost focus, or play windowed.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ### Mouse feels floaty or laggy with VSync off
 
 Slipstream's macOS present path drops frames when VSync is off.
 
-**Workaround:** Turn VSync on. A fix for VSync off is being tested.
-
-### Low FPS with a Retina or 4K display
-
-See [Low FPS and stutter](modern-low-fps.md). Turn on **Reduce Resolution on macOS** in Sodium Extra.
+Known bug. Fixed in the next Slipstream update. Restart the launcher once it is out.
 
 ### Memory grows by several GB over a session
 
@@ -36,13 +32,13 @@ Fixed in Polydium 1.4.34. Update (OneClient: restart the launcher).
 
 gla needs macOS 15.4 or newer.
 
-**Solution:** Update macOS to 15.4 or newer. This keeps gla's FPS gain. Or disable gla.
+**Solution:** Update macOS to 15.4 or newer. This keeps gla's FPS gain.
 
 ### 1.8.9 stutter with ColorSaturation (M1 MacBook Air)
 
 ColorSaturation's full-screen pass at Retina resolution with uncapped FPS makes the fanless M1 Air GPU-bound, so frames come unevenly.
 
-**Workaround:** Turn off ColorSaturation, or cap FPS (for example 240, or turn on vsync).
+Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## Linux
 
@@ -50,33 +46,31 @@ ColorSaturation's full-screen pass at Retina resolution with uncapped FPS makes 
 
 Seen on Intel Iris Xe with Mesa 26.x on OpenGL, with Polydium 1.4.24 and 1.4.25. The Intel Mesa driver reads a GPU buffer before Polydium finishes copying it, which hangs the GPU.
 
-**Workaround:** A fix is coming in the next Polydium release. Until then, set **Indirect Terrain Draws** (`glIndirectTerrain`) to off in the Polydium settings, or roll back to Polydium 1.4.23.
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+
+**Workaround:** Temporary, until the fix ships: set **Indirect Terrain Draws** (`glIndirectTerrain`) to off in the Polydium settings. Open a support ticket with your latest.log so we can track it.
 
 ### Camera snaps back or cursor leaves the window (Wayland, Vulkan)
 
 On Wayland compositors without fifo-v1 (for example niri), SDL falls back to XWayland and the mouse grab does not hold on Vulkan. OpenGL works.
 
-**Workaround:** In the instance settings, set the wrapper command to:
+**Workaround:** Temporary, until the fix ships: in the instance settings, set the wrapper command to:
 
 ```
 env SDL_VIDEO_DRIVER=wayland
 ```
 
-Or use OpenGL.
+Open a support ticket with your latest.log so we can track it.
 
 ### Vulkan won't start after loading a resource pack (AMD, RADV)
 
 `VK_ERROR_DEVICE_LOST`, then a SIGSEGV in `vkEndCommandBuffer`. Cause not pinned yet.
 
-**Workaround:** Switch the Graphics API to OpenGL.
+**Workaround:** Temporary, until the fix ships: switch the Graphics API to OpenGL. Open a support ticket with your latest.log so we can track it.
 
 ### Stutter on OpenGL with an old AMD GPU
 
-Polydium's fence batching misbehaves on old AMD GPUs with Mesa radeonsi. Add `-Dpolydium.disable=FenceBatch` to the JVM arguments, or use Vulkan. See [Low FPS and stutter](modern-low-fps.md).
-
-### Vulkan can be faster
-
-Switching to Vulkan gave about +50 FPS for an NVIDIA user on Linux. See [Rendering settings and how-tos](settings-and-how-to.md#switch-between-vulkan-and-opengl).
+Polydium's fence batching misbehaves on old AMD GPUs with Mesa radeonsi. Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it. See [Low FPS and stutter](modern-low-fps.md#low-fps-or-stutter-on-opengl-fencebatch).
 
 ### 1.8.9: "Unable to access address of buffer" on every server join
 
@@ -100,4 +94,4 @@ Seen on PojavLauncher / MobileGlues with a Mali GPU on 26.2. The phone GPU lacks
 
 The game and audio keep running but the picture stops, often right after alt-tabbing. The Adreno Vulkan driver resets the GPU without reporting it, so the picture never comes back. A `swapchain out of date` line in the log is harmless.
 
-**Workaround:** Switch the Graphics API to OpenGL until a fix ships.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

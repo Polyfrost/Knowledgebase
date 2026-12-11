@@ -16,13 +16,7 @@ On older GPUs without Reflex or Anti-Lag 2 (for example older AMD Radeon cards),
 
 Seen on Intel and AMD integrated GPUs and older NVIDIA cards (for example GT 730), which have no Reflex or Anti-Lag 2. The software fallback waits for the GPU to go idle every frame, so CPU and GPU never overlap. FPS can drop a lot (for example 300 to 130 on an Intel iGPU), and any CPU hitch adds straight to frame time.
 
-### Workaround
-
-A fix is coming in the PolyReflex release after 0.2.3. Until then, do one of these:
-
-* Turn PolyReflex off in the mods list.
-* Add the JVM argument `-Dpolyreflex.off=true`.
-* On weak integrated GPUs, switch the Graphics API to OpenGL. It was faster there.
+Known bug. Fixed in the next PolyReflex update. Restart the launcher once it is out.
 
 When the fix ships, remove any PolyReflex jar you added by hand so the bundled one loads.
 
@@ -52,7 +46,7 @@ An older Polydium is loaded. Usually an old Polydium jar was added by hand, the 
 2. Turn the bundled Polydium back on in the instance's mod list.
 3. Use **Check for Updates** in OneClient so Polydium is 1.4.33 or newer.
 
-If it still fails, turn PolyReflex off and send the newest launcher log.
+If it still fails, open a support ticket with the newest launcher log.
 
 ## Don't use a third-party "Reflex" mod with PolyReflex
 

@@ -44,9 +44,9 @@ Error: a missing dependency, for example `tekst requires polydium >=1.4.29`, aft
 
 Updating bundled mods in game removes the jar the launcher placed. The launcher sees that as you removing it, so it switches the mod off, and later updates of that mod also arrive switched off.
 
-### Workaround
+### Solution
 
-In the launcher's Mods page, turn the switched-off mods (for example Polydium or WalksyLib) back on and remove duplicate copies. Update bundled mods through the launcher, not in game.
+Known bug, being fixed. In the launcher's Mods page, turn the switched-off mods (for example Polydium or WalksyLib) back on and remove duplicate copies. Open a support ticket with your latest.log so we can track it.
 
 ## "Sodium ... breaks Iris" after adding Sodium
 
@@ -68,9 +68,9 @@ Error: `IllegalStateException: Pose stack not empty` when you die or drop an ite
 
 The bundled ItemPhysic Lite clashes with other item-render mods you added, such as Item Scale, or full ItemPhysic with CreativeCore.
 
-### Workaround
+### Solution
 
-Remove the hand-added Item Scale / ItemPhysic / CreativeCore jars, or turn off ItemPhysic Lite in its config. A compatibility fix for ItemPhysic Lite is coming in an update.
+Known bug. Fixed in the next ItemPhysic Lite update. Restart the launcher once it is out. Until then, remove the hand-added Item Scale / ItemPhysic / CreativeCore jars.
 
 ## Damaged or corrupt files
 

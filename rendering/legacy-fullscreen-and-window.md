@@ -14,23 +14,19 @@ Argentum 1.1.0's default "overhanging" borderless mode breaks ShadowPlay capture
 
 ### Solution
 
-Update Argentum to 1.1.1 or newer (OneClient: restart the launcher). Borderless is the default there. On 1.1.0, switch the fullscreen mode to **Experimental Borderless**.
+Update Argentum to 1.1.1 or newer (OneClient: restart the launcher). Borderless is the default there.
 
 ## Alt-tab goes black, "Borderless" acts like exclusive fullscreen (NVIDIA)
 
 Since Argentum 1.1.1, Borderless makes the window exactly the size of the monitor. NVIDIA's OpenGL driver treats that like exclusive fullscreen, so alt-tab goes black.
 
-### Workaround
-
-Set **OneConfig > Argentum > General > Fullscreen Mode** to **Compatibility Borderless**, then press F11 twice.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Black flash when tabbing between two monitors
 
 **Experimental Borderless** uses a window the exact size of the monitor, which Windows treats like exclusive fullscreen.
 
-### Workaround
-
-Use the normal **Borderless** mode instead of Experimental Borderless.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Picture offset, desktop visible at the top left
 
@@ -52,17 +48,13 @@ A fix is coming in the Pylon release after 0.3.2. Update when it is out.
 
 Pylon ignores Essential's **Windowed Fullscreen** handling, so the window keeps its title bar or goes back to the old size after F11.
 
-### Workaround
-
-Turn off **Windowed Fullscreen** in the Essential settings until a Pylon update fixes it.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Hazy or washed-out picture, screenshots look fine
 
 Seen on Windows 11 with the Windhawk mod "Translucent Windows". It makes Windows use the game window's alpha channel, so the desktop shows through. F11 does not help.
 
-### Workaround
-
-Exclude `javaw.exe` from Windhawk's "Translucent Windows" mod, or turn that mod off. A Pylon fix is in progress.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## FPS dropped after a Pylon update
 

@@ -12,7 +12,7 @@ Microsoft re-published its JDK files under the same name, so the launcher's chec
 
 ### Solution
 
-Fixed in OneClient 2.13.1. Update (OneClient: restart the launcher), then retry. On an older launcher, picking another Java provider (Mojang runtime or Oracle) also works.
+Fixed in OneClient 2.13.1. Update (OneClient: restart the launcher), then retry.
 
 ## Java download fails with almost no disk space
 
@@ -47,17 +47,13 @@ Fixed in OneClient 2.14.1. Update (OneClient: restart the launcher). A pinned Ja
 
 Seen on 1.21.11 on an older Intel CPU, in compiled code. Compact object headers on Java 25 trigger it.
 
-### Workaround
-
-Add `-XX:-UseCompactObjectHeaders` to the instance JVM arguments.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Whole PC loses internet or the mouse freezes while the game runs
 
-Seen on 1.21.11 on a 2-core CPU with 8 GB RAM, only on Java 25. The cause is not known.
+Seen on 1.21.11 on a 2-core CPU with 8 GB RAM, only on Java 25.
 
-### Workaround
-
-Set the instance's Java to 21. FPS is a bit lower, but the freezes stop.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Windows on ARM
 

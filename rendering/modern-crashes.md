@@ -28,7 +28,7 @@ A resource pack or mod ships a shader that does not compile on Vulkan. OpenGL sk
 
 ### Solution
 
-Fixed in Polydium 1.4.40. Update (OneClient: restart the launcher). If you turned off Polydium, PolyBlur or other mods to get past the crash, turn them back on. On older versions, remove the pack or mod with the broken shader.
+Fixed in Polydium 1.4.40. Update (OneClient: restart the launcher). If you turned off Polydium, PolyBlur or other mods to get past the crash, turn them back on.
 
 ## Crash with Iris 1.12
 
@@ -39,8 +39,6 @@ Iris 1.12 changed a method Polydium calls.
 ### Solution
 
 Fixed in Polydium 1.4.35. Update (OneClient: restart the launcher), then turn Iris back on.
-
-If you are stuck on an older Polydium, go back to the Iris version bundled with OneClient (1.11.x).
 
 ## Crash: `NoClassDefFoundError: org/polyfrost/polydium/api/PolydiumText`
 
@@ -106,9 +104,9 @@ Update the NVIDIA driver to the newest one for your card. Older Kepler cards sti
 
 There are a few causes:
 
-* **GPU overclock.** Laptop vendor apps like MSI Dragon Center ("Extreme Performance", core or VRAM offsets) can make the GPU unstable. Turn off the overclock or performance mode, or set core and memory offsets to 0. Windowed mode also avoided the crash in one case.
+* **GPU overclock.** Laptop vendor apps like MSI Dragon Center ("Extreme Performance", core or VRAM offsets) can make the GPU unstable. Turn off the overclock or performance mode, or set core and memory offsets to 0.
 * **Polydium bug.** A device lost bug and a hang after device loss were fixed in Polydium updates (1.4.26 and a later release). Update (OneClient: restart the launcher).
-* **Linux AMD (RADV) after loading a resource pack.** Cause not pinned yet. Switch the Graphics API to OpenGL.
+* **Linux AMD (RADV) after loading a resource pack.** Cause not pinned yet. Temporary, until the fix ships: switch the Graphics API to OpenGL. Open a support ticket with your latest.log so we can track it.
 
 ## Crash: "5s timeout reached when waiting for VK semaphore"
 
@@ -130,19 +128,13 @@ Essential skips a frame swap when you press F2 while its screenshot toast is sti
 
 A fix is coming in the Polydium release after 1.4.30. Update when it is out.
 
-### Workaround
-
-Wait for Essential's screenshot toast to disappear before taking another screenshot, or switch the Graphics API to OpenGL.
-
 ## Crash with Melinoe (Vulkan)
 
 `EXCEPTION_ACCESS_VIOLATION` at `pc=0x0` right after the title screen.
 
 Melinoe's NanoVG renderer makes OpenGL calls while Polydium runs on Vulkan.
 
-### Workaround
-
-A Melinoe compatibility fix is coming in a Polydium update. Until then, switch the Graphics API to OpenGL.
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
 
 ## Crash placing a waypoint (wWaypoints)
 

@@ -28,18 +28,16 @@ Fixed in Hotwire 0.9.6.2. Update (OneClient: restart the launcher).
 
 Log line: `[Hotwire] a throw the crash net kept ended the world's join part way, so the world is left`. Hotwire swallowed an exception from another mod, so the real error never shows.
 
-### Solution
-
-Remove Hotwire and launch again to get the real crash report. Then fix or remove the mod that crashes.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Multiplayer will not connect or the multiplayer screen breaks
 
 Seen as `NoSuchMethodError ... createEntry$cherishedworlds_...` followed by Essential's `lateinit property essentialServerList has not been initialized`, or a crash in Essential's multiplayer screen. Hotwire toggling mods while the game runs can leave another mod half loaded. Old Hotwire 0.9.6.x had more of these. Hotwire 0.9.7.4 also fixes a message box on shutdown.
 
-### Workaround
-
-Update Hotwire. After toggling mods, restart the game before opening Multiplayer. If it keeps happening, turn Hotwire off.
+Known bug, being fixed. Update Hotwire (OneClient: restart the launcher). If it still happens, open a support ticket with your latest.log so we can track it.
 
 ## Hotwire turned off a mod
 
-If Hotwire turned off a mod such as Bobby (`NullPointerException` in Bobby `Worlds.processMerge`) or wWaypoints, the bug is in that mod or in a mod it clashes with, not in Hotwire. Leave it off or update it. See [Known mod conflicts](../oneclient/mod-conflicts.md).
+If Hotwire turned off a mod you added such as Bobby (`NullPointerException` in Bobby `Worlds.processMerge`), the bug is in that mod or in a mod it clashes with, not in Hotwire. Leave it off or update it. See [Known mod conflicts](../oneclient/mod-conflicts.md).
+
+If it turned off a mod OneClient ships, such as wWaypoints, that is a known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -28,7 +28,7 @@ HyBedWars **Height Overlay** (on by default) darkens blocks at the map's height 
 
 ## Mouse wheel moves item tooltips, or tooltips scroll by themselves
 
-The Tooltip Scroll mod does this on purpose. Turn it off in the OneConfig mod list, or use its keybinds instead of the wheel.
+The Tooltip Scroll mod does this on purpose. Use its keybinds instead of the wheel.
 
 ## Extra info in tooltips
 
@@ -48,11 +48,11 @@ Gnetum draws the HUD at a capped rate, split over passes, to save FPS. It is not
 
 ## Your own skin shows as the default skin
 
-Simple Nick Hider's **Hide Skin** option. Turn it off or disable the mod. If the skin is still default, close the game, delete `.minecraft/assets/skins` to clear the skin cache and relaunch.
+Simple Nick Hider's **Hide Skin** option. Turn it off. If the skin is still default, close the game, delete `.minecraft/assets/skins` to clear the skin cache and relaunch.
 
 ## Odd sounds when items drop
 
-LootBeams plays its own sounds for dropped items. Turn off LootBeams or its sound option.
+LootBeams plays its own sounds for dropped items. Turn off its sound option.
 
 ## Chat stutters in fights (HQ Tiers)
 
@@ -62,7 +62,7 @@ HQ Tiers rebuilds the whole chat history each time it fetches tier data (about 3
 
 Tekst's **String Quads** option bakes text colour into a texture, so the Hypixel pack's text shader cannot recolour it.
 
-Fixed in Tekst 2.2.0. Update Tekst. On older versions, turn off **String Quads** in Tekst's settings.
+Fixed in Tekst 2.2.0. Update (OneClient: restart the launcher).
 
 ## SkyBlock: left click acts like middle click in chests
 
@@ -78,7 +78,7 @@ Custom Glint overrides the pack's glint. Classic Glint only replaces armor glint
 
 ## Lag in Better Statistics Screen
 
-The stats screen does heavy work every frame at unlimited FPS. Set an FPS limit.
+The stats screen does heavy work every frame at unlimited FPS. Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## Bad hit registration compared to other clients
 
@@ -90,7 +90,7 @@ The subtitles come from the SoundFix mod, which only ships English text. Transla
 
 ## Game hangs on quit with Baritone or EffectMC
 
-Their shutdown threads are slow. Harmless. Wait or close the window, or remove those mods.
+Their shutdown threads are slow. Harmless. Wait or close the window.
 
 ## Game freezes when leaving a Flashback replay
 
@@ -102,8 +102,6 @@ They have no 26.3 builds yet, so they do not load. Play SkyBlock on the 26.2 ins
 
 ## Essential cosmetic shows skin outer layers on top
 
-Not fixed yet. Black Bar Concealer renames skin textures, so Essential cannot mask the layers.
+Black Bar Concealer renames skin textures, so Essential cannot mask the layers.
 
-### Workaround
-
-Turn off the jacket, sleeve and pants layers in Skin Customization.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

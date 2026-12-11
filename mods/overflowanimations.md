@@ -44,22 +44,22 @@ This is intended. The 1.7 equip animation does not re-equip when the stack count
 
 **[1.7] Offset Hurt Tilt Time** (on by default with the legacy preset) shifts the hurt tilt a tick early. The camera rolls on hit before the player moves.
 
-### Workaround
+### Solution
 
-Turn off **[1.7] Offset Hurt Tilt Time**. A proper fix is coming in an update.
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
 
 ## Hand swings when clicking items in server GUI menus (1.8.9)
 
 **Drop Item Swing** plays a swing when a menu closes with an item on the cursor. Servers do this when they swap menus (for example party menus).
 
-### Workaround
+### Solution
 
-Items > set **Drop Item Swing** to 1.8, or turn on **Disable Drop Item Swing in Containers**. A proper fix is coming in an update.
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
 
 ## Hand "pops" when swapping elytra or armor
 
 Caused by OverflowAnimations' equip animation.
 
-### Workaround
+### Solution
 
-Disable OverflowAnimations until the update with the instant armor swap fix is out.
+Known bug. The instant armor swap fix ships in the next OverflowAnimations update. Restart the launcher once it is out.

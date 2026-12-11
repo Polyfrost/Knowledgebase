@@ -26,7 +26,7 @@ Instances that share one `options.txt` and config can clash. A newer mod version
 
 ### Solution
 
-Keep the same mod versions across instances that share settings, or give each version its own settings. A OneConfig fix for the full reset is pending.
+The full reset is a known bug. Fixed in the next OneConfig update. Restart the launcher once it is out. Vanilla dropping too-new packs is vanilla behaviour: give each version its own settings.
 
 ## Shader Packs tab missing on 1.8.9
 

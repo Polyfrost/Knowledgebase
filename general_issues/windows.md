@@ -48,10 +48,7 @@ Undo the Hone tweaks (restore the Windows settings it changed).
 
 Cubes Without Borders "Borderless" mode makes the window cover the monitor exactly. Windows then switches it into fullscreen mode on every focus change, which flashes for about a second. Periodic flashes while the game is unfocused come from Ixeris's default raw input setting.
 
-### Workaround
-
-* Set the Cubes Without Borders fullscreen mode to Compatibility Borderless (`windows:windowed`), or use windowed mode.
-* For flashes while unfocused, set `messageOptimizationStrategy` to `THROTTLED` in `config/ixeris.toml`.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Slow server join from DNS
 

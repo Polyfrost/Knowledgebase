@@ -2,12 +2,14 @@
 
 ## TL;DR
 
-* Disable Fast Render
+* Known bug with Fast Render and Anti Aliasing. Open a ticket
 * Do not use "PojavLauncher"
 
-## Disable 'Fast Render' or 'Anti Aliasing'
+## 'Fast Render' or 'Anti Aliasing'
 
-Although this should be fixed, issues may still occur while using these features. This is because NanoVG (the tool we use for rendering our GUIs) use "framebuffers", which these features disable.
+Although this should be fixed, issues may still occur while using these features. This is because NanoVG (the tool we use for rendering our GUIs) use "framebuffers", which these features disable. Open a ticket in [our Discord](https://inv.wtf/polyfrost) with your `latest.log` so we can track it.
+
+Temporary, until the fix ships, turn these off:
 
 <figure><img src="../.gitbook/assets/Fast Render Screenshot.png" alt=""><figcaption><p>Located in "Options -> Video Settings -> Performance." To disable, click the "Fast Render" button.</p></figcaption></figure>
 

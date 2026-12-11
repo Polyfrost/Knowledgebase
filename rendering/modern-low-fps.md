@@ -22,47 +22,31 @@ Some GPUs still run worse on Vulkan:
 * **Intel Arc B580 (Windows):** about 20 FPS. The Intel Arc Windows Vulkan driver blocks about 45 ms on each frame. Windowed mode does not help. The same PC runs fine on Linux.
 * **Weak Intel integrated GPUs:** OpenGL was faster.
 
-### Workaround
-
-Switch to OpenGL: **Video Settings > Graphics API > OpenGL** (turn off "Prefer Vulkan").
+Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## Input feels delayed on Vulkan
 
 Mouse and keyboard feel delayed on Vulkan compared to OpenGL or other clients, mostly when GPU-bound (seen on a GTX 1050). Vulkan frame pacing is still being worked on.
 
-### Workaround
-
-Switch the Graphics API to OpenGL if input feels better there.
+Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## Low FPS or stutter on OpenGL (FenceBatch)
 
 FPS much lower than before (for example 300 to 100), or regular stutter, on OpenGL. Seen on 4-thread CPUs with little RAM, old AMD GPUs on Linux (Mesa radeonsi), and AMD GPUs running OpenGL over D3D12 (where it shows as flickering instead). Polydium's fence batching makes the game wait on the GPU on these setups.
 
-### Workaround
-
-Add this JVM argument in the instance's Java arguments:
-
-```
--Dpolydium.disable=FenceBatch
-```
-
-In one case FPS went from about 100 to 220. Switching to Vulkan also removed the stutter on the old AMD GPU.
+Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## Low FPS with Nvidium
 
 Nvidium turns off Sodium's normal terrain path on NVIDIA OpenGL, which skips Polydium's terrain batching. Nvidium does nothing on Vulkan.
 
-### Solution
-
-Remove Nvidium and set the Graphics API to Vulkan. FPS went up about 80% in one case.
+Known incompatibility, being looked at. Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## FPS drops with PolyBlur motion blur or ColorSaturation
 
 PolyBlur motion blur (Hybrid mode) and ColorSaturation each add full-screen GPU passes every frame, even when idle. One NVIDIA laptop went from 318 to 464 FPS with both off.
 
-### Workaround
-
-Turn off PolyBlur motion blur and ColorSaturation if FPS matters more to you. A PolyBlur fix for the idle cost is in progress.
+Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## 10 to 40 FPS with the Waypoints mod (26.3)
 
@@ -78,7 +62,7 @@ Reloading Iris shaders with no shader pack active made every chunk rebuild over 
 
 ### Solution
 
-Fixed in a Polydium update after 1.4.23. Update (OneClient: restart the launcher). On older versions, restart the game after an accidental reload.
+Fixed in a Polydium update after 1.4.23. Update (OneClient: restart the launcher).
 
 ## FPS slowly drops in a world (Vulkan)
 
@@ -103,11 +87,3 @@ Polydium's draw buffer grew to peak demand (up to 1 GB) and never shrank. Mods l
 ### Solution
 
 Fixed in Polydium 1.4.34. Update (OneClient: restart the launcher).
-
-## Low FPS on an Intel Mac with a Retina or 4K display (26.3)
-
-26.3 renders at full Retina pixel density, which is too heavy for the GPU.
-
-### Solution
-
-**Options > Video Settings > Sodium Extra > Extras**, tick **Reduce Resolution on macOS**, click Apply and restart the game. One user went from 90 to 320+ FPS.

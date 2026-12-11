@@ -8,17 +8,13 @@ description: macOS-specific issues, mostly blank windows and mods that misbehave
 
 The log shows `[gla] running pass-through because: gla does not support AppleMetalOpenGLRenderer`, or the game runs fine but nothing is drawn. On 1.8.9 the menus and GUI are invisible. The gla mod does not support the OpenGL renderer on macOS below 15.4. Navy is the OneClient lobby sky colour, so only the background clears reach the screen.
 
-### Workaround
-
-Disable gla in the instance's Mods page and relaunch, or update macOS to 15.4 or newer. Still present in gla 1.1.3.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it. macOS 15.4 or newer is not affected.
 
 ## Magenta or pink title screen with Vulkan
 
-Essential (seen with 1.5.2) does not render on the Vulkan backend on macOS (MoltenVK).
+Essential (seen with 1.5.2) does not render on the Vulkan backend on macOS (MoltenVK). Known incompatibility, being looked at.
 
-### Workaround
-
-Switch the graphics API to OpenGL while Essential is installed, or remove Essential. Report it to Essential.
+Remove Essential to play, and open a support ticket with your latest.log so we can add compat.
 
 ## Black strip at the top of the screen in borderless fullscreen
 
@@ -36,9 +32,7 @@ Remove Voxy on Apple Silicon Macs until Voxy ships macOS natives. `GL_INVALID_VA
 
 Slipstream presents frames itself, so Flashback's editor UI drawn after that never shows.
 
-### Workaround
-
-Disable Slipstream while using the Flashback editor. A fixed Slipstream build is in progress.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## `NoSuchMethodError` or `Ticking Particle` crash (QuickDraw)
 
@@ -50,4 +44,4 @@ Fabric Loader wrongly reports MacOS Input Fixes as incompatible. This is a known
 
 ## Big FPS drop with the inventory or chat open (Blur+)
 
-Blur+ blurs the whole screen behind in-game menus, which is costly at high Mac resolutions. Remove Blur+ or turn its blur off for in-game screens.
+Blur+ blurs the whole screen behind in-game menus, which is costly at high Mac resolutions. Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.

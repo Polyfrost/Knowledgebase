@@ -70,31 +70,31 @@ Lock them again with the lock icon in the HUD editor toolbar. Locked HUDs cannot
 
 The OneClient log says `Problematic mod installed: Exordium`. Exordium skips HUD frames, and VanillaHUD then caches an empty HUD. Exordium turns itself off while a screen is open, which is why the HUD comes back then. The hotbar can also flicker, or its slot outlines can float in the sky.
 
-### Workaround
+### Solution
 
-Remove Exordium (or VanillaHUD). A proper fix is in progress for the VanillaHUD release after 3.5.22.
+Known incompatibility. A fix is in progress for the VanillaHUD release after 3.5.22. Open a support ticket with your `latest.log` so we can track it.
 
 ## Scoreboard flashes every few frames (Intel iGPU, Gnetum)
 
 Cause not pinned down. Gnetum's HUD frame skipping is a suspect.
 
-### Workaround
+### Solution
 
-Try removing Gnetum while keeping VanillaHUD. Disabling VanillaHUD also stops it.
+Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
 
 ## Bold or coloured text overlaps with SkyOcean
 
 SkyOcean text replacements strip formatting codes, so VanillaHUD measures bold text too narrow.
 
-### Workaround
+### Solution
 
-Turn off SkyOcean text replacements. A proper fix is in progress.
+Known incompatibility, being fixed. Open a support ticket with your `latest.log` so we can track it.
 
 ## Fixed in the VanillaHUD release after 3.5.22
 
 These were confirmed fixed in test builds. Update once the release is out (OneClient: restart the launcher).
 
-* **Poppins font not centred in Title, Subtitle or Action Bar HUDs (1.8.9).** Until then, use the Minecraft font for these HUDs.
+* **Poppins font not centred in Title, Subtitle or Action Bar HUDs (1.8.9).**
 * **Mount hearts overlap the hunger bar, or hunger flickers while riding** (with Gnetum or Better Mount HUD).
 * **Tab list header lines with player heads fade out of sync or look darker.**
 * **Tab list names and scoreboard lines look dimmed on servers with custom fonts.** Text using a server pack font was drawn under the background.

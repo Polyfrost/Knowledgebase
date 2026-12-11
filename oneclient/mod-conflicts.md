@@ -4,7 +4,7 @@ description: Third-party mods known to crash or break OneClient and Polyfrost mo
 
 # Known mod conflicts
 
-If the game crashes, will not launch, or something breaks right after you added mods, check this list first. Removing the mod named here fixed the issue for users. If your mod is not listed, use [Binary search](../diagnosing_issues/binary_search.md) to find it. For mod options that only look like bugs, see [Third-party mod settings that look like bugs](../general_issues/third-party-mod-settings.md).
+If the game crashes, will not launch, or something breaks right after you added mods, check this list first and follow the fix for your mod. If your mod is not listed, use [Binary search](../diagnosing_issues/binary_search.md) to find it. For mod options that only look like bugs, see [Third-party mod settings that look like bugs](../general_issues/third-party-mod-settings.md).
 
 Hotwire may turn off the crashing mod instead of letting the game crash. See [Hotwire issues](../general_issues/hotwire.md).
 
@@ -32,7 +32,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Purxiy loader | Crash | Remove it. |
 | CustomMc / customminecraft | Crash (TitleScreen mixin on 1.21.6+) | Remove it. |
 | Smart FPS Booster | `NoSuchMethodError: KeyBinding.<init>(String, InputUtil$Type, int, String)` | Remove it. It was built for an older Minecraft. The OneClient crash dialog shows "A mod does not fit this version of Minecraft" for this kind of crash. |
-| Smart Block Placement 2.1, Clean F3 0.4.9 | `NoClassDefFoundError` or mixin target not found at startup | Built for another Minecraft version. Remove it or get the build for your version. |
+| Smart Block Placement 2.1 | `NoClassDefFoundError` or mixin target not found at startup | Built for another Minecraft version. Remove it or get the build for your version. |
+| Clean F3 0.4.9 | `NoClassDefFoundError` or mixin target not found at startup | Built for another Minecraft version. Delete a hand-added Clean F3 jar, the pack ships its own. If it is the bundled copy: Known bug, being fixed. Open a support ticket with your latest.log. |
 | Kind's Crystal Optimizer 1.6.3 | Crash at "Initializing game" on 26.x, `NoClassDefFoundError` for `class_8710` | Remove it. It is listed for 26.x but only works on 1.21.x. |
 | Spreak Indicator 0.2.2 | Crash on 26.2, missing `@Shadow getCameraPlayer` in `GuiMixin` | Remove it. Not updated for 26.2. |
 | WalksyLib 2.0.4 | `NoClassDefFoundError: main/walksy/lib/core/gui/impl/BaseScreen` | Update WalksyLib to 2.0.8 or newer. |
@@ -43,23 +44,23 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | skipservercheck | Mixin crash at startup | Remove it. It is a server-side mod. |
 | Spring Addon DAoT | `InvalidInjectionException: springdaot.mixins.json:dannys.ModNetworkingMixin` | Use versions that match your Danny's AoT, or remove the addon. |
 | viafabricplus-bedrock 1.2.0 | `NoClassDefFoundError: ...ProtocolSlot`, mixin failure in `MixinProtocolVersionMetadata` | Remove the bedrock addon until it updates, or downgrade ViaFabricPlus. |
-| Reese's Sodium Options, Sodium Extra, Silicon | `2 mods need Sodium` | Remove one of Reese's Sodium Options or Sodium Extra (each pins a different Sodium). Remove Silicon on 26.3, it only supports 1.21 to 1.21.11. |
+| Reese's Sodium Options, Sodium Extra, Silicon | `2 mods need Sodium` | Remove Reese's Sodium Options. It pins a different Sodium than the bundled Sodium Extra. Remove Silicon on 26.3, it only supports 1.21 to 1.21.11. |
 | Sodium or a Sodium add-on updated by hand | Fabric incompatible mods screen (for example "Sodium 0.9.4 incompatible with Iris 1.11.4", "Sodium Extra requires Sodium 0.9.2"), lobby breaks, crash on server join, `OcclusionCuller` mixin error | Keep the Sodium version the pack ships. Remove the hand-added Sodium or add-on and re-add it from Browse, or update Sodium, Iris and all add-ons together. |
-| Debugify or Client Commands (with ModernFix) | `MIXINEXTRAS:EXPRESSION is not a valid injection point specifier` | Remove Debugify (and Client Commands if it also fails). Or put `mixinextras-fabric-0.5.5.jar` from Maven Central in the mods folder so the newer MixinExtras wins. |
-| Packed Packs | `NullPointerException` ... `Config.get()` in `packed_packs MinecraftMixin.addAdditionalFolders` | The config is empty. Delete `OneClient/.minecraft/config/packed_packs/config.json` (the shared `.minecraft`, not the instance folder). Or remove Packed Packs. |
+| Debugify or Client Commands (with ModernFix) | `MIXINEXTRAS:EXPRESSION is not a valid injection point specifier` | Known bug, being fixed. Open a support ticket with your latest.log. Remove Client Commands if it fails. Temporary, until the fix ships: put `mixinextras-fabric-0.5.5.jar` from Maven Central in the mods folder so the newer MixinExtras wins. |
+| Packed Packs | `NullPointerException` ... `Config.get()` in `packed_packs MinecraftMixin.addAdditionalFolders` | The config is empty. Delete `OneClient/.minecraft/config/packed_packs/config.json` (the shared `.minecraft`, not the instance folder). |
 | Packed Packs | Game freezes | Update Fabric API to 0.141.7 or newer. |
 | Gamma Utils | `ArithmeticException: / by zero` in `SodiumConfigBuilder` | Open `config/gammautils.json` and set `"gammaStep"` above 0 (for example 5 or 10). |
-| CIT Resewn Continuation | `NullPointerException: Components not bound yet` on the title screen | Disable it until upstream fixes it. Triggered when another mod (for example HD Skins) draws an item on the title screen. |
+| CIT Resewn Continuation | `NullPointerException: Components not bound yet` on the title screen | Known bug, being fixed. Open a support ticket with your latest.log. Triggered when another mod (for example HD Skins) draws an item on the title screen. |
 | Meteor Client | `NullPointerException: Components not bound yet` (AutoTool `ItemListSetting.load`) | Report it to the Meteor developers. |
 | XaeroShare 1.3.1 | Crash or freeze on joining a world, `IndexOutOfBoundsException` at `InputConstants.isKeyDown` | Rebind XaeroShare's "Share" key in Controls, or remove XaeroShare. |
-| Random Cutscene 1.1.0 / 1.2.0 (with Iris) | `IllegalStateException: Tried to access entity ID before ID assignment` | Remove Random Cutscene (or Iris). |
+| Random Cutscene 1.1.0 / 1.2.0 (with Iris) | `IllegalStateException: Tried to access entity ID before ID assignment` | Remove Random Cutscene. |
 | Shoulder Surfing 5.3.1 with Iris 1.12.3 | `Cannot assign shadow shader SHADOW_TRANSLUCENT to main pipeline shouldersurfing:pipeline/glint_translucent` | Remove Shoulder Surfing until it updates. |
 | Distant Horizons 3.4.0 with Iris (26.3) | `Distant Horizons 3.4.0 breaks iris <1.11.99` | Downgrade Distant Horizons to 3.3.4 until a matching Iris release is out. |
-| Voxy with Iris on Vulkan | `IllegalStateException` at `voxy.client.TimingStatistics$TimeSampler.reset` every frame | Set Video Settings > Graphics API to OpenGL (or Default) and restart, or remove Voxy and keep Vulkan. |
+| Voxy with Iris on Vulkan | `IllegalStateException` at `voxy.client.TimingStatistics$TimeSampler.reset` every frame | Known incompatibility, being looked at. Open a support ticket with your latest.log. Remove Voxy until then. |
 | Voxy 0.2.20-beta (26.3) | Lobby falls back to the vanilla menu, worlds fail to load, `MixinTransformerError` on Sodium `DefaultChunkRenderer` | Disable Voxy until a version for the new Sodium (0.2.21+) is out. |
 | Devonian 1.37.9 | Crash entering SkyBlock dungeons, `Cannot dereference handle with no underlying resource` | Disable Devonian until a fixed version is released. |
 | Time & Weather Changer with wWaypoints | `NullPointerException` in `wwaypoints$openSneakSettings` when opening Time & Weather Changer settings | Remove Time & Weather Changer and use PolyTime and PolyWeather instead. |
-| ItemPhysic with ItemPhysic Lite | `Pose stack not empty` | Keep only one of them. Update ItemPhysic Lite Config to 1.2.2 or newer. |
+| ItemPhysic with ItemPhysic Lite | `Pose stack not empty` | Remove the hand-added ItemPhysic. Update ItemPhysic Lite Config to 1.2.2 or newer. |
 | Cosmetica | `NoSuchElementException` in `onSubmitNametag` | Remove Cosmetica. |
 | Mine Frame Gen | `Cannot configure a surface while it is acquired` | Remove Mine Frame Gen. |
 | Frostbyte Improved Inventory | Crash on shulker tooltip (`NullPointerException`) | Remove it. |
@@ -74,16 +75,16 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Mod | Symptom | Fix |
 | --- | --- | --- |
 | Nvidium (often with Voxy) | Low FPS, for example 700 down to 40 | Remove Nvidium (and Voxy) and use Polydium's Vulkan renderer instead. One user went from 40 to 529 FPS. |
-| mc-armor-hud, Armor Durability HUD | FPS loss | Remove it and use EvergreenHUD's Armor HUD. These read their config file from disk every frame. |
-| bauloo_styles | FPS spikes in a custom pack (12-26% of the render thread) | Remove it. If the stock OneClient instance runs fine, remove added mods until it is smooth. |
-| Bobby | Freeze of about 300 ms when the server teleports you or you change arena | Disable Bobby on PvP servers that move you often. |
-| Bobby with BactroMod | 1-2 second freezes | Remove both. |
-| Bobby with Hold That Chunk | Lower FPS on big packs | Remove both. |
-| Xaero's World Map and Simple Voice Chat | Short freeze on every server join, switch or disconnect | Remove or disable them if the freezes bother you. |
-| Krypton | Hard freezes on servers | Remove Krypton. |
+| mc-armor-hud, Armor Durability HUD | FPS loss | These read their config file from disk every frame. Known incompatibility, being looked at. Open a support ticket with a spark profile. EvergreenHUD's Armor HUD does the same job. |
+| bauloo_styles | FPS spikes in a custom pack (12-26% of the render thread) | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
+| Bobby | Freeze of about 300 ms when the server teleports you or you change arena | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
+| Bobby with BactroMod | 1-2 second freezes | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
+| Bobby with Hold That Chunk | Lower FPS on big packs | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
+| Xaero's World Map and Simple Voice Chat | Short freeze on every server join, switch or disconnect | Known bug, being fixed. Open a support ticket with a spark profile. |
+| Krypton | Hard freezes on servers | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Legacy Dynamic FPS (1.8.9) | FPS problems when the window is unfocused | Remove it. It clashes with the client's own background FPS handling. |
-| Blur+ | Big FPS drop with inventory or chat open | Remove it or turn off its blur for in-game screens. |
-| Better Statistics Screen | Lag in the stats screen | Set an FPS limit instead of Unlimited. |
+| Blur+ | Big FPS drop with inventory or chat open | Known bug, being fixed. Open a support ticket with a spark profile. |
+| Better Statistics Screen | Lag in the stats screen | Known bug, being fixed. Open a support ticket with a spark profile. |
 
 ## Other problems
 
@@ -91,29 +92,29 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | --- | --- | --- |
 | Krypton together with e4mc | Cannot join or open singleplayer worlds | Remove Krypton. |
 | Nvidium | Low FPS | Remove Nvidium and use Polydium's Vulkan renderer instead. |
-| gla (macOS older than 15.4) | 1.8.9 menus and GUI are invisible | Disable gla, or update macOS to 15.4 or newer. |
+| gla (macOS older than 15.4) | 1.8.9 menus and GUI are invisible | Update macOS to 15.4 or newer. On older macOS: Known bug, being fixed. Open a support ticket with your latest.log. |
 | BestSaturation resource pack | Armor trims look grey on 26.x | Disable the pack. It replaces the trim textures. |
-| Ixeris | Flashback replay camera will not rotate or moves in the pause menu | Remove Ixeris while using Flashback. A fix is in progress. |
-| Ixeris | Hotbar key + click (attribute swaps) not registering | Remove Ixeris. |
-| Ixeris | Mouse or camera randomly snaps | Disable Ixeris. |
-| Ixeris | Axiom editor panels cannot be resized, mouse jitter | Remove Ixeris while using Axiom, or set Ixeris `bufferedRawInput mouse=false` / `fullyBlockingMode=true`. |
-| Ixeris | Periodic black flashes while the game is unfocused | Set `messageOptimizationStrategy` to `THROTTLED` in `config/ixeris.toml`. See [Windows issues](../general_issues/windows.md). |
+| Ixeris | Flashback replay camera will not rotate or moves in the pause menu | Known bug, being fixed. Open a support ticket with your latest.log. |
+| Ixeris | Hotbar key + click (attribute swaps) not registering | Known bug, being fixed. Open a support ticket with your latest.log. |
+| Ixeris | Mouse or camera randomly snaps | Known bug, being fixed. Open a support ticket with your latest.log. |
+| Ixeris | Axiom editor panels cannot be resized, mouse jitter | Known bug, being fixed. Open a support ticket with your latest.log. |
+| Ixeris | Periodic black flashes while the game is unfocused | Known bug, being fixed. Open a support ticket with your latest.log. See [Windows issues](../general_issues/windows.md). |
 | Exordium | Hotbar, hearts and XP bar missing unless a menu is open | Remove Exordium. See [VanillaHUD known issues](../mods/vanillahud.md). |
-| Mint (1.8.9) | HUDs freeze and menus close while typing, `NoClassDefFoundError` for `PolyItemIcon` | Remove Mint. A fix is coming in the next OneConfig release. |
+| Mint (1.8.9) | HUDs freeze and menus close while typing, `NoClassDefFoundError` for `PolyItemIcon` | Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out. |
 | Keyyyyyyyy 3.2.0 (1.8.9) | Hotbar number keys stop working for a few seconds | Remove it. It turns on key repeat in game. |
-| Legacy GUI Blur with PolyBlur (1.8.9) | Inventory and screen go black | Remove Legacy GUI Blur and PolyBlur and restart. If it still happens, set NVIDIA "Threaded optimization" to Off. |
-| Better Screens (1.8.9) | Achievement lines draw outside the window, or content is clipped | Set Better Screens "container background opacity" above 0, or update once the fix is released. |
-| Smooth Loading Screen with Screencapper | Screenshots on every world switch | Remove Smooth Loading Screen, or turn off Screencapper > Saving > "Fast saving". |
+| Legacy GUI Blur with PolyBlur (1.8.9) | Inventory and screen go black | Remove Legacy GUI Blur and restart. If it still happens: Known bug, being fixed. Open a support ticket with your latest.log. |
+| Better Screens (1.8.9) | Achievement lines draw outside the window, or content is clipped | Known bug. Fixed in the next Better Screens update. Restart the launcher once it is out. |
+| Smooth Loading Screen with Screencapper | Screenshots on every world switch | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Impact Frames (older versions) | PolyPlus lobby GUI hidden | Update Impact Frames to 1.2.1.9-IMBLIND or newer. |
-| Simple Voice Chat 2.6.x | Kicked for exceeding the packet rate limit | Restart the game and disable it on strict servers until 2.7.0. See [Network and server issues](../general_issues/network-and-servers.md). |
-| Windows Priority Boost (MinecraftMMCSS) | Other apps' audio (Mumble, voice chat) gets choppy | Disable the mod. It starves other apps' audio threads. |
+| Simple Voice Chat 2.6.x | Kicked for exceeding the packet rate limit | Known bug. Fixed in Simple Voice Chat 2.7.0. Restart the launcher once it is out. See [Network and server issues](../general_issues/network-and-servers.md). |
+| Windows Priority Boost (MinecraftMMCSS) | Other apps' audio (Mumble, voice chat) gets choppy | It starves other apps' audio threads. Known bug, being fixed. Open a support ticket with your latest.log. |
 | OpSec Enhanced | Disconnect with `Rendersystem called from wrong thread` on server transfer | Remove OpSec Enhanced. |
-| tcdcommons 5.1.0 (Better Statistics Screen) | Disconnect on Minehut server switch | Remove Better Statistics Screen and tcdcommons. |
+| tcdcommons 5.1.0 (Better Statistics Screen) | Disconnect on Minehut server switch | Known bug, being fixed. Open a support ticket with your latest.log. |
 | NotSoEssential | Essential's buttons break | Remove NotSoEssential until a fixed release is out. |
-| Essential | Magenta title screen with Vulkan on macOS | Use OpenGL with Essential, or remove it. See [macOS issues](../general_issues/macos.md). |
-| Voxygen with Very Many Players | Voxy / Voxygen issues | Do not run them together. |
-| Third-party motion blur mod | Choppy or ghosted menus | Remove it and use PolyBlur instead. |
-| crosshairindicator | Crosshair 1 px off centre | Remove it. |
+| Essential | Magenta title screen with Vulkan on macOS | Known incompatibility, being looked at. Open a support ticket with your latest.log. See [macOS issues](../general_issues/macos.md). |
+| Voxygen with Very Many Players | Voxy / Voxygen issues | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
+| Third-party motion blur mod | Choppy or ghosted menus | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
+| crosshairindicator | Crosshair 1 px off centre | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | ReplayMod | Replays play back wrong on some servers (for example Minemen) | ReplayMod ignores bundled packets. Use Flashback instead. Polyfrost does not maintain ReplayMod. |
 | Flashback Extras 1.3.3 | Broken with Flashback 0.50.0 | Remove it until it updates. |
 | Xaero's World Map 1.5.4 (copied from Prism) | Outdated | Update Xaero's World Map. |

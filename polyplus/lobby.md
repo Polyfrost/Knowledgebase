@@ -28,9 +28,11 @@ Do not minimize the game while it starts, or restart the game. A PolyPlus fix is
 
 Dynamic FPS's "run garbage collector on state change" option, together with PolyPlus's Dynamic FPS support, runs a full garbage collection on every PolyPlus screen change. Large heaps make each one slow. Seen on 26.3.
 
-### Workaround
+### Solution
 
-A PolyPlus fix is in progress. Until then, do one of these:
+A PolyPlus fix is in progress. Open a support ticket with your `latest.log` so we can track it.
+
+Temporary, until the fix ships, do one of these:
 
 * Turn off the Dynamic FPS "run garbage collector" option.
 * Make a new instance with the same mods, so it starts with fresh configs.
@@ -39,17 +41,17 @@ A PolyPlus fix is in progress. Until then, do one of these:
 
 Voxy is installed and the shader pack supports Voxy (for example Solas or Complementary). Voxy has no renderer in the lobby, so the pack reads empty Voxy data and paints the terrain grey. The same conflict can also make the lobby fall back to the vanilla menu.
 
-### Workaround
+### Solution
 
-Turn off Voxy rendering, or remove Voxy. A PolyPlus fix is confirmed and ships in a PolyPlus update.
+Known incompatibility. Fixed in the next PolyPlus update. Restart the launcher once it is out.
 
 ## Title screen shows only the blurred background, or a blue tint and a blurred box
 
 Impact Frames skips drawing the GUI on screens that cannot be closed with Esc. The PolyPlus title screen and lobby are such screens.
 
-### Workaround
+### Solution
 
-Remove Impact Frames. A PolyPlus compatibility fix is in progress.
+A PolyPlus compatibility fix is in progress. Open a support ticket with your `latest.log` so we can track it. Temporary, until the fix ships: remove Impact Frames.
 
 ## Lobby drawn in one corner or only part of the window, or heavy stutter
 
@@ -57,15 +59,15 @@ The third-party RenderScale mod resizes the render targets. That breaks the lobb
 
 ### Solution
 
-Remove RenderScale.
+Known incompatibility, being looked at. Open a support ticket with your `latest.log` (and a spark profile for stutter) so we can track it.
 
 ## Main menu breaks with Controlify
 
 The PolyPlus menu does not fully support controller input.
 
-### Workaround
+### Solution
 
-Use the main menu button to switch back to the vanilla title screen.
+Known incompatibility, being looked at. Open a support ticket with your `latest.log` so we can track it.
 
 ## Lobby softlocks after pressing Back on the multiplayer page (Essential)
 
@@ -75,7 +77,7 @@ The lobby copied Essential's own Back and Refresh buttons. Back re-opened the lo
 
 ### Solution
 
-Fixed in upcoming PolyPlus and PolyCompose releases. Update once they are out.
+Known bug. Fixed in the next PolyPlus and PolyCompose updates. Restart the launcher once they are out.
 
 ## Discover button greyed out in the lobby (Essential)
 
@@ -99,7 +101,7 @@ The lobby is a real world lit like any other, so very high gamma (for example Ga
 
 ### Solution
 
-Fixed in the PolyPlus release after 2.5.4. The lobby now ignores gamma and night vision. Fullbright still works in worlds. On older versions, lower gamma while in the menu.
+Fixed in the PolyPlus release after 2.5.4. The lobby now ignores gamma and night vision. Fullbright still works in worlds. Update (OneClient: restart the launcher).
 
 ## Lobby "Real time" mode still bright after sunset
 

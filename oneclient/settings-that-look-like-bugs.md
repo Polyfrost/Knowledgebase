@@ -34,7 +34,7 @@ Re-enable the resource packs once. Keep PolyPlus up to date in every instance th
 
 ## One instance is much slower than another with the same mods
 
-Video settings differ per game folder. Check render distance, simulation distance, anisotropic filtering, biome blend and cloud range. The launcher does not set these. Lower them, or copy the options from the fast instance.
+Video settings differ per game folder. Check render distance, simulation distance, anisotropic filtering, biome blend and cloud range. The launcher does not set these. Copy the options from the fast instance.
 
 ## Bundled mods missing in game (motion blur, toggle sprint, etc.)
 
@@ -42,7 +42,7 @@ The mods were unticked during onboarding, or turned off on the Mods page. Open t
 
 ## Huge FPS loss with Iris but no shaders
 
-Iris costs FPS even with no shader pack active. Turn off Iris in the mod list if you do not use shaders. Iris is now off by default in OneClient.
+Iris costs FPS even with no shader pack active. Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## Loot beams on dropped items
 
@@ -54,7 +54,7 @@ It comes from the Jade mod. Turn off Jade on the instance's Mods page.
 
 ## Server list scrolls very slowly on 1.8.9
 
-Smooth Scrolling Refurbished limits scroll speed. Open OneConfig > Smooth Scrolling Refurbished and raise **Scroll Strength** from 0.5 to about 1.0.
+Smooth Scrolling Refurbished's default **Scroll Strength** of 0.5 is too low. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Mouse feels smoothed or sensitivity feels wrong on 1.8.9
 
@@ -62,7 +62,7 @@ Raw input is on by default. Players used to Badlion or Lunar may feel this as sm
 
 ## Camera feels floaty on macOS with VSync off
 
-On 26.3 on Apple Silicon, VSync off makes Slipstream drop and repeat frames, which looks like mouse smoothing. Turn VSync on.
+On 26.3 on Apple Silicon, VSync off makes Slipstream drop and repeat frames, which looks like mouse smoothing. Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## Borderless fullscreen on macOS covers the menu bar
 
@@ -70,7 +70,7 @@ Intended. Borderless mode fills the whole screen, including the notch area. Use 
 
 ## Giant item texture after shrinking the hotbar in the HUD editor
 
-Gnetum's HUD downscaling causes it on some Intel GPUs. Turn off downscaling in Gnetum's settings.
+Gnetum's HUD downscaling causes it on some Intel GPUs. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## "Cloud sync is not available right now"
 

@@ -22,18 +22,8 @@ Boot the previous kernel (7.3.6-300.fc45) until a fixed kernel ships.
 
 ## FPS capped at 240 in fullscreen on Wayland
 
-### Workaround
-
-Launch with the environment variable `SDL_VIDEO_DRIVER=x11`.
+Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## Camera stops turning while keys still work
 
 The same thing happens in other games, so it is the compositor or input setup, not the client. Check your compositor and input settings. Restarting the game sometimes helps.
-
-## FPS drops near lots of coral (old Intel iGPU)
-
-Coral fans are large see-through models. Many of them overload a weak iGPU. Vanilla does the same.
-
-### Workaround
-
-Use a resource pack that hides coral models (for example a "No Coral FPS Boost" pack), or lower render distance.

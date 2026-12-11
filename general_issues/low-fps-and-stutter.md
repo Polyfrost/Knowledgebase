@@ -12,7 +12,6 @@ If the problem only happens with mods you added, see [Known mod conflicts](../on
 * Turn vsync off and set the FPS limit to unlimited (or a sensible cap, see below).
 * Use Vulkan if your GPU supports it.
 * Update your GPU drivers.
-* Try without Dynamic FPS.
 * On integrated GPUs, close Discord, Spotify and browsers.
 * When comparing with another client, use the same spot, the same settings and the same packs.
 * Still slow? Send a spark profile (`/sparkc profiler start`, then `/sparkc profiler stop`) and an F3 screenshot. See [Spark logs](../diagnosing_issues/spark.md).
@@ -41,7 +40,7 @@ Hybrid GPU handoff causes spikes. Other clients do the same.
 
 ### Workaround
 
-Cap FPS (about 120), plug the laptop in and use the max performance power mode.
+Plug the laptop in and use the max performance power mode.
 
 ## Low FPS on a laptop on battery
 
@@ -78,7 +77,6 @@ Task Manager shows memory near 100% (and on HDDs, disk at 100%). Windows pages m
 * Close browsers, Discord, Spotify and heavy antivirus while playing.
 * Do not give the game more than about half your RAM. 4 to 6 GB is enough for most packs. 14 GB on a 16 GB PC leaves nothing for Windows.
 * Reset RAM and Java arguments to the launcher defaults.
-* Use fewer mods and a lower render distance on low RAM PCs.
 * Make sure the Windows page file is on.
 
 ## Low FPS even though CPU and GPU usage look low
@@ -87,18 +85,15 @@ The game is limited by one thread (the render thread). One busy thread out of 16
 
 ### Solution
 
-Use Vulkan instead of OpenGL. One stock instance went from about 220-740 FPS to about 950-1270 FPS. In big custom packs, entity cosmetic mods cost the most in busy hubs (Entity Texture Features / Entity Model Features, WaveyCapes, Mount Opacity, Tier Tagger, PolyHitbox). Disabling them gave about 10-20% more FPS.
+Use Vulkan instead of OpenGL. One stock instance went from about 220-740 FPS to about 950-1270 FPS.
 
-## Weak or very old GPU
+In big custom packs, entity cosmetic mods cost the most in busy hubs. Known performance gap, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
-Old or entry level GPUs (for example GT 610, GT 710, GT 730, entry level laptop GPUs) are the limit. Other launchers get the same or lower FPS.
+## FPS drops with the inventory open (menu blur)
 
-### Solution
+The menu background blur is costly on old GPUs. One GT 610 dropped from 200 to 32 FPS.
 
-* Lower render distance first (about 6 to 8). It has the biggest effect.
-* Use fast leaves and packs without tall grass.
-* If FPS drops with the inventory open, set Menu Background Blur to 0 (or turn blur off in Blur+). One GT 610 went from 32 to 200 FPS.
-* Close background apps to cut spikes on 4-thread CPUs.
+Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## Integrated GPU shared with Discord or Spotify
 
@@ -136,9 +131,7 @@ Set the game back to Normal process priority.
 
 Hubs use many item display entities. With shaders, each one is drawn twice (main view and shadow pass). Lunar caches static entities, so it looks much faster in the same spot.
 
-### Workaround
-
-Turn off entity shadows in the shaderpack settings (for example Complementary Unbound or Reimagined). One user went from 50 to 80-90 FPS in the same hub.
+Known performance gap, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## Another client shows much higher FPS
 

@@ -14,7 +14,7 @@ gla (in the Performance bundle) needs macOS 15.4 or newer.
 
 ### Solution
 
-Update macOS to 15.4 or newer, or turn off gla in the instance's mod list.
+Update macOS to 15.4 or newer. On older macOS this is a known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## 1.8.9: crash in `AppleMetalOpenGLRenderer` / `setTexture`
 
@@ -34,4 +34,4 @@ Set RAM to 3072 MB. See [Low FPS, stutter and memory](performance-and-memory.md#
 
 ## Camera feels floaty, or borderless covers the menu bar
 
-Both are settings. See [Settings that look like bugs](settings-that-look-like-bugs.md).
+See [Settings that look like bugs](settings-that-look-like-bugs.md).

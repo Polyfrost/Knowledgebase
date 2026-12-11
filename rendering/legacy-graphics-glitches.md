@@ -4,7 +4,7 @@ description: 1.8.9 visual glitches with Argentum, Polydium, PolyBlur and other r
 
 # 1.8.9 graphics glitches
 
-Update first. In OneClient, restart the launcher so the pack picks up the latest Argentum and Polydium. If a glitch only appears with Argentum, disabling Argentum confirms it.
+Update first. In OneClient, restart the launcher so the pack picks up the latest Argentum and Polydium.
 
 ## Lobby shows no terrain, or is empty
 
@@ -18,9 +18,7 @@ Fixed in Argentum 1.1.2. Update (OneClient: restart the launcher).
 
 Seen on NVIDIA Optimus laptops. NVIDIA "Threaded optimization" breaks some of the draws Argentum uses. Argentum turns it off on its own for NVIDIA, but missed Optimus laptops.
 
-### Workaround
-
-NVIDIA Control Panel > **Manage 3D settings > Program settings > javaw.exe**, set **Threaded optimization** to **Off**. A fix is coming in an Argentum update.
+Known bug. Fixed in the next Argentum update. Restart the launcher once it is out.
 
 ## Inventory and GUI backgrounds fully black with blur mods
 
@@ -28,31 +26,25 @@ Legacy GUI Blur conflicts with PolyBlur.
 
 ### Workaround
 
-Remove Legacy GUI Blur and restart the game. If it is still black (seen on an NVIDIA Quadro), remove PolyBlur too, or set NVIDIA **Threaded optimization** to **Off** as above.
+Remove Legacy GUI Blur and restart the game. If it is still black (seen on an NVIDIA Quadro), open a support ticket with your latest.log so we can track it.
 
 ## Every menu is a flat dark screen, or the screen turns flat light blue (AMD)
 
 Seen on AMD Radeon GPUs: every menu is flat dark (iGPU), or the screen turns light blue when joining a server (RX 580 with an older driver). An Argentum framebuffer bug on AMD drivers.
 
-### Workaround
-
-Disable Argentum until the next Argentum release, which fixes it.
+Known bug. Fixed in the next Argentum update. Restart the launcher once it is out.
 
 ## Player skin garbled in the inventory preview, or burning players invisible
 
 The inventory player preview shows a wrong texture (atlas, glyph noise, white head), or players on fire have no body. It happens at random and lasts for the session. An Argentum 1.1.2 bug.
 
-### Workaround
-
-A fix is coming in the Argentum release after 1.1.2. Until then, disable Argentum.
+Known bug. Fixed in the next Argentum update. Restart the launcher once it is out.
 
 ## Leather or dyed armour shows grey or white
 
 On 1.8.9, coloured leather armour draws grey or white, like iron or white wool. An Argentum 1.1.2 bug.
 
-### Workaround
-
-A fix is coming in the Argentum release after 1.1.2. Until then, disable Argentum.
+Known bug. Fixed in the next Argentum update. Restart the launcher once it is out.
 
 ## Blocks invisible or white (old Intel GPU)
 
@@ -68,25 +60,19 @@ A fix is coming in an Argentum update. Until then, ask staff for a patched build
 
 The Mint (Bedwars) mod leaves the render state out of sync when it draws waypoint icons. Seen in first person with Argentum direct rendering off.
 
-### Workaround
-
-Disable the Mint mod until a compatible Argentum update ships.
+Known incompatibility, being looked at. Open a support ticket with your latest.log so we can track it.
 
 ## Team-coloured outlines show white (LegacyEntityGlow)
 
 Argentum 1.1.1 and newer entity instancing ignores how LegacyEntityGlow sets the team colour.
 
-### Workaround
-
-A fix is coming in an Argentum update. Until then, turn off **Argentum > Entity Instancing**.
+Known bug. Fixed in the next Argentum update. Restart the launcher once it is out.
 
 ## 3D skin layers look flat (LegacySkinLayers)
 
 Argentum entity instancing skips the code that draws 3D layers, and Sarcio's `mem.leak.uploaded_texture_image` option clears the skin image LegacySkinLayers reads.
 
-### Workaround
-
-Turn off Argentum entity instancing and Sarcio `mem.leak.uploaded_texture_image`.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Hard line between sky and void with shaders, custom sky cut at the horizon
 
@@ -100,9 +86,7 @@ A fix is coming in the next Argentum release. On older builds, make sure **Video
 
 `unexpected '}'` shader compile errors. The shader loader misread some shader lines, which broke entities, hand, terrain and blocks.
 
-### Workaround
-
-A fix is coming in an Argentum update. Until then, use another shader pack, such as BSL.
+Known bug. Fixed in the next Argentum update. Restart the launcher once it is out.
 
 ## F3 text flickers or vanishes with the pause menu open
 
@@ -124,9 +108,7 @@ Legacy Starlight computes light a tick late, so Argentum rebuilds the chunk with
 
 Sarcio's "delay close projectiles" render fix also hides the fishing bobber for its first 2 ticks.
 
-### Workaround
-
-Turn off the delay close projectiles render fix in the Sarcio settings until a fixed Sarcio ships.
+Known bug. Fixed in the next Sarcio update. Restart the launcher once it is out.
 
 ## Wrapped chat line loses its first part (Chatting)
 

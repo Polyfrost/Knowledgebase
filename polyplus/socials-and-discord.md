@@ -44,13 +44,9 @@ Log spam while minimized: `Couldn't configure surface` / `Couldn't acquire next 
 
 Shift + \` is Discord's "Toggle Overlay Lock" hotkey. It was also the default PolyPlus Socials key. Discord takes focus and Windows minimizes the game when it is in exclusive fullscreen.
 
-### Workaround
+### Solution
 
-A PolyPlus update changes the default Socials key to Shift + K. Until then, do one of these:
-
-* Rebind the PolyPlus Socials key, for example to Shift + K.
-* Switch to borderless fullscreen.
-* Turn off the Discord in-game overlay for Java.
+Known bug. The next PolyPlus update changes the default Socials key to Shift + K. Restart the launcher once it is out.
 
 ## Friends list empty in game
 
@@ -96,9 +92,9 @@ Turn off **Share My Server With Party** in the PolyPlus party settings (OneConfi
 
 The server counts an open launcher as a PolyPlus user. Seen on 1.8.9.
 
-### Workaround
+### Solution
 
-Close the launcher after starting the game.
+Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
 
 ## Poly+ sign-in or connection fails
 

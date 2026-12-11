@@ -19,7 +19,6 @@ PolyHitbox takes over F3+B. With the show condition on **Always**, F3+B only fli
 ### Solution
 
 * Set the show condition to **Toggled** so F3+B hides and shows boxes.
-* Or disable PolyHitbox to get vanilla F3+B.
 * On laptops, fn+F3+B may not reach the game as F3 held. Turn on fn lock.
 
 ## "Different Color on Hover" does nothing

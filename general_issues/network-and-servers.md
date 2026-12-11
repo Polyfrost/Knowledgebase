@@ -36,9 +36,7 @@ The server's Axiom plugin. Remove the Axiom client mod or ask the server.
 
 Your log is full of `[voicechat] Connection timeout`. Simple Voice Chat 2.6.x keeps sending packets after a voice timeout until the server kicks you. Long freezes (for example from full RAM) can start the timeout.
 
-### Workaround
-
-Fully restart the game. Disable Simple Voice Chat on strict servers until a fixed release (2.7.0) is out for your version, then update.
+Known bug. Fixed in the next Simple Voice Chat update (2.7.0). Restart the launcher once it is out.
 
 ## Slow server join
 

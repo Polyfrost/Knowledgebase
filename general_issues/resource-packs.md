@@ -29,15 +29,13 @@ High resolution and high geometry packs cost far more than the client itself:
 
 ### Solution
 
-Turn packs off and compare FPS in the same spot. Drop the heaviest packs when using shaders. Keep Sodium Video Settings > Performance > **Animate Only Visible Textures** on. When comparing against another client, use the same packs, spot and time of day.
+Keep Sodium Video Settings > Performance > **Animate Only Visible Textures** on. When comparing against another client, use the same packs, spot and time of day. If FPS is still low, open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## Running out of video memory with a sky pack (Vulkan)
 
-Nuit loads every sky texture up front, so large sky packs use a lot of VRAM. A fix is in progress in Nuit.
+Nuit loads every sky texture up front, so large sky packs use a lot of VRAM.
 
-### Workaround
-
-Use a lighter sky resource pack.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Hurt heart flash missing (1.8.9)
 
@@ -49,7 +47,7 @@ A "clear inventory" PvP pack. Disable it or use another inventory texture.
 
 ## Container GUIs look wrong with a dark GUI pack
 
-An OptiGUI bug with Recolourful Containers DARK. Remove OptiGUI or the pack until OptiGUI fixes it.
+An OptiGUI bug with Recolourful Containers DARK. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Text garbled after a server resource pack loads
 
