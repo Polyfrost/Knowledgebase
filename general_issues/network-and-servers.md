@@ -4,6 +4,10 @@ description: Disconnects, ping spikes and join errors caused by the network or t
 
 # Network and server issues
 
+## Glowing outline missing on a server
+
+Your glowing outline shows in singleplayer but not on a server. The server is not sending the glowing effect. This is server side, not a client bug.
+
 ## `Connection reset` kicks or huge ping spikes
 
 `Internal Exception: java.net.SocketException: Connection reset`, or ping in the tens of thousands of ms before a disconnect (sometimes with a `DecoderException` about an unknown packet id). The server or the network sends a reset. Other clients and vanilla do the same. If every connection drops at the same second, it is your local network.

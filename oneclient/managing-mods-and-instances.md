@@ -4,6 +4,18 @@ description: How to add, update, remove and import mods, modpacks and instances 
 
 # Managing mods and instances
 
+## Hit colour and hitbox mods are already included
+
+You do not need to install a hit colour or hitbox mod. Hit colour is in OverflowAnimations (**Other > Hit Color Style**), and custom hitboxes are in PolyHitbox. Both ship with OneClient.
+
+## OneClient mods gone on a 1.21.10 instance
+
+OneClient no longer ships 1.21.10. On the next launch, a 1.21.10 instance loses its OneClient mods and starts as plain Fabric. A launcher fix that keeps the mods on retired versions is in progress.
+
+### Solution
+
+Create a new instance on 1.21.11 or newer. Copy `saves`, `servers.dat` and any mods you added yourself from the old instance.
+
 ## Adding your own mods
 
 Yes, you can add your own mods to any instance.

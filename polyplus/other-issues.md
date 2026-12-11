@@ -4,6 +4,12 @@ description: Smaller PolyPlus issues, missing features and settings questions.
 
 # Other PolyPlus issues
 
+## "Profiler operation failed unexpectedly" in chat after being AFK
+
+The message shows up when you move after being AFK on a server, even though you did not start spark. PolyPlus runs a quiet spark profile while you are AFK, and stopping it can make spark print this error. It is harmless.
+
+Known bug, being fixed.
+
 ## "Now playing" media card missing
 
 The PolyPlus media card needs EvergreenHUD, and EvergreenHUD is disabled.

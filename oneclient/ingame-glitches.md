@@ -6,6 +6,12 @@ description: Graphics corruption, black menus, fullscreen and other in-game glit
 
 For the launcher window itself being black, see [Launcher window is black or blank](launcher-black-window.md).
 
+## Shift+P does not open vanilla video settings (26.x, Windows and Linux)
+
+Pressing Shift+P in Video Settings to switch to the vanilla screen does nothing. MacOS Input Fixes 1.16 adds an empty option on systems that are not macOS, and the vanilla screen fails to load.
+
+Known bug. Fixed in the next MacOS Input Fixes update. Restart the launcher once it is out.
+
 ## Rainbow horizontal lines over the whole screen (26.3, AMD, Vulkan)
 
 Seen on AMD Radeon RX 6000 series GPUs with Vulkan. It is linked to the launcher's force fullscreen option.
