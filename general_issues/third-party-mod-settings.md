@@ -54,6 +54,10 @@ Simple Nick Hider's **Hide Skin** option. Turn it off. If the skin is still defa
 
 LootBeams plays its own sounds for dropped items. Turn off its sound option.
 
+## Small angels follow you and talk in chat
+
+PVP Optimizer adds these on purpose. Turn them off in its settings, or remove it.
+
 ## Chat stutters in fights (HQ Tiers)
 
 HQ Tiers rebuilds the whole chat history each time it fetches tier data (about 300 ms stutters). Turn off its "chat stats" setting.
