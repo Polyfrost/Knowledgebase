@@ -103,5 +103,6 @@
 
 ## Internal Policies
 
+* [Support Policy](internal\_policies/support-policy.md)
 * [Suggestion Tags](internal\_policies/suggestion-tags.md)
 * [Ticket Management](internal\_policies/ticket-management.md)
