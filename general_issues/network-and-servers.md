@@ -36,6 +36,10 @@ Join with a custom instance on the server's own Minecraft version.
 
 The server's Axiom plugin. Remove the Axiom client mod or ask the server.
 
+## Kicked with a `map_item_data` decode error
+
+Moonlight Lib changes map packets and needs to be on the server too. Remove it and the mods that need it.
+
 ## Kicked for exceeding the packet rate limit
 
 Your log is full of `[voicechat] Connection timeout`. Simple Voice Chat 2.6.x keeps sending packets after a voice timeout until the server kicks you. Long freezes (for example from full RAM) can start the timeout.
