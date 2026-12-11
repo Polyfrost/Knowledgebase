@@ -48,7 +48,7 @@ Fixed in ForgeCompat 1.1.7. Update (in Prism, reimport the pack).
 
 ## PolyZoom: zoom sensitivity not lowered with Aim Utils (1.8.9)
 
-Aim Utils 1.5 overrides mouse sensitivity, which drops PolyZoom's sensitivity change. Known incompatibility. Fixed in the next PolyZoom update. Restart the launcher once it is out.
+Aim Utils 1.5 overrides mouse sensitivity, which drops PolyZoom's sensitivity change. Known incompatibility. Fixed in the next Aim Utils update. Update Aim Utils once it is out.
 
 ## Freelook zooms out instead of switching instantly
 
