@@ -100,6 +100,16 @@ Occlusion culling used the previous frame after a perspective change. A fix is c
 
 An Argentum sky colour bug. A fix is coming in an Argentum update.
 
+## Sky and fog flash black as you move (Zelkam pack)
+
+The sky and fog keep switching between their normal colour and black when you walk or jump, usually around y=68–73. Seen with the Zelkam pack, but any pack with custom sky colours can do it.
+
+The pack's sky and fog colour images (`sky0.png` and `fog0.png`) have black areas in them. Cera reads one pixel from each, and which pixel depends on your height and biome, so moving can land you on a black one. OptiFine blends nearby pixels together, which is why the pack looks fine there.
+
+### Solution
+
+This is a problem with the pack and won't be fixed in Cera. Remove the broken images from the pack: unzip it in your `resourcepacks` folder, then delete `sky0.png` and `fog0.png` from `assets/minecraft/mcpatcher/colormap/`.
+
 ## Broken blocks leave a black spot briefly
 
 Legacy Starlight computes light a tick late, so Argentum rebuilds the chunk with no light. A fix is coming in a Legacy Starlight update.
