@@ -38,7 +38,7 @@ The Keystrokes HUD only refreshed key names when its own config changed.
 
 ### Solution
 
-Fixed in the EvergreenHUD release after 3.10.2. Update. The same release adds custom labels per key (for example LMB and RMB).
+Known bug. Proposed fix: [EvergreenHUD #327](https://github.com/Polyfrost/EvergreenHUD/pull/327). It also adds custom labels per key (for example LMB and RMB).
 
 ## Keystrokes light up and CPS counts while a GUI or chat is open
 

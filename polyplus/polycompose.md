@@ -62,7 +62,7 @@ PolyCompose recoloured cached text, but the new colours never reached the GPU.
 
 ### Solution
 
-Fixed in the PolyCompose release after 3.1.2. Update (OneClient: restart the launcher). Chroma on a white base colour always stays white.
+Known bug. Proposed fix: [PolyCompose #34](https://github.com/Polyfrost/PolyCompose/pull/34). Chroma on a white base colour always stays white.
 
 ## Images inside rounded panels do not show
 
