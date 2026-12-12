@@ -39,6 +39,9 @@ Turning a feature off for some hardware, or changing a default to avoid a broken
 ## Third-party mods
 
 * Name the mod that causes the problem in the ticket. We add compatibility on our side, or fix the other mod upstream.
+* A user turning a mod off is a workaround, not a fix. Write the fix in that mod (a patch or a pull request to its developer) and keep the ticket open until a release has it.
+* Mods bundled in OneClient (for example Hotwire, Sodium, Iris) are ours. Their bugs are our bugs.
+* "The developer needs to fix it" is never an answer on its own.
 * Only tell the user to remove a third-party mod when it truly cannot work: it crashes, stops the game launching, or conflicts with no way around it. These go on the launcher's bad mods list.
 * If a Polyfrost mod already does the same job, tell them to swap (for example Time & Weather Changer to PolyTime and PolyWeather).
 * VulkanMod and Nvidium: remove them and use Polydium's Vulkan renderer (Minecraft 1.21.11 and newer).
@@ -60,7 +63,7 @@ Close a ticket only when one of these is true:
 
 * The user confirmed a fix works.
 * A question that is not a bug is fully answered.
-* The cause is shown not to be ours.
+* The cause is shown not to be ours. A bug in a mod OneClient bundles, or in a mod the user cannot play without, does not count as "not ours": keep the ticket open until the fix ships.
 * The user cannot reproduce it and the logs are gone. Tell them to open a new ticket if it happens again.
 
 Do not close a ticket because the user found a workaround, or because they typed "close" while a bug or an FPS gap is still unexplained. Bot inactivity pings are not a reason to close either.

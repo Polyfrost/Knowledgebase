@@ -26,7 +26,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | totem_highlight 1.0.0 | `InvalidMixinException` (`HandledScreenMixin`) | Remove totem_highlight. |
 | HeroBot with SnapClip | Critical injection failure on `canSeeWorld` in WorldRenderer | Remove one of them. Removing SnapClip lets you keep HeroBot. |
 | Totem Party Popper with Totem Tweaks | `InjectionError ... tpp.mixins.json:TotemRenderMixin ... @ModifyConstant ... Scanned 0 targets` | Remove one of them. |
-| polinex-loader | Game exits with `exit code 173` | Remove polinex-loader and contact its developer. |
+| polinex-loader | Game exits with `exit code 173` | Remove polinex-loader. |
 | Mods with `echoloader` | `UnsatisfiedLinkError: An Application Control policy has blocked this file` in preLaunch of mod `echoloader` | Remove that mod. It extracts an unsigned DLL that Windows blocks. |
 | Velaris.jar (mod id `clumps`) | JVM crash, `hs_err` log points at Velaris.jar | Remove Velaris.jar. |
 | Purxiy loader | Crash | Remove it. |
@@ -51,7 +51,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Packed Packs | Game freezes | Update Fabric API to 0.141.7 or newer. |
 | Gamma Utils | `ArithmeticException: / by zero` in `SodiumConfigBuilder` | Open `config/gammautils.json` and set `"gammaStep"` above 0 (for example 5 or 10). |
 | CIT Resewn Continuation | `NullPointerException: Components not bound yet` on the title screen | Known bug, being fixed. Open a support ticket with your latest.log. Triggered when another mod (for example HD Skins) draws an item on the title screen. |
-| Meteor Client | `NullPointerException: Components not bound yet` (AutoTool `ItemListSetting.load`) | Report it to the Meteor developers. |
+| Meteor Client | `NullPointerException: Components not bound yet` (AutoTool `ItemListSetting.load`) | Meteor is a cheat client. It is not supported. |
 | XaeroShare 1.3.1 | Crash or freeze on joining a world, `IndexOutOfBoundsException` at `InputConstants.isKeyDown` | Rebind XaeroShare's "Share" key in Controls, or remove XaeroShare. |
 | Random Cutscene 1.1.0 / 1.2.0 (with Iris) | `IllegalStateException: Tried to access entity ID before ID assignment` | Remove Random Cutscene. |
 | Shoulder Surfing 5.3.1 with Iris 1.12.3 | `Cannot assign shadow shader SHADOW_TRANSLUCENT to main pipeline shouldersurfing:pipeline/glint_translucent` | Remove Shoulder Surfing until it updates. |
@@ -72,6 +72,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Cart Optimizer | `ConcurrentModificationException` in `ExplosionOptimizer.processPendingExplosions` | Remove Cart Optimizer. |
 | Unstable Kingdoms 1.0.53 with C2ME | Crash at startup (`Bootstrap`), `BlendedNoiseMixin` `@WrapOperation` cannot inject | Remove Unstable Kingdoms until it updates. |
 | Vitrail 0.13.0-beta | `MixinShaderChunkRenderer` fails to apply on Sodium 0.9.4 | Built for another Sodium. Remove Vitrail until it updates. |
+| Pickup Animations 1.0 with SkyHanni 9.8.0 (26.2) | `Matrix3x2fStack` push limit crash in item decorations, often after earlier recovered crashes | Known incompatibility, being looked at. Remove Pickup Animations if the game will not stay open. |
 | Opticore 1.1.2.3 (26.2) | `NoClassDefFoundError: ...LevelRenderPassRenderContext` at startup | Remove Opticore. |
 | Dawn or Feather client jars (for example `dawn-standalone.jar`) | Crash on launch, misleading Sodium, mixin or "Failed to open pack" errors | Remove the other client's jars from the mods folder. |
 
@@ -87,6 +88,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Bobby with Hold That Chunk | Lower FPS on big packs | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Xaero's World Map and Simple Voice Chat | Short freeze on every server join, switch or disconnect | Known bug, being fixed. Open a support ticket with a spark profile. |
 | Simple Voice Chat (1.21.11) | Input freezes for a few seconds on the first singleplayer world join | Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
+| Reflex AntiLag (OpenGL) | Game freezes about 20 seconds when switching shader packs | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Krypton | Hard freezes on servers | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Legacy Dynamic FPS (1.8.9) | FPS problems when the window is unfocused | Remove it. It clashes with the client's own background FPS handling. |
 | Blur+ | Big FPS drop with inventory or chat open | Known bug, being fixed. Open a support ticket with a spark profile. |
@@ -116,7 +118,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Windows Priority Boost (MinecraftMMCSS) | Other apps' audio (Mumble, voice chat) gets choppy | It starves other apps' audio threads. Known bug, being fixed. Open a support ticket with your latest.log. |
 | OpSec Enhanced | Disconnect with `Rendersystem called from wrong thread` on server transfer | Remove OpSec Enhanced. |
 | tcdcommons 5.1.0 (Better Statistics Screen) | Disconnect on Minehut server switch | Known bug, being fixed. Open a support ticket with your latest.log. |
-| LabyVoice 0.15.0 | Empty panel on the title screen | Caused by LabyVoice. Report it to its developer. |
+| LabyVoice 0.15.0 | Empty panel on the title screen | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | NotSoEssential | Essential's buttons break | Remove NotSoEssential until a fixed release is out. |
 | Essential | Magenta title screen with Vulkan on macOS | Known incompatibility, being looked at. Open a support ticket with your latest.log. See [macOS issues](../general_issues/macos.md). |
 | Voxygen with Very Many Players | Voxy / Voxygen issues | Known incompatibility, being looked at. Open a support ticket with your latest.log. |

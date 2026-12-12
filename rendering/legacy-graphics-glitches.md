@@ -30,9 +30,9 @@ Remove Legacy GUI Blur and restart the game. If it is still black (seen on an NV
 
 ## Every menu is a flat dark screen, or the screen turns flat light blue (AMD)
 
-Seen on AMD Radeon GPUs: every menu is flat dark (iGPU), or the screen turns light blue when joining a server (RX 580 with an older driver). An Argentum framebuffer bug on AMD drivers.
+Seen on AMD Radeon GPUs: every menu is flat dark (iGPU), or the whole window turns flat sky colour or light blue with no terrain or HUD when joining a server (older AMD GPUs and drivers). An Argentum framebuffer bug on AMD drivers.
 
-Known bug. Fixed in the next Argentum update. Restart the launcher once it is out.
+Fixed in Argentum 1.2.0. Update (OneClient: restart the launcher).
 
 ## Player skin garbled in the inventory preview, or burning players invisible
 
