@@ -78,3 +78,7 @@ Chat Text Opacity is set very low (for example 10%).
 ### Solution
 
 Open Options > Chat Settings and raise **Chat Text Opacity**.
+
+## Only the space key works in game
+
+A Chinese (or other IME) input method is active. Vanilla does the same. Switch the keyboard input to English while playing.

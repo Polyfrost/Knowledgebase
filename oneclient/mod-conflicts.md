@@ -66,6 +66,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Frostbyte Improved Inventory | Crash on shulker tooltip (`NullPointerException`) | Remove it. |
 | Sodium LOD Renderer Fixer with Bobby | Crash | Remove one of them. |
 | VulkanMod (and RRLS) | Crash or hang at startup (xaerolib mixin clash) | Remove VulkanMod and RRLS. OneClient has its own Vulkan backend (Polydium). |
+| Essential (1.21.11, Vulkan) | `ClassCastException` `VulkanGpuTexture` cannot be cast to `GlTexture` in `TintVanillaButtonsEffect`, on the main menu or Esc menu | Fixed in Polydium 1.4.41. Update (OneClient: restart the launcher). |
 | Essential | Random JVM crash (heap corruption in a compiler thread) | Disable Essential. |
 | Old Tekst jar | Game will not launch | Delete the old Tekst file from the mods folder. |
 | Cart Optimizer | `ConcurrentModificationException` in `ExplosionOptimizer.processPendingExplosions` | Remove Cart Optimizer. |
@@ -114,6 +115,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Windows Priority Boost (MinecraftMMCSS) | Other apps' audio (Mumble, voice chat) gets choppy | It starves other apps' audio threads. Known bug, being fixed. Open a support ticket with your latest.log. |
 | OpSec Enhanced | Disconnect with `Rendersystem called from wrong thread` on server transfer | Remove OpSec Enhanced. |
 | tcdcommons 5.1.0 (Better Statistics Screen) | Disconnect on Minehut server switch | Known bug, being fixed. Open a support ticket with your latest.log. |
+| LabyVoice 0.15.0 | Empty panel on the title screen | Caused by LabyVoice. Report it to its developer. |
 | NotSoEssential | Essential's buttons break | Remove NotSoEssential until a fixed release is out. |
 | Essential | Magenta title screen with Vulkan on macOS | Known incompatibility, being looked at. Open a support ticket with your latest.log. See [macOS issues](../general_issues/macos.md). |
 | Voxygen with Very Many Players | Voxy / Voxygen issues | Known incompatibility, being looked at. Open a support ticket with your latest.log. |

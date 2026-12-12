@@ -31,4 +31,12 @@ The saved crosshair config is bad. In the crosshair settings, click reset to def
 
 ## Enemy crosshair never shows in Minemen duels
 
-The server puts both duel players on one team, so PolyCrosshair treats the opponent as a friend. A fix is coming in the next PolyCrosshair release (after 2.0.11).
+The server puts both duel players on one team, so PolyCrosshair treats the opponent as a friend. Known bug. Fixed in the next PolyCrosshair update (after 2.0.14). Restart the launcher once it is out.
+
+## Much lower FPS with PolyCrosshair
+
+PolyCrosshair decoded the crosshair image again every frame. On a fast PC this cut FPS from thousands to about 1000.
+
+### Solution
+
+Fixed in PolyCrosshair 2.0.14. Update (OneClient: restart the launcher).

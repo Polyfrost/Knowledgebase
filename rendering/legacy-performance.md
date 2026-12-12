@@ -39,3 +39,11 @@ Vanilla loads all chunks at once after a view distance change, and Sarcio droppe
 ### Solution
 
 A fix is coming in a Sarcio update. Update when it is out.
+
+## 0 FPS after a server resource pack downloads (1.8.9)
+
+Seen on servers whose pack has many CIT lore rules (for example Hyleria). The game freezes at 0 FPS once the server pack loads. Lunar is fine.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.

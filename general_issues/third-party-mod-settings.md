@@ -105,3 +105,7 @@ They have no 26.3 builds yet, so they do not load. Play SkyBlock on the 26.2 ins
 Black Bar Concealer renames skin textures, so Essential cannot mask the layers.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Stalls when tabbing back in (Dynamic FPS)
+
+Dynamic FPS **Run garbage collector** (off by default) forces a full garbage collection while the game is unfocused or hidden. Turn it off in both the unfocused and invisible settings.
