@@ -64,7 +64,7 @@ Smooth Scrolling Refurbished's default **Scroll Strength** of 0.5 is too low. Kn
 
 ## Mouse feels smoothed or sensitivity feels wrong on 1.8.9
 
-Raw input is on by default. Players used to Badlion or Lunar may feel this as smoothing. Turn raw input off in the mouse settings if you prefer the old feel.
+Raw input is on by default. Players used to Badlion or Lunar may feel this as smoothing. If you prefer the old feel, go to **Options > Controls** and click **Raw Input: ON** to turn it off.
 
 ## Camera feels floaty on macOS with VSync off
 
