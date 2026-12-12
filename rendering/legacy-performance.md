@@ -38,7 +38,7 @@ Vanilla loads all chunks at once after a view distance change, and Sarcio droppe
 
 ### Solution
 
-A fix is coming in a Sarcio update. Update when it is out.
+Known bug. Fixed in the next Sarcio update. Restart the launcher once it is out.
 
 ## 0 FPS after a server resource pack downloads (1.8.9)
 
