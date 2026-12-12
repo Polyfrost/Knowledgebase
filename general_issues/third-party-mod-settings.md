@@ -1,0 +1,111 @@
+---
+description: Options in third-party mods that users report as client bugs, and where to turn them off.
+---
+
+# Third-party mod settings that look like bugs
+
+For mods that crash or conflict, see [Known mod conflicts](../oneclient/mod-conflicts.md).
+
+## Camera stops turning or stays aimed one way (Tweakeroo)
+
+Tweakeroo's **Aim Lock** (`tweakAimLock`) is on. It cancels all turning. Snap Aim, Free Camera and Elytra Camera can do similar things. Open Tweakeroo's config (X+C) > Feature Toggles and turn off Aim Lock.
+
+## Very low FPS with Xaero's Minimap
+
+Xaero's Minimap **Safe Mode** rebuilds the minimap on the CPU every frame. Turn it off in Xaero's Minimap settings > Misc. If it is greyed out as "(Server-enforced)", the server forces it. In one case FPS went from about 120 to 480-600.
+
+## "OOF" hurt sound
+
+ViaFabricPlus settings > Visual > turn off "Replace hurt sound with OOF sound".
+
+## Attack cooldown indicator resets while mining
+
+Debugify's MC-118740 fix shows the real cooldown: digging really resets it, vanilla just hides that. To get the vanilla display back, turn off the MC-118740 fix in Debugify and restart.
+
+## Black or dark blocks at the Bed Wars build limit
+
+HyBedWars **Height Overlay** (on by default) darkens blocks at the map's height limit. HyBedWars config > Restylers > turn off Height Overlay or lower its opacity. HyBridge has the same overlay for The Bridge.
+
+## Mouse wheel moves item tooltips, or tooltips scroll by themselves
+
+The Tooltip Scroll mod does this on purpose. Use its keybinds instead of the wheel.
+
+## Extra info in tooltips
+
+That is Jade. Turn Jade off in the mods list.
+
+## "Blocked a silent command" toast
+
+The toast comes from GamblerPlus (its "Block silent commands" / AutopayGuard setting). It names whichever mod hooks command sending (for example PolyPlus or Architectury), not the mod that sent the command. Allow that mod in GamblerPlus settings, or turn off "Block silent commands". If you do not have GamblerPlus, search your mod configs for "silent command".
+
+## F3 shows a latency timeline
+
+Reflex AntiLag draws its timeline and latency numbers in F3. Turn those options off in Reflex AntiLag, or remove it.
+
+## F3 shows `HUD: 34 fps T: 60 (3 passes)`
+
+Gnetum draws the HUD at a capped rate, split over passes, to save FPS. It is not a cap on game FPS. Normal.
+
+## Your own skin shows as the default skin
+
+Simple Nick Hider's **Hide Skin** option. Turn it off. If the skin is still default, close the game, delete `.minecraft/assets/skins` to clear the skin cache and relaunch.
+
+## Odd sounds when items drop
+
+LootBeams plays its own sounds for dropped items. Turn off its sound option.
+
+## Chat stutters in fights (HQ Tiers)
+
+HQ Tiers rebuilds the whole chat history each time it fetches tier data (about 300 ms stutters). Turn off its "chat stats" setting.
+
+## Hypixel text colours switch back to vanilla colours (Tekst)
+
+Tekst's **String Quads** option bakes text colour into a texture, so the Hypixel pack's text shader cannot recolour it.
+
+Fixed in Tekst 2.2.0. Update (OneClient: restart the launcher).
+
+## SkyBlock: left click acts like middle click in chests
+
+LegacySkyblock's **Middle Click GUI Items** exclude list only matches English chest titles. In other languages, island chests are not excluded. Turn the option off, or switch the game language to English.
+
+## Song lyrics float in the world and shaders reflect them
+
+The Show The Lyrics mod draws lyrics as 3D text on purpose. Switch it to its 2D / HUD mode, or remove it.
+
+## Glint looks blocky or different
+
+Custom Glint overrides the pack's glint. Classic Glint only replaces armor glint. Remove Custom Glint if you do not want it.
+
+## Lag in Better Statistics Screen
+
+The stats screen does heavy work every frame at unlimited FPS. Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
+
+## Bad hit registration compared to other clients
+
+A broken config of a hit registration mod you added. Delete that mod's config file or remove the mod. Reinstall the instance if needed.
+
+## Subtitles are English only on 1.8.9
+
+The subtitles come from the SoundFix mod, which only ships English text. Translations need a SoundFix update.
+
+## Game hangs on quit with Baritone or EffectMC
+
+Their shutdown threads are slow. Harmless. Wait or close the window.
+
+## Game freezes when leaving a Flashback replay
+
+Flashback finishes work on exit. Wait, it recovers after a short time.
+
+## Skyblocker or SkyHanni features missing on 26.3
+
+They have no 26.3 builds yet, so they do not load. Play SkyBlock on the 26.2 instance until they update.
+
+## Essential cosmetic shows skin outer layers on top
+
+Black Bar Concealer renames skin textures, so Essential cannot mask the layers.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Stalls when tabbing back in (Dynamic FPS)
+
+Dynamic FPS **Run garbage collector** (off by default) forces a full garbage collection while the game is unfocused or hidden. Turn it off in both the unfocused and invisible settings.

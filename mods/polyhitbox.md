@@ -1,0 +1,54 @@
+---
+description: PolyHitbox settings and known issues.
+---
+
+# PolyHitbox
+
+## No hitboxes show
+
+PolyHitbox is off by default.
+
+### Solution
+
+OneConfig > PolyHitbox > turn on **Enabled**. Boxes then show without F3+B. If vanilla F3+B works but PolyHitbox still draws nothing on 1.21.11 with Vulkan, it is a known bug. Report it.
+
+## F3+B does not turn off hitboxes
+
+PolyHitbox takes over F3+B. With the show condition on **Always**, F3+B only flips the toggle and the boxes stay.
+
+### Solution
+
+* Set the show condition to **Toggled** so F3+B hides and shows boxes.
+* On laptops, fn+F3+B may not reach the game as F3 held. Turn on fn lock.
+
+## "Different Color on Hover" does nothing
+
+The hover color defaults to the same color as the normal outline (white).
+
+### Solution
+
+Pick a different hover color (the second color swatch). It only shows on the entity under your crosshair within reach.
+
+## Lines are thinner than in Combat Hitboxes
+
+PolyHitbox thickness is a multiple of vanilla line width (2.5 px), not pixels. Combat Hitboxes 4 equals PolyHitbox 1.6. **Thin Lines with Distance** (on by default) also makes far lines thinner.
+
+### Solution
+
+Divide the pixel value by 2.5. Turn off **Thin Lines with Distance** for a constant width.
+
+## View ray still shows after turning it off
+
+The line is usually the eye height line, not the view ray. If PolyHitbox **Enabled** is off, F3+B shows vanilla hitboxes with their own blue view arrow. A category with **Override General** on keeps its own view ray setting.
+
+### Solution
+
+Turn off **Eye Height** too, make sure PolyHitbox is **Enabled**, and check per-category overrides.
+
+## Hitboxes render wrong through glass (1.8.9)
+
+Depth bug. A fix is coming in the next PolyHitbox release.
+
+## Boat edges hidden at plank walls
+
+Depth bug at boat corners in PolyHitbox 1.4.5. A fix is coming in the next PolyHitbox release.

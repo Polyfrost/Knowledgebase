@@ -1,0 +1,46 @@
+---
+description: Help with PolyPlus events, the Christmas lobby and the advent calendar.
+---
+
+# Events and advent calendar
+
+## Christmas lobby, advent board or other event content missing
+
+There are two common causes.
+
+### Solution
+
+* **Online services are off.** Events need online services. Go to Settings > PolyPlus > Privacy and turn **Accept Terms of Service & Privacy Policy** back on. Then restart the game.
+* **PolyPlus is outdated.** Events were added after PolyPlus 2.3.0. Update PolyPlus (OneClient: restart the launcher so it pulls the current bundle).
+
+## Clicking the advent calendar on the Home page does nothing
+
+The advent doors can only be clicked on the **Events** page. The board on the Home page is not clickable. Resolution mods such as Rescale are not the cause.
+
+### Solution
+
+Open the Events page in the lobby and click the door there.
+
+## Advent door is locked or not open yet
+
+Each door opens at a fixed time for everyone. It does not open at midnight in your own time zone.
+
+### Solution
+
+Wait until the door's opening time, then try again.
+
+## "Link your Discord account" task shows unchecked
+
+The door has not opened yet. It shows "Revealed when it opens". Task progress is only checked on open doors.
+
+### Solution
+
+Wait until the door opens. The task then shows as done if your Discord is linked. To link Discord, see [Socials, party and Discord](socials-and-discord.md#how-to-link-discord).
+
+## "Play for X minutes" task counts time oddly
+
+Only time with the game open counts. Every screen counts, including the lobby, menus and being AFK. Time with only the OneClient launcher open does not count.
+
+### Solution
+
+Launch the game. Time in the lobby counts too.

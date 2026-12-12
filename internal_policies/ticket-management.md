@@ -15,6 +15,8 @@ If you see any form of someone asking for help in general in SkyClient or Polyfr
 
 We want to have as few tickets open as possible. In order to encourage completing tickets, we use the `/bump` command to ask the user if their issue is resolved. If so, then we wish to close the ticket.
 
+Only bump tickets that can be closed under the [Support Policy](support-policy.md#closing-tickets). A ticket where the user only has a workaround stays open until the fix ships.
+
 Here are some example scenarios of when to bump tickets.
 
 ### Scenario One

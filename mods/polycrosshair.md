@@ -1,0 +1,42 @@
+---
+description: PolyCrosshair settings and known issues.
+---
+
+# PolyCrosshair
+
+## The crosshair is tiny
+
+**Use Custom Scale** is on with Scale 1. It can be on in General, Normal, Friendly, Enemy, Elytra or Customize Vanilla Crosshair. The scale is divided by GUI scale, so 1 at GUI scale 3 is a third of the size.
+
+### Solution
+
+Turn off **Use Custom Scale** in every profile that has it on (check General too), or raise the scale. Small custom dot art is small by design. Raise **Grid Size** with **Grid Resize Stretch** for that.
+
+## A debug gizmo shows on the crosshair
+
+Customize mode is on. Turn off **Customize**.
+
+## Crosshair shows on the player in third person (F5)
+
+When the custom crosshair (Enabled or the Normal profile) is off, PolyCrosshair falls back to the vanilla crosshair. That follows **Customize Vanilla Crosshair** and its own **Show in Third Person** setting. The profile's Show in Third Person does nothing while Enabled is off.
+
+### Solution
+
+* Turn on **Enabled** (General tab) and the Normal profile, then turn off the profile's **Show in Third Person**.
+* If you use the vanilla crosshair, turn off **Show in Third Person** under Customize Vanilla Crosshair, or turn that section off.
+
+## Fixed crosshair disappears near enemies
+
+The saved crosshair config is bad. In the crosshair settings, click reset to default.
+
+## Enemy crosshair never shows in Minemen duels
+
+The server puts both duel players on one team, so PolyCrosshair treats the opponent as a friend. Known bug. Fixed in the next PolyCrosshair update (after 2.0.14). Restart the launcher once it is out.
+
+## Much lower FPS with PolyCrosshair
+
+PolyCrosshair decoded the crosshair image again every frame. On a fast PC this cut FPS from thousands to about 1000.
+
+### Solution
+
+Fixed in PolyCrosshair 2.0.14. Update (OneClient: restart the launcher).

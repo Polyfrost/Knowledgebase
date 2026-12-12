@@ -1,0 +1,68 @@
+---
+description: >-
+  How we answer support tickets: fix the cause instead of handing out
+  workarounds, what to tell users, and when a ticket can be closed.
+---
+
+# Support Policy
+
+OneClient ships its mods through launcher auto-update. When something we ship is broken, slow or has a bad default, the answer is a fix in code, not a workaround for the user. Every page in this knowledgebase follows these rules.
+
+## Never tell a user to
+
+* Disable or remove a mod that OneClient ships, or any Polyfrost mod.
+* Turn off or lower one of our features or settings to avoid a bug or get FPS back.
+* Switch from Vulkan to OpenGL, or stay on an older version.
+* Add JVM, GC or launcher flags to hide a stutter or crash.
+* Lower their settings, or accept that their GPU is too weak.
+
+If one of these makes the problem go away, that is useful information for the developers. Write it in the ticket, keep the ticket open, and let the user know it is being fixed.
+
+## What to tell the user instead
+
+* **Fix already released:** "Fixed in &lt;mod&gt; &lt;version&gt;. Restart the launcher to update."
+* **Fix made but not released:** "Known bug, the fix comes in the next update. Restart the launcher once it is out."
+* **Not fixed yet:** "Known bug, we're fixing it." Ask for `latest.log`, and a [spark profile](../diagnosing_issues/spark.md) for FPS issues.
+
+## A setting change "fixed" it
+
+Ask what they changed. If changing a default fixed it, the default is the bug. Report it so the default or the feature gets fixed for everyone.
+
+Turning a feature off for some hardware, or changing a default to avoid a broken code path, is a workaround too.
+
+## Low FPS
+
+* Lower FPS than another client (Lunar, Badlion, Feather and others) is our bug. Ask for the FPS in both clients in the same spot, and a spark profile from each where the client can run spark. Badlion cannot run spark, so ask for an FPS screenshot instead.
+* Check the spark profile was taken in a world, not the main menu or the PolyPlus lobby. If it was, ask for a new one in a world.
+* Do not answer with "lower your settings" or "your GPU is weak".
+
+## Third-party mods
+
+* Name the mod that causes the problem in the ticket. We add compatibility on our side, or fix the other mod upstream.
+* Only tell the user to remove a third-party mod when it truly cannot work: it crashes, stops the game launching, or conflicts with no way around it. These go on the launcher's bad mods list.
+* If a Polyfrost mod already does the same job, tell them to swap (for example Time & Weather Changer to PolyTime and PolyWeather).
+* VulkanMod and Nvidium: remove them and use Polydium's Vulkan renderer (Minecraft 1.21.11 and newer).
+* Deleting old jars the user added by hand, such as test builds, is fine. The launcher then restores the bundled version.
+* Unsupported Forge 1.8.9 mods: ask for the jar so support can be added.
+* Cheat clients get no compatibility work.
+
+## Feature requests
+
+Check whether something already does it: a OneClient setting or style, a mod we ship, or the main mod for that job. If so, point the user to it.
+
+## Translations
+
+Translations go through OneConfig's Crowdin. Send wording suggestions and missing languages there.
+
+## Closing tickets
+
+Close a ticket only when one of these is true:
+
+* The user confirmed a fix works.
+* A question that is not a bug is fully answered.
+* The cause is shown not to be ours.
+* The user cannot reproduce it and the logs are gone. Tell them to open a new ticket if it happens again.
+
+Do not close a ticket because the user found a workaround, or because they typed "close" while a bug or an FPS gap is still unexplained. Bot inactivity pings are not a reason to close either.
+
+Anticheat or screenshare tools that flag our mods are not closed either. Get the server or tool owner's contact so the flag can be fixed at the source.
