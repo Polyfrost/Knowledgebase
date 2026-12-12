@@ -32,6 +32,14 @@ Other options:
 
 Experimental Borderless can freeze Discord streams.
 
+## FPS drops more and more over time with Medal
+
+FPS falls over a session and GPU memory used by `javaw` keeps climbing (seen up to about 26 GB) while Medal is running. Lunar drops the same way with Medal open. Medal's game capture hook causes it.
+
+### Solution
+
+In Medal, turn on advanced window capture, or close Medal fully while playing.
+
 ## OBS game capture does not hook the game (Intel iGPU, Vulkan)
 
 OBS Vulkan capture needs shared-texture support that some Intel drivers do not have.

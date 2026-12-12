@@ -71,6 +71,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Old Tekst jar | Game will not launch | Delete the old Tekst file from the mods folder. |
 | Cart Optimizer | `ConcurrentModificationException` in `ExplosionOptimizer.processPendingExplosions` | Remove Cart Optimizer. |
 | Unstable Kingdoms 1.0.53 with C2ME | Crash at startup (`Bootstrap`), `BlendedNoiseMixin` `@WrapOperation` cannot inject | Remove Unstable Kingdoms until it updates. |
+| Vitrail 0.13.0-beta | `MixinShaderChunkRenderer` fails to apply on Sodium 0.9.4 | Built for another Sodium. Remove Vitrail until it updates. |
 | Opticore 1.1.2.3 (26.2) | `NoClassDefFoundError: ...LevelRenderPassRenderContext` at startup | Remove Opticore. |
 | Dawn or Feather client jars (for example `dawn-standalone.jar`) | Crash on launch, misleading Sodium, mixin or "Failed to open pack" errors | Remove the other client's jars from the mods folder. |
 

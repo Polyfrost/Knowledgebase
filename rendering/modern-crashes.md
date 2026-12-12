@@ -201,3 +201,11 @@ Hotwire 0.9.7.3 bug with packs that have their own main menu.
 ### Solution
 
 Fixed in Hotwire 0.9.7.4. Update (OneClient: restart the launcher).
+
+## Crash in `igvk64.dll` while typing a command (Intel, Vulkan)
+
+`EXCEPTION_ACCESS_VIOLATION` in `igvk64.dll` on a `ForkJoinPool` worker thread, in `vkCmdCopyBufferToImage` from a font glyph upload. Happens while command suggestions show in chat.
+
+### Solution
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.

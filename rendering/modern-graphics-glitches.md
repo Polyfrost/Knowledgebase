@@ -118,6 +118,14 @@ With Iris shaders on Vulkan, terrain is fully lit and trees and blocks cast no s
 
 Known bug, being fixed. Open a support ticket with your latest.log.
 
+## Letters missing from menu text (Tekst)
+
+Most lowercase letters are missing from button labels and other menu text, a few letters still show. Caused by Tekst's String Quads.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
 ## Flashback camera or mouse doesn't work (26.2, 26.3)
 
 In the replay editor the camera follows the mouse with no button held. An Ixeris clash with Flashback's mouse and camera handling. Known bug. Fixed in the next Ixeris update. Restart the launcher once it is out.
