@@ -10,6 +10,12 @@ Your own disabled shield turns red, but an opponent's stays green. Raise Sound L
 
 Known bug, being fixed.
 
+## Sound cuts out with many sounds at once (Raise Sound Limit Simplified)
+
+Sounds cut out several times a second when lots of things make noise at once, for example a big item farm. Raise Sound Limit Simplified ships with OneClient.
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
 ## Steam opens "Spacewar" when the game starts (Controlify)
 
 Controlify 4.0.0 starts Steam's controller support by default, and Steam shows it as the app "Spacewar".
@@ -60,7 +66,7 @@ Update to MountOpacity 1.2.8 or newer, then turn on **Hide Horse Head** or **Hid
 
 ## PolyNametag: nametag shows in the inventory preview
 
-Fixed in PolyNametag 1.2.7. Update and remove any test jar.
+Fixed in PolyNametag 1.4.0. Update (OneClient: restart the launcher) and remove any test jar.
 
 ## BlockHighlight: outline edges wrong or delayed (1.8.9)
 

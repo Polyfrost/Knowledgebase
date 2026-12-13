@@ -73,3 +73,11 @@ Added in PolyPlus 2.5.0. Update (OneClient: restart the launcher).
 ### Solution
 
 Fixed in PolyPlus 2.1.3. Update (OneClient: restart the launcher).
+
+## Switching accounts fails in Pandora Launcher
+
+Pandora Launcher's instance **Security > Sandbox** setting blocks the game from reading OneClient's account file, so PolyPlus cannot switch or add accounts.
+
+### Solution
+
+Turn off **Sandbox** for that instance in Pandora Launcher, or play through OneClient. The next PolyPlus update shows a clear error for this.
