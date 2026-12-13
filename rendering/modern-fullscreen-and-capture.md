@@ -91,7 +91,7 @@ Fullscreen Mode is set to **Exclusive**, which minimizes on alt-tab. Set **Video
 
 When the game minimizes in exclusive fullscreen, the AMD driver keeps showing the last game frame.
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.4.43. Update (OneClient: restart the launcher).
 
 ## Whole PC freezes in a world, Win key and alt-tab dead (AMD, Vulkan)
 

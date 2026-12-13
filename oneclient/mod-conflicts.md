@@ -56,6 +56,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Random Cutscene 1.1.0 / 1.2.0 (with Iris) | `IllegalStateException: Tried to access entity ID before ID assignment` | Remove Random Cutscene. |
 | Shoulder Surfing 5.3.1 with Iris 1.12.3 | `Cannot assign shadow shader SHADOW_TRANSLUCENT to main pipeline shouldersurfing:pipeline/glint_translucent` | Remove Shoulder Surfing until it updates. |
 | Distant Horizons 3.4.0 with Iris (26.3) | `Distant Horizons 3.4.0 breaks iris <1.11.99` | Downgrade Distant Horizons to 3.3.4 until a matching Iris release is out. |
+| Immersive Interfaces 0.8.3 (26.3) | Stretched streaks of GUI text and icons over the PolyPlus server list | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Voxy with Iris on Vulkan | `IllegalStateException` at `voxy.client.TimingStatistics$TimeSampler.reset` every frame | Known incompatibility, being looked at. Open a support ticket with your latest.log. Remove Voxy until then. |
 | Voxy 0.2.20-beta (26.3) | Lobby falls back to the vanilla menu, worlds fail to load, `MixinTransformerError` on Sodium `DefaultChunkRenderer` | Disable Voxy until a version for the new Sodium (0.2.21+) is out. |
 | Devonian 1.37.9 | Crash entering SkyBlock dungeons, `Cannot dereference handle with no underlying resource` | Disable Devonian until a fixed version is released. |

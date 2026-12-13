@@ -16,7 +16,7 @@ Seen on a GTX 1060 with an old driver. Update the NVIDIA driver.
 
 ## Garbled item icons, player preview or menu blur (NVIDIA Pascal, Vulkan)
 
-GUI item icons, the inventory player preview and the menu blur show tile noise. The world looks fine. Seen on a GTX 1050 laptop. Still under investigation.
+GUI item icons, the inventory player preview and the menu blur show tile noise. The world looks fine. Seen on a GTX 1050 laptop. Only happens on Vulkan.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
