@@ -42,6 +42,7 @@ Turning a feature off for some hardware, or changing a default to avoid a broken
 * A user turning a mod off is a workaround, not a fix. Write the fix in that mod (a patch or a pull request to its developer) and keep the ticket open until a release has it.
 * Mods bundled in OneClient (for example Hotwire, Sodium, Iris) are ours. Their bugs are our bugs.
 * "The developer needs to fix it" is never an answer on its own.
+* Popular third-party mods we do not bundle are ours to fix too, when they have over 100k downloads, are actively updated, and build every version they share with OneClient from one codebase. We fix them upstream.
 * Only tell the user to remove a third-party mod when it truly cannot work: it crashes, stops the game launching, or conflicts with no way around it. These go on the launcher's bad mods list.
 * If a Polyfrost mod already does the same job, tell them to swap (for example Time & Weather Changer to PolyTime and PolyWeather).
 * VulkanMod and Nvidium: remove them and use Polydium's Vulkan renderer (Minecraft 1.21.11 and newer).

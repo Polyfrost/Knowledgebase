@@ -38,13 +38,13 @@ Fixed in Argentum 1.2.0. Update (OneClient: restart the launcher).
 
 The inventory player preview shows a wrong texture (atlas, glyph noise, white head), or players on fire have no body. It happens at random and lasts for the session. An Argentum 1.1.2 bug.
 
-Known bug. Fixed in the next Argentum update. Restart the launcher once it is out.
+Fixed in Argentum 1.2.0. Update (OneClient: restart the launcher).
 
 ## Leather or dyed armour shows grey or white
 
 On 1.8.9, coloured leather armour draws grey or white, like iron or white wool. An Argentum 1.1.2 bug.
 
-Known bug. Fixed in the next Argentum update. Restart the launcher once it is out.
+Fixed in Argentum 1.2.0. Update (OneClient: restart the launcher).
 
 ## Blocks invisible or white (old Intel GPU)
 

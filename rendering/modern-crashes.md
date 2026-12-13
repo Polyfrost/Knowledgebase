@@ -208,4 +208,20 @@ Fixed in Hotwire 0.9.7.4. Update (OneClient: restart the launcher).
 
 ### Solution
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.4.43. Update (OneClient: restart the launcher).
+
+## Crash after "Save and Quit" in `SDLEventHandler` (26.3)
+
+`EXCEPTION_ACCESS_VIOLATION` in `SDLEventHandler.lambda$handleMouseMotionEvent` right after Save and Quit. A vanilla 26.3 bug: a mouse event is read after its memory is freed.
+
+### Solution
+
+Fixed in Polydium 1.4.43. Update (OneClient: restart the launcher).
+
+## Crash at launch with Cubes Without Borders (26.4)
+
+Mixin apply failure in Polydium's Cubes Without Borders compatibility when `VulkanBackend` loads, on 26.4.
+
+### Solution
+
+Fixed in Polydium 1.4.41. Update (OneClient: restart the launcher).
