@@ -58,6 +58,12 @@ Known bug, being fixed. Open a support ticket with your `latest.log` so we can t
 
 Fixed in ForgeCompat 1.1.7. Update (in Prism, reimport the pack).
 
+## ForgeCompat: Xaero's World Map stuck on "Preparing World Map" (1.8.9)
+
+The Forge Xaero's World Map stays on "Preparing World Map...", or opening waypoints from the map crashes with `NullPointerException` in `GuiWaypoints` ("this.displayedWorld is null").
+
+Fixed in ForgeCompat 1.1.11. Update (in Prism, reimport the pack).
+
 ## PolyZoom: zoom sensitivity not lowered with Aim Utils (1.8.9)
 
 Aim Utils 1.5 overrides mouse sensitivity, which drops PolyZoom's sensitivity change. Known incompatibility. Fixed in the next Aim Utils update. Update Aim Utils once it is out.
