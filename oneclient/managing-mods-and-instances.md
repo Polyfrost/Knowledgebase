@@ -125,6 +125,7 @@ Update (OneClient: restart the launcher).
 
 ## Other fixed launcher bugs
 
+* **Local resource packs show a "?" icon and raw `§` codes in the name:** fixed in OneClient 2.15.0.
 * **"Migrate to a new instance" crashes the launcher:** fixed in OneClient 2.14.1.
 * **Game window opens at the wrong size on 1.8.9 and other old versions:** fixed in OneClient 2.13.0.
 

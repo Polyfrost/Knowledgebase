@@ -90,6 +90,10 @@ SkyOcean text replacements strip formatting codes, so VanillaHUD measures bold t
 
 Known incompatibility, being fixed. Open a support ticket with your `latest.log` so we can track it.
 
+## First heart one pixel wider
+
+Fixed in VanillaHUD 3.5.24. Update (OneClient: restart the launcher).
+
 ## Fixed in the VanillaHUD release after 3.5.22
 
 These were confirmed fixed in test builds. Update once the release is out (OneClient: restart the launcher).
@@ -98,7 +102,6 @@ These were confirmed fixed in test builds. Update once the release is out (OneCl
 * **Mount hearts overlap the hunger bar, or hunger flickers while riding** (with Gnetum or Better Mount HUD).
 * **Tab list header lines with player heads fade out of sync or look darker.**
 * **Tab list names and scoreboard lines look dimmed on servers with custom fonts.** Text using a server pack font was drawn under the background.
-* **First heart one pixel wider.** Until then, moving the HUD off the half pixel (for example right align) hides it.
 * **SkyHanni replaced words overlap in the tab list or scoreboard.**
 * **SmoothHud's sliding hotbar highlight does nothing.** Until then, VanillaHUD's own hotbar **Animation** option gives a similar slide.
 * **HUD editor: boss bar fill jitters, or picker tiles are clipped (1.8.9).**

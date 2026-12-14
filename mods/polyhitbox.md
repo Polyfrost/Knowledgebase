@@ -10,7 +10,9 @@ PolyHitbox is off by default.
 
 ### Solution
 
-OneConfig > PolyHitbox > turn on **Enabled**. Boxes then show without F3+B. If vanilla F3+B works but PolyHitbox still draws nothing on 1.21.11 with Vulkan, it is a known bug. Report it.
+OneConfig > PolyHitbox > turn on **Enabled**. Boxes then show without F3+B.
+
+If F3+B says "Hitboxes: shown" but nothing draws, check **Options > Chat Settings > Reduced Debug Info**. When it is on, vanilla hides hitboxes, and PolyHitbox does the same on purpose. Turn it off. If vanilla F3+B works but PolyHitbox still draws nothing on 1.21.11 with Vulkan, it is a known bug. Report it.
 
 ## F3+B does not turn off hitboxes
 

@@ -28,7 +28,7 @@ If one of these makes the problem go away, that is useful information for the de
 
 Ask what they changed. If changing a default fixed it, the default is the bug. Report it so the default or the feature gets fixed for everyone.
 
-Turning a feature off for some hardware, or changing a default to avoid a broken code path, is a workaround too.
+Turning a feature off for some hardware, or changing a default to avoid a broken code path, is a workaround too. So is a new opt-in setting that fixes the bug only for players who turn it on: the fix must be the default.
 
 ## Low FPS
 
