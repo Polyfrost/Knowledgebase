@@ -35,6 +35,16 @@
 * [Other GL Errors](general\_issues/misc-graphics-library-errors.md)
 * [Skyhanni Gold Enchantment Text](general\_issues/gold-enchantment-text-color.md)
 
+## OneClient
+
+* [Forge mods](oneclient/forge-1.8.9-mods.md)
+* [ReplayMod](oneclient/replaymod.md)
+* [FPS compared to other clients](oneclient/fps-cosmetics-offer.md)
+
+## Community
+
+* [Partnerships and creators](community/partnerships-and-creators.md)
+
 ## Internal Policies
 
 * [Suggestion Tags](internal\_policies/suggestion-tags.md)
