@@ -66,6 +66,10 @@ Smooth Scrolling Refurbished's default **Scroll Strength** of 0.5 is too low. Kn
 
 Raw input is on by default. Players used to Badlion or Lunar may feel this as smoothing. If you prefer the old feel, go to **Options > Controls** and click **Raw Input: ON** to turn it off.
 
+## Can't click or pick up items in menus on 1.8.9
+
+Hovering and tooltips work, but clicks in chests and server menus do nothing. Vanilla **Touchscreen Mode** is on. With it on, pressing the mouse doesn't click a slot, and clicking outside the menu closes it. Go to **Options > Controls** and turn **Touchscreen Mode** off.
+
 ## Camera feels floaty on macOS with VSync off
 
 On 26.3 on Apple Silicon, VSync off makes Slipstream drop and repeat frames, which looks like mouse smoothing. Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
