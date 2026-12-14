@@ -66,6 +66,12 @@ Aim Utils 1.5 overrides mouse sensitivity, which drops PolyZoom's sensitivity ch
 
 Freelook's **Smooth camera** default makes it ease out instead of switching instantly. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Freelook: kicked from some servers on join (1.8.9)
+
+Some servers kick you right after joining, with an error such as `Invaid payload capacity`. Freelook 2.3.5 sends its handshake to every server, even ones that do not support it.
+
+Known bug. Fixed in the next Freelook update. Restart the launcher once it is out.
+
 ## MountOpacity: hide the horse or camel head while riding
 
 Update to MountOpacity 1.2.8 or newer, then turn on **Hide Horse Head** or **Hide Camel Head**. First person only.
