@@ -72,6 +72,10 @@
 * [PolyCompose issues](polyplus/polycompose.md)
 * [Other PolyPlus issues](polyplus/other-issues.md)
 
+## Community
+
+* [Partnerships and creators](community/partnerships-and-creators.md)
+
 ## SkyClient
 
 * [Config Override](skyclient/config-override.md)

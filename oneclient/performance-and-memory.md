@@ -13,7 +13,11 @@ Most comparisons with Lunar, Badlion, Prism and others are not fair. Common reas
 1. Compare in the same spot with the same video settings, FPS Unlimited, VSync off and F3 graphs closed.
 2. Make sure Vulkan is active: Options > Video Settings > Graphics API > Prefer Vulkan, restart, and check that F3 shows Vulkan. Custom instances without Polydium run on plain OpenGL. In one case this took FPS from about 200 to about 417.
 3. Make sure the performance mods are on. If Sodium, Lithium, ImmediatelyFast, EntityCulling or ModernFix are turned off in the instance's Mods tab, the game runs much slower. Turn them on and restart the game.
-4. Still lower? Send F3 screenshots from both clients and a spark link from the same spot (see below) in a support ticket.
+4. Still lower? Send F3 screenshots from both clients and a spark link from the same spot (see below) in a support ticket. Badlion can't run spark, so from Badlion send only the FPS number with an F3 screenshot.
+
+### Cosmetics for beating another client
+
+If you were promised cosmetics for this, they come once we confirm OneClient's FPS is better than the other client's on your PC.
 
 ## Old or heavily changed instance is slow
 

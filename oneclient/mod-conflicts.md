@@ -125,7 +125,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Voxygen with Very Many Players | Voxy / Voxygen issues | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Third-party motion blur mod | Choppy or ghosted menus | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | crosshairindicator | Crosshair 1 px off centre | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
-| ReplayMod | Replays play back wrong on some servers (for example Minemen) | ReplayMod ignores bundled packets. Use Flashback instead. Polyfrost does not maintain ReplayMod. |
+| ReplayMod | Any ReplayMod problem, for example replays playing back wrong on some servers (Minemen) | Not supported. Use Flashback instead. |
 | Flashback Extras 1.3.3 | Broken with Flashback 0.50.0 | Remove it until it updates. |
 | Xaero's World Map 1.5.4 (copied from Prism) | Outdated | Update Xaero's World Map. |
 | Detail Armor Bar 5.3.2 | Wrong armor bar texture | Update to 5.3.3-beta.1. |

@@ -42,6 +42,12 @@ Known bug, being fixed. Open a support ticket with your `latest.log` so we can t
 
 Gnetum HUD draw order bug. A fix is coming in the next Gnetum release (after 4.6.5).
 
+## Forge mods
+
+OneClient's ForgeCompat aims to run every Forge 1.8.9 mod, cheat-like ones included (for example HitDelayFix). If a 1.8.9 Forge mod doesn't load or breaks, open a support ticket with the mod's name and where you downloaded it, or send the jar, and we'll add support.
+
+Forge on modern Minecraft versions is not supported.
+
 ## ForgeCompat: zoom does not work on 1.8.9
 
 ### Solution
