@@ -225,3 +225,11 @@ Mixin apply failure in Polydium's Cubes Without Borders compatibility when `Vulk
 ### Solution
 
 Fixed in Polydium 1.4.41. Update (OneClient: restart the launcher).
+
+## Crash in the lobby with a sky pack (Skyboxify, 26.4)
+
+`NullPointerException` in `Vector4f.<init>` from `SkyRenderer.renderSkyDisc`, often right after the PolyPlus lobby loads. Skyboxify draws the sky before the game has set up its sky colour.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your crash report.
