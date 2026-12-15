@@ -84,6 +84,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Nvidium (often with Voxy) | Low FPS, for example 700 down to 40 | Remove Nvidium (and Voxy) and use Polydium's Vulkan renderer instead. One user went from 40 to 529 FPS. |
 | mc-armor-hud, Armor Durability HUD | FPS loss | These read their config file from disk every frame. Known incompatibility, being looked at. Open a support ticket with a spark profile. EvergreenHUD's Armor HUD does the same job. |
 | bauloo_styles | FPS spikes in a custom pack (12-26% of the render thread) | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
+| rimulib 1.3.4 with Zoomify | Zoom does nothing | Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
 | Bobby | Freeze of about 300 ms when the server teleports you or you change arena | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Bobby with BactroMod | 1-2 second freezes | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Bobby with Hold That Chunk | Lower FPS on big packs | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
