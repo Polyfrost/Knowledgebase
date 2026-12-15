@@ -116,7 +116,7 @@ With Iris shaders on Vulkan, terrain is fully lit and trees and blocks cast no s
 
 ### Solution
 
-Known bug, being fixed. Open a support ticket with your latest.log.
+Fixed in Polydium 1.4.44. Update (OneClient: restart the launcher).
 
 ## Letters missing from menu text (Tekst)
 

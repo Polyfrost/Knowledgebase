@@ -92,3 +92,11 @@ Increase the Windows page file size or close other apps.
 ## Is my access token in the crash log?
 
 `hs_err` and crash logs can contain the `--accessToken` launch argument. [mclo.gs](https://mclo.gs) hides the access token automatically when you upload a log there.
+
+## Vulkan uses the integrated GPU, NVIDIA GPU not found
+
+The log shows no NVIDIA GPU in the Vulkan device list, so the game runs on the integrated GPU. The NVIDIA driver install is broken and does not register its Vulkan driver.
+
+### Solution
+
+Do a clean reinstall of the NVIDIA driver from NVIDIA's site.

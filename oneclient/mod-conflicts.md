@@ -72,6 +72,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Old Tekst jar | Game will not launch | Delete the old Tekst file from the mods folder. |
 | Cart Optimizer | `ConcurrentModificationException` in `ExplosionOptimizer.processPendingExplosions` | Remove Cart Optimizer. |
 | Unstable Kingdoms 1.0.53 with C2ME | Crash at startup (`Bootstrap`), `BlendedNoiseMixin` `@WrapOperation` cannot inject | Remove Unstable Kingdoms until it updates. |
+| Voxy with Polydium (Indirect Terrain Draws) | Holes in the terrain near you, sky shows through the ground | Known bug, being fixed. Open a support ticket with your latest.log. |
 | Vitrail 0.13.0-beta | `MixinShaderChunkRenderer` fails to apply on Sodium 0.9.4 | Built for another Sodium. Remove Vitrail until it updates. |
 | Pickup Animations 1.0 with SkyHanni 9.8.0 (26.2) | `Matrix3x2fStack` push limit crash in item decorations, often after earlier recovered crashes | Known incompatibility, being looked at. Remove Pickup Animations if the game will not stay open. |
 | Opticore 1.1.2.3 (26.2) | `NoClassDefFoundError: ...LevelRenderPassRenderContext` at startup | Remove Opticore. |
@@ -89,7 +90,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Bobby with BactroMod | 1-2 second freezes | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Bobby with Hold That Chunk | Lower FPS on big packs | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Xaero's World Map and Simple Voice Chat | Short freeze on every server join, switch or disconnect | Known bug, being fixed. Open a support ticket with a spark profile. |
-| Simple Voice Chat (1.21.11) | Input freezes for a few seconds on the first singleplayer world join | Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
+| Simple Voice Chat (1.21.11) | Input freezes for a few seconds on the first singleplayer world join | Fixed in Polydium 1.4.44. Update (OneClient: restart the launcher). |
 | Reflex AntiLag (OpenGL) | Game freezes about 20 seconds when switching shader packs | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Krypton | Hard freezes on servers | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Legacy Dynamic FPS (1.8.9) | FPS problems when the window is unfocused | Remove it. It clashes with the client's own background FPS handling. |
@@ -117,7 +118,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Smooth Loading Screen with Screencapper | Screenshots on every world switch | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Impact Frames (older versions) | PolyPlus lobby GUI hidden | Update Impact Frames to 1.2.1.9-IMBLIND or newer. |
 | Simple Voice Chat 2.6.x | Kicked for exceeding the packet rate limit | Known bug. Fixed in Simple Voice Chat 2.7.0. Restart the launcher once it is out. See [Network and server issues](../general_issues/network-and-servers.md). |
-| Windows Priority Boost (MinecraftMMCSS) | Other apps' audio (Mumble, voice chat) gets choppy | It starves other apps' audio threads. Known bug, being fixed. Open a support ticket with your latest.log. |
+| Windows Priority Boost (MinecraftMMCSS) | Other apps' audio (Mumble, voice chat) gets choppy, or FPS is much lower while the game is focused than when alt-tabbed | It starves other apps' audio threads. Known bug, being fixed. Open a support ticket with your latest.log. |
 | OpSec Enhanced | Disconnect with `Rendersystem called from wrong thread` on server transfer | Remove OpSec Enhanced. |
 | tcdcommons 5.1.0 (Better Statistics Screen) | Disconnect on Minehut server switch | Known bug, being fixed. Open a support ticket with your latest.log. |
 | LabyVoice 0.15.0 | Empty panel on the title screen | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
