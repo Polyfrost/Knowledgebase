@@ -85,6 +85,7 @@ Wait for the sync to finish. Launch turns back on by itself. If it does not, res
 
 * **Modpack file:** download the CurseForge `.zip` or Modrinth `.mrpack`, then New Instance > Modpack > Import a file. Do not copy its mods into an existing instance.
 * **Prism Launcher or Modrinth App:** use **Import instances** and pick the instance.
+* **Old resource packs show up after importing from Minecraft:** the import copies every pack in the vanilla launcher's `resourcepacks` folder, including ones you no longer use. Delete them from the instance's resource packs.
 * **Share an instance:** open the instance page > Share > save as file. Tick **Include settings** to export settings too. Import that file in the launcher.
   * Share codes only work up to 50 MB. For a bigger instance, use **Save as file**.
   * An export has mods, resource packs, shaders and settings, but no worlds. Copy the instance's `saves` folder by hand to move worlds.

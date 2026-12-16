@@ -6,6 +6,10 @@ description: Visual glitches on 1.21.11 and 26.x with Polydium, ColorSaturation,
 
 Many Vulkan glitches come from old GPU drivers. Update the GPU driver first (from NVIDIA, AMD or Intel's site), then update Polydium (OneClient: restart the launcher).
 
+## Complementary Unbound shaders look white (Vulkan)
+
+Fixed in Polydium 1.4.44. Update (OneClient: restart the launcher).
+
 ## Corrupted GUI or stray triangles (Intel, Vulkan)
 
 Outdated Intel graphics driver. Update it from Intel's site.

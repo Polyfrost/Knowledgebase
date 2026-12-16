@@ -16,9 +16,7 @@ On older GPUs without Reflex or Anti-Lag 2 (for example older AMD Radeon cards),
 
 Seen on Intel and AMD integrated GPUs and older NVIDIA cards (for example GT 730), which have no Reflex or Anti-Lag 2. The software fallback waits for the GPU to go idle every frame, so CPU and GPU never overlap. FPS can drop a lot (for example 300 to 130 on an Intel iGPU), and any CPU hitch adds straight to frame time.
 
-Known bug. Fixed in the next PolyReflex update. Restart the launcher once it is out.
-
-When the fix ships, remove any PolyReflex jar you added by hand so the bundled one loads.
+Fixed in PolyReflex 0.2.4. Update (OneClient: restart the launcher). Remove any PolyReflex jar you added by hand so the bundled one loads.
 
 ## Crash on startup with Polydium (Vulkan)
 

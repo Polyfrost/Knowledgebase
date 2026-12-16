@@ -97,7 +97,7 @@ Known bug, being fixed. Open a support ticket with your latest.log and a spark p
 
 ## Integrated GPU shared with Discord or Spotify
 
-On laptops with an integrated GPU, a Discord call, Spotify or a browser uses the same GPU and FPS drops.
+On laptops with an integrated GPU, a Discord call, Spotify, a browser or streaming software (for example TikTok LIVE Studio) uses the same GPU and FPS drops.
 
 ### Solution
 
