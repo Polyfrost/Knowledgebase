@@ -95,6 +95,14 @@ Fixed in OneConfig 1.10.3. Update.
 
 The wheel used the theme's corner shape, so it turned square with Square or Soft corners. Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
 
+## F3 debug screen draws over the OneConfig menu
+
+Fixed in PolyCompose 3.2.1. Update (OneClient: restart the launcher).
+
+## Scrolling the OneConfig mods menu lags
+
+Scrolling got faster in PolyCompose 3.2.1. Update (OneClient: restart the launcher). Still laggy, mostly on integrated GPUs? Known bug, being worked on. Open a support ticket with your latest.log and a spark profile taken while scrolling.
+
 ## A mod does not show up in Mod Menu
 
 The mod has no config screen, so there is nothing to list. This is not a bug. A mod only shows a config entry in Mod Menu if it ships a config screen.
