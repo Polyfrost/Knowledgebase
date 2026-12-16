@@ -10,7 +10,7 @@ For the launcher window itself being black, see [Launcher window is black or bla
 
 Pressing Shift+P in Video Settings to switch to the vanilla screen does nothing. MacOS Input Fixes 1.16 adds an empty option on systems that are not macOS, and the vanilla screen fails to load.
 
-Known bug. Fixed in the next MacOS Input Fixes update. Restart the launcher once it is out.
+Fixed in MacOS Input Fixes 1.17. Update (OneClient: restart the launcher).
 
 ## Rainbow horizontal lines over the whole screen (26.3, AMD, Vulkan)
 

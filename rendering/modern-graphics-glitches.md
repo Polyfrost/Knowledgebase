@@ -128,4 +128,4 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 
 ## Flashback camera or mouse doesn't work (26.2, 26.3)
 
-In the replay editor the camera follows the mouse with no button held. An Ixeris clash with Flashback's mouse and camera handling. Known bug. Fixed in the next Ixeris update. Restart the launcher once it is out.
+In the replay editor the camera follows the mouse with no button held. An Ixeris clash with Flashback's mouse and camera handling. Fixed in Ixeris 4.7.1. Update (OneClient: restart the launcher).

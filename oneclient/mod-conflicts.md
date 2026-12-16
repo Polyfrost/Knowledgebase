@@ -106,7 +106,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Nvidium | Low FPS | Remove Nvidium and use Polydium's Vulkan renderer instead. |
 | gla (macOS older than 15.4) | 1.8.9 menus and GUI are invisible | Update macOS to 15.4 or newer. On older macOS: Known bug, being fixed. Open a support ticket with your latest.log. |
 | BestSaturation resource pack | Armor trims look grey on 26.x | Disable the pack. It replaces the trim textures. |
-| Ixeris | Flashback replay camera will not rotate or moves in the pause menu | Known bug, being fixed. Open a support ticket with your latest.log. |
+| Ixeris | Flashback replay camera will not rotate or moves in the pause menu | Fixed in Ixeris 4.7.1. Update (OneClient: restart the launcher). |
 | Ixeris | Hotbar key + click (attribute swaps) not registering | Known bug, being fixed. Open a support ticket with your latest.log. |
 | Ixeris | Mouse or camera randomly snaps | Known bug, being fixed. Open a support ticket with your latest.log. |
 | Ixeris | Axiom editor panels cannot be resized, mouse jitter | Known bug, being fixed. Open a support ticket with your latest.log. |

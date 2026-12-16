@@ -37,11 +37,11 @@ That HUD has **Show in Chat** turned off. Turn it on for that HUD.
 
 ## Hearts and armor draw over chat
 
-OneConfig draws all HUDs, including VanillaHUD hearts and armor, after vanilla chat. Disabling Gnetum does not change this.
+OneConfig drew all HUDs, including VanillaHUD hearts and armor, after vanilla chat. Disabling Gnetum does not change this.
 
-### Workaround
+### Solution
 
-Move the hearts and armor HUDs away from chat in the HUD editor, or make the chat smaller (chat width setting, or drag Chatting's Chat Window). A **Draw HUDs Under Chat** option (Preferences > HUDs) is coming in a OneConfig update.
+Fixed in OneConfig 1.11.3 with VanillaHUD 3.5.25: hearts and armor now draw under chat. Update (OneClient: restart the launcher). Remove any hand-added OneConfig or VanillaHUD test jars.
 
 ## HUD drawn over the tab list or chat with Gnetum
 
