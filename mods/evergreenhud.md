@@ -70,6 +70,10 @@ Inventory HUD settings > **Style: Vanilla** (uses your resource pack's container
 
 In the Inventory HUD designer tab, turn **Static Size** on and off again.
 
+## TPS HUD shows a wrong tick rate (for example 0.17)
+
+Fixed in EvergreenHUD 3.10.4. Update (OneClient: restart the launcher).
+
 ## Position HUD shows real coordinates in the HUD editor
 
 It showed live coordinates instead of placeholders while editing, which can leak your location on stream.
