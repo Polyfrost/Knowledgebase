@@ -26,6 +26,10 @@ Debugify's MC-118740 fix shows the real cooldown: digging really resets it, vani
 
 HyBedWars **Height Overlay** (on by default) darkens blocks at the map's height limit. HyBedWars config > Restylers > turn off Height Overlay or lower its opacity. HyBridge has the same overlay for The Bridge.
 
+## ChatBlock does not block a message
+
+Each ChatBlock list entry is a regex that must match the whole message, not just part of it. A bare name only blocks a message that is exactly that name. Wrap it like `.*Name.*` to block any message that contains it.
+
 ## Mouse wheel moves item tooltips, or tooltips scroll by themselves
 
 The Tooltip Scroll mod does this on purpose. Use its keybinds instead of the wheel.

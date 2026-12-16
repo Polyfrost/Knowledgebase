@@ -30,6 +30,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Mods with `echoloader` | `UnsatisfiedLinkError: An Application Control policy has blocked this file` in preLaunch of mod `echoloader` | Remove that mod. It extracts an unsigned DLL that Windows blocks. |
 | Velaris.jar (mod id `clumps`) | JVM crash, `hs_err` log points at Velaris.jar | Remove Velaris.jar. |
 | Purxiy loader | Crash | Remove it. |
+| Combat Hitboxes (`combat-hitboxes`) | Game won't launch, PolyHitbox lists it as incompatible | Remove it. PolyHitbox does the same job, including hitbox colour on hover. |
 | autofastxp | Crash in preLaunch, mixin class `com.example.mixin.client.ExampleClientMixin` not found | Remove it. The jar ships an unedited template mixin config, so it can never load. |
 | CustomMc / customminecraft | Crash (TitleScreen mixin on 1.21.6+) | Remove it. |
 | Smart FPS Booster | `NoSuchMethodError: KeyBinding.<init>(String, InputUtil$Type, int, String)` | Remove it. It was built for an older Minecraft. The OneClient crash dialog shows "A mod does not fit this version of Minecraft" for this kind of crash. |
