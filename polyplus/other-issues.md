@@ -62,6 +62,10 @@ Fixed in PolyPlus 2.6.1. Update (OneClient: restart the launcher).
 
 Fixed in PolyPlus 2.5.0. Update (OneClient: restart the launcher).
 
+## Closing Customize opens the PolyPlus pause menu instead of the vanilla one
+
+Fixed in PolyPlus 2.6.9. Update (OneClient: restart the launcher).
+
 ## Shield height has no preview
 
 ### Solution

@@ -54,7 +54,7 @@ On small windows (smaller than 1600x900 at 100% scale, for example 1366x768) the
 
 ### Solution
 
-Known bug. Fixed in the next PolyCompose update. Restart the launcher once it is out.
+Fixed in PolyCompose 3.1.3. Update (OneClient: restart the launcher).
 
 ## Chroma HUD colour only changes when the HUD text changes (1.8.9)
 
@@ -62,7 +62,7 @@ PolyCompose recoloured cached text, but the new colours never reached the GPU.
 
 ### Solution
 
-Known bug. Proposed fix: [PolyCompose #34](https://github.com/Polyfrost/PolyCompose/pull/34). Chroma on a white base colour always stays white.
+Fixed in PolyCompose 3.1.7. Update (OneClient: restart the launcher). Chroma on a white base colour always stays white.
 
 ## Images inside rounded panels do not show
 

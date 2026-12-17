@@ -68,6 +68,18 @@ Fixed in ForgeCompat 1.1.11. Update (in Prism, reimport the pack).
 
 Aim Utils 1.5 overrides mouse sensitivity, which drops PolyZoom's sensitivity change. Known incompatibility. Fixed in the next Aim Utils update. Update Aim Utils once it is out.
 
+## Gamma Utils or PolyFullBright is gone (BetterGamma)
+
+OneClient replaced both with BetterGamma in December 2026. It imports your old settings the first time it starts. Toggle fullbright with **G**, `/bettergamma toggle`, or BetterGamma's switch in the OneConfig mod list. New installs start with it on in 1.8.9 and off in 1.21 and newer.
+
+## BetterGamma: blue or purple tint with fullbright on
+
+Fixed in BetterGamma 2.3.3. Update (OneClient: restart the launcher).
+
+## BetterGamma: fullbright does not work with some resource packs (1.8.9)
+
+Packs with a custom lightmap overrode fullbright through Cera. Fixed in BetterGamma 2.3.5. Update (OneClient: restart the launcher).
+
 ## Freelook zooms out instead of switching instantly
 
 Freelook's **Smooth camera** default makes it ease out instead of switching instantly. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
@@ -76,7 +88,7 @@ Freelook's **Smooth camera** default makes it ease out instead of switching inst
 
 Some servers kick you right after joining, with an error such as `Invaid payload capacity`. Freelook 2.3.5 sends its handshake to every server, even ones that do not support it.
 
-Known bug. Fixed in the next Freelook update. Restart the launcher once it is out.
+Fixed in Freelook 3.0.0. Update (OneClient: restart the launcher).
 
 ## MountOpacity: hide the horse or camel head while riding
 

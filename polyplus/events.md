@@ -13,6 +13,10 @@ There are two common causes.
 * **Online services are off.** Events need online services. Go to Settings > PolyPlus > Privacy and turn **Accept Terms of Service & Privacy Policy** back on. Then restart the game.
 * **PolyPlus is outdated.** Events were added after PolyPlus 2.3.0. Update PolyPlus (OneClient: restart the launcher so it pulls the current bundle).
 
+## Advent calendar door numbers flicker (1.8.9)
+
+Fixed in PolyPlus 2.6.9. Update (OneClient: restart the launcher).
+
 ## Clicking the advent calendar on the Home page does nothing
 
 The advent doors can only be clicked on the **Events** page. The board on the Home page is not clickable. Resolution mods such as Rescale are not the cause.

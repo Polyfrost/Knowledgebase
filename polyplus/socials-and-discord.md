@@ -46,7 +46,7 @@ Shift + \` is Discord's "Toggle Overlay Lock" hotkey. It was also the default Po
 
 ### Solution
 
-Known bug. The next PolyPlus update changes the default Socials key to Shift + K. Restart the launcher once it is out.
+Fixed in PolyPlus 2.6.3, which changes the default Socials key to Shift + K. Update (OneClient: restart the launcher).
 
 ## Friends list empty in game
 

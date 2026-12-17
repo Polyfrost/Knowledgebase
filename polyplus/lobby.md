@@ -43,7 +43,7 @@ Voxy is installed and the shader pack supports Voxy (for example Solas or Comple
 
 ### Solution
 
-Known incompatibility. Fixed in the next PolyPlus update. Restart the launcher once it is out.
+Fixed in PolyPlus 2.6.4. Update (OneClient: restart the launcher).
 
 ## Title screen shows only the blurred background, or a blue tint and a blurred box
 

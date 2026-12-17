@@ -12,6 +12,8 @@ Before anything else, check the mods folder for a Polydium jar the user added by
 
 ## Crash when minimizing the game (Intel GPU)
 
+Seen on older Intel GPUs with OpenGL on Windows.
+
 Fixed in Polydium 1.4.45. Update (OneClient: restart the launcher).
 
 ## Crash: "Can't use a closed render pass"

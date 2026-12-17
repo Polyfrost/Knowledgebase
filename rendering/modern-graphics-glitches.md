@@ -10,6 +10,22 @@ Many Vulkan glitches come from old GPU drivers. Update the GPU driver first (fro
 
 Fixed in Polydium 1.4.44. Update (OneClient: restart the launcher).
 
+## World drawn in a small box in the corner with shaders (Vulkan)
+
+Seen with shader packs that scale a pass, such as Foxy. Fixed in Polydium 1.4.44. Update (OneClient: restart the launcher).
+
+## World washed out with Iris shaders (1.21.1)
+
+It looked right only with F3 open or a highlighted inventory slot on screen. Fixed in Polydium 1.4.44. Update (OneClient: restart the launcher).
+
+## Sheep and other mobs all show the same texture variant
+
+Entity Texture Features random and dyed textures (for example Fresh Animations sheep) all showed as one variant. Fixed in Polydium 1.4.44. Update (OneClient: restart the launcher).
+
+## Fog, stars or comets from Atmospherics draw over terrain
+
+Fixed in Polydium 1.4.46. Update (OneClient: restart the launcher).
+
 ## Corrupted GUI or stray triangles (Intel, Vulkan)
 
 Outdated Intel graphics driver. Update it from Intel's site.
@@ -40,7 +56,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Low FPS and F3 shows the Intel GPU. Polydium's early Vulkan setup hid the NVIDIA GPU on Optimus laptops.
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.4.38. Update (OneClient: restart the launcher).
 
 ## World freezes after F5 or spectator, black lobby (Intel UHD 620)
 
@@ -54,7 +70,7 @@ Fixed in Polydium 1.4.33 (OneClient pack v2.0.626 and newer). Update (OneClient:
 
 Any non-default saturation uses a texture copy that the Intel OpenGL driver drops, so the screen goes black. A related bug makes F5 show a frozen world.
 
-Known bug. Fixed in the next ColorSaturation update. Restart the launcher once it is out.
+Fixed in ColorSaturation 1.3.5. Update (OneClient: restart the launcher).
 
 ## PolyBlur blur not drawn (Intel UHD 620)
 

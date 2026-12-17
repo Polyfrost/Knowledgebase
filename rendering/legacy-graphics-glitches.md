@@ -118,7 +118,7 @@ Legacy Starlight computes light a tick late, so Argentum rebuilds the chunk with
 
 Sarcio's "delay close projectiles" render fix also hides the fishing bobber for its first 2 ticks.
 
-Known bug. Fixed in the next Sarcio update. Restart the launcher once it is out.
+Fixed in Sarcio 1.2.1. Update (OneClient: restart the launcher).
 
 ## Wrapped chat line loses its first part (Chatting)
 

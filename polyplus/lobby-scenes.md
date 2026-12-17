@@ -12,9 +12,9 @@ Error: `Turn off <pack> to use this scene`
 
 A resource pack is turned on above the packs the scene was captured with. Scenes were locked when an extra pack was added.
 
-### Workaround
+### Solution
 
-Turn off the extra pack, or move it below the packs the scene was captured with. A fix that allows extra packs is confirmed and ships in a PolyPlus update.
+Fixed in PolyPlus 2.6.3. Scenes stay available with extra packs on. Update (OneClient: restart the launcher).
 
 ## "Needs <pack> above <pack>"
 

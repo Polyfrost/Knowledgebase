@@ -22,7 +22,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | HitColorX with CookeyMod | Stuck on the loading screen, `Duplicate bind name Sampler1` | Remove HitColorX (or CookeyMod). Both add the same sampler to the armor shader. |
 | SimpleNicknames with Noxesium | `IncompatibleClassChangeError: ... GameProfile ... not permitted subclass of ... Identity` | Remove SimpleNicknames. It bundles its own Adventure API. |
 | Krypton with e4mc | `MixinTransformerError` / `Critical injection failure` on `ServerLoginPacketListenerImpl`, or `@Redirect conflict. Skipping krypton` | Remove Krypton (or e4mc). Both redirect the same login code. |
-| Spatial GUI | Crash on startup (`spatialGUI$pokeHand` in `HandRendererMixin`), or crash when a server transfers you | Remove Spatial GUI until its author fixes it. |
+| Spatial GUI | Crash on startup (`spatialGUI$pokeHand` in `HandRendererMixin`), or crash when a server transfers you | The startup crash is fixed in Spatial GUI 1.13.2-hotfix (26.3). Update Spatial GUI. If it still crashes, remove it. |
 | totem_highlight 1.0.0 | `InvalidMixinException` (`HandledScreenMixin`) | Remove totem_highlight. |
 | HeroBot with SnapClip | Critical injection failure on `canSeeWorld` in WorldRenderer | Remove one of them. Removing SnapClip lets you keep HeroBot. |
 | Totem Party Popper with Totem Tweaks | `InjectionError ... tpp.mixins.json:TotemRenderMixin ... @ModifyConstant ... Scanned 0 targets` | Remove one of them. |
@@ -31,6 +31,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Velaris.jar (mod id `clumps`) | JVM crash, `hs_err` log points at Velaris.jar | Remove Velaris.jar. |
 | Purxiy loader | Crash | Remove it. |
 | Combat Hitboxes (`combat-hitboxes`) | Game won't launch, PolyHitbox lists it as incompatible | Remove it. PolyHitbox does the same job, including hitbox colour on hover. |
+| True Window 1.0.3 | FPS drops for about a second when you tab back into the game | Remove True Window. Its borderless mode makes the driver rebuild the window on every focus change. Polydium has its own borderless fullscreen. |
 | autofastxp | Crash in preLaunch, mixin class `com.example.mixin.client.ExampleClientMixin` not found | Remove it. The jar ships an unedited template mixin config, so it can never load. |
 | CustomMc / customminecraft | Crash (TitleScreen mixin on 1.21.6+) | Remove it. |
 | Smart FPS Booster | `NoSuchMethodError: KeyBinding.<init>(String, InputUtil$Type, int, String)` | Remove it. It was built for an older Minecraft. The OneClient crash dialog shows "A mod does not fit this version of Minecraft" for this kind of crash. |
@@ -87,8 +88,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Nvidium (often with Voxy) | Low FPS, for example 700 down to 40 | Remove Nvidium (and Voxy) and use Polydium's Vulkan renderer instead. One user went from 40 to 529 FPS. |
 | mc-armor-hud, Armor Durability HUD | FPS loss | These read their config file from disk every frame. Known incompatibility, being looked at. Open a support ticket with a spark profile. EvergreenHUD's Armor HUD does the same job. |
 | bauloo_styles | FPS spikes in a custom pack (12-26% of the render thread) | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
-| rimulib 1.3.4 with Zoomify | Zoom does nothing | Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
-| Bobby | Freeze of about 300 ms when the server teleports you or you change arena | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
+| rimulib 1.3.4 with Zoomify | Zoom does nothing | A bug in rimulib that needs a rimulib update. Known incompatibility, being looked at. |
+| Bobby | Freeze of about 300 ms when the server teleports you or you change arena | Reduced in Polydium 1.4.44. Update (OneClient: restart the launcher). Still freezing? Open a support ticket with a spark profile. |
 | Bobby with BactroMod | 1-2 second freezes | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Bobby with Hold That Chunk | Lower FPS on big packs | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Xaero's World Map and Simple Voice Chat | Short freeze on every server join, switch or disconnect | Known bug, being fixed. Open a support ticket with a spark profile. |
@@ -142,4 +143,4 @@ An old, unofficial Meteor Client build was found on an account that got hacked. 
 
 If the launcher says **Fabric incompatible mods** after an update, check for jars you added by hand, such as a test build a developer sent you. Old versions of PolyCompose, OneConfig or PolyPlus in the mods folder block the newer bundled ones. Delete the hand-added jar and restart the launcher.
 
-Old test or debug jars also cause odd crashes, mixin errors, unmet dependencies (for example `OneConfig 1.11.2 needs polycompose >= 3.1.5`) and very low FPS, since debug builds are slower. Keep only one jar per mod (for example only one Polydium), turn the bundled copies back on and use the normal release. Ask support for a rebuilt jar if you still need one.
+Old test or debug jars also cause odd crashes, mixin errors, unmet dependencies (for example `OneConfig 1.11.2 needs polycompose >= 3.1.5`) and very low FPS, since debug builds are slower. Keep only one jar per mod (for example only one Polydium), turn the bundled copies back on and use the normal release. On 1.8.9, an old Argentum test jar next to the bundled Cera 1.3.1 crashes every launch (`NameTagBatchMixin`). Ask support for a rebuilt jar if you still need one.

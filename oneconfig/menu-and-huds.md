@@ -97,7 +97,7 @@ The wheel used the theme's corner shape, so it turned square with Square or Soft
 
 ## F3 debug screen draws over the OneConfig menu
 
-Fixed in PolyCompose 3.2.1. Update (OneClient: restart the launcher).
+Seen on 1.8.9 and 1.21.1. Fixed in PolyCompose 3.2.0. Update (OneClient: restart the launcher).
 
 ## Scrolling the OneConfig mods menu lags
 

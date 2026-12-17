@@ -46,7 +46,7 @@ While the game runs, open Discord > Settings > Registered Games, add the game pr
 
 ## 1.8.9: villages and temples in different places than vanilla for the same seed
 
-Sarcio's `fast_random` option changed the world's random generator. This moves structures such as villages, temples, witch huts and ocean monuments. Terrain is not affected. Fixed in the next Sarcio release after 1.2.0, which removes that option. Restart the launcher to get the pack update.
+Sarcio's `fast_random` option changed the world's random generator. This moves structures such as villages, temples, witch huts and ocean monuments. Terrain is not affected. Fixed in Sarcio 1.2.1, which removes that option. Update (OneClient: restart the launcher).
 
 ## Game runs on the integrated GPU on Linux
 

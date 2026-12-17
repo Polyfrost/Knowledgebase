@@ -72,6 +72,12 @@ Repeated config watcher lines in the log. OneConfig logged every config write ot
 
 Fixed in OneConfig 1.10.0. Update and restart the launcher.
 
+## OneConfig "failed to download", or `ClassNotFoundException` for `OneConfigTweaker` (1.8.9 Forge)
+
+`"autoUpdate": false` in the instance's `OneConfig/OneConfig.json` stops the loader from loading OneConfig at all, so the game will not start. Known bug, being fixed.
+
+To start the game until the fix is out, set `"autoUpdate": true` in that file. If it still fails, open a support ticket with your latest.log.
+
 ## Tab completion stops working until chat is reopened (1.8.9)
 
 If the server or proxy skips one tab completion reply, every later completion is dropped until chat is reopened.
