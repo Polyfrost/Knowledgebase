@@ -6,6 +6,12 @@ description: Problems caused by resource packs and server resource packs.
 
 To find a bad pack, turn all packs off, then add them back one at a time.
 
+## Loading a resource pack sends you to the title screen (1.21.11)
+
+A toast says `Polytone Late Resource Reload failed`, then you land on the title screen and all packs are turned off. The log shows a `NullPointerException` in Polytone's `FluidPropertiesManager.parseWithLevel`. It happens with any pack.
+
+Fixed in Polydium 1.4.45. Update (OneClient: restart the launcher).
+
 ## Armor trims look grey
 
 The BestSaturation pack replaces the trim textures. Disable it or move it below other packs.
