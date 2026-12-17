@@ -72,7 +72,19 @@ The OneClient log says `Problematic mod installed: Exordium`. Exordium skips HUD
 
 ### Solution
 
-Known incompatibility. A fix is in progress for the VanillaHUD release after 3.5.22. Open a support ticket with your `latest.log` so we can track it.
+Fixed in VanillaHUD 3.5.24. Update (OneClient: restart the launcher).
+
+## Tab list goes off the top of the screen (1.8.9)
+
+The tab list grows upwards from where you placed it, so a long list can push its header off the screen. In the HUD editor it shows as one small line, `Tab List (hold Tab)`, so it is easy to miss.
+
+### Solution
+
+Known bug, being fixed. Until then, open the HUD editor, hold Tab to see the full list, and drag it lower.
+
+## Redaction hotbar draws over items, or slot numbers draw in front (26.3)
+
+VanillaHUD draws parts of Redaction's hotbar in the wrong order. With slot numbers set to **Behind Items**, they still draw in front. Known bug, being fixed.
 
 ## Scoreboard flashes every few frames (Intel iGPU, Gnetum)
 
@@ -94,17 +106,22 @@ Known incompatibility, being fixed. Open a support ticket with your `latest.log`
 
 Fixed in VanillaHUD 3.5.24. Update (OneClient: restart the launcher).
 
-## Fixed in the VanillaHUD release after 3.5.22
+## Fixed in VanillaHUD 3.5.24
+
+Update (OneClient: restart the launcher).
+
+* **Old food icons stay under mount hearts while riding** (with Gnetum).
+* **Tab list header lines with player heads fade out of sync or look darker.**
+* **Tab list names and scoreboard lines look dimmed on servers with custom fonts.**
+* **SmoothHud's sliding hotbar highlight does nothing.**
+* **HUD editor: boss bar fill jitters (1.8.9), or picker tiles are clipped.**
+
+## Fixed in an upcoming VanillaHUD release
 
 These were confirmed fixed in test builds. Update once the release is out (OneClient: restart the launcher).
 
 * **Poppins font not centred in Title, Subtitle or Action Bar HUDs (1.8.9).**
-* **Mount hearts overlap the hunger bar, or hunger flickers while riding** (with Gnetum or Better Mount HUD).
-* **Tab list header lines with player heads fade out of sync or look darker.**
-* **Tab list names and scoreboard lines look dimmed on servers with custom fonts.** Text using a server pack font was drawn under the background.
 * **SkyHanni replaced words overlap in the tab list or scoreboard.**
-* **SmoothHud's sliding hotbar highlight does nothing.** Until then, VanillaHUD's own hotbar **Animation** option gives a similar slide.
-* **HUD editor: boss bar fill jitters, or picker tiles are clipped (1.8.9).**
 
 ## HUD layout lost after importing a OneConfig profile
 

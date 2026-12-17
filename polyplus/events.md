@@ -33,6 +33,10 @@ Each door opens at a fixed time for everyone. It does not open at midnight in yo
 
 Wait until the door's opening time, then try again.
 
+## Advent door shows "Nothing" as the reward
+
+The reward text comes from the event itself. It is not a bug in your game.
+
 ## "Link your Discord account" task shows unchecked
 
 The door has not opened yet. It shows "Revealed when it opens". Task progress is only checked on open doors.

@@ -57,7 +57,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Meteor Client | `NullPointerException: Components not bound yet` (AutoTool `ItemListSetting.load`) | Meteor is a cheat client. It is not supported. |
 | XaeroShare 1.3.1 | Crash or freeze on joining a world, `IndexOutOfBoundsException` at `InputConstants.isKeyDown` | Rebind XaeroShare's "Share" key in Controls, or remove XaeroShare. |
 | Random Cutscene 1.1.0 / 1.2.0 (with Iris) | `IllegalStateException: Tried to access entity ID before ID assignment` | Remove Random Cutscene. |
-| Shoulder Surfing 5.3.1 with Iris 1.12.3 | `Cannot assign shadow shader SHADOW_TRANSLUCENT to main pipeline shouldersurfing:pipeline/glint_translucent` | Remove Shoulder Surfing until it updates. |
+| Shoulder Surfing 5.3.1 with Iris 1.12.3 | `Cannot assign shadow shader SHADOW_TRANSLUCENT to main pipeline shouldersurfing:pipeline/glint_translucent` | Fixed in Shoulder Surfing 5.4.0. Update it. |
+| Better Hitreg+ with Armor Damage Tint (1.21.11) | Black menu, or the lobby falls back to the vanilla title screen. The log shows `@Redirect conflict` and an `InjectionError` from `better-pvp.mixins.json` | Remove one of the two. Both tint armor on hit and change the same code. This is not the normal Better Hitreg mod. |
 | Distant Horizons 3.4.0 with Iris (26.3) | `Distant Horizons 3.4.0 breaks iris <1.11.99` | Downgrade Distant Horizons to 3.3.4 until a matching Iris release is out. |
 | Immersive Interfaces 0.8.3 (26.3) | Stretched streaks of GUI text and icons over the PolyPlus server list | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Voxy with Iris on Vulkan | `IllegalStateException` at `voxy.client.TimingStatistics$TimeSampler.reset` every frame | Known incompatibility, being looked at. Open a support ticket with your latest.log. Remove Voxy until then. |
@@ -97,6 +98,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Reflex AntiLag (OpenGL) | Game freezes about 20 seconds when switching shader packs | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Krypton | Hard freezes on servers | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Legacy Dynamic FPS (1.8.9) | FPS problems when the window is unfocused | Remove it. It clashes with the client's own background FPS handling. |
+| StableFPS | Uneven frames or lag spikes, `Method overwrite conflict for limitDisplayFPS` in the log | Remove StableFPS. Polydium and Ixeris already do frame pacing and off-thread input, and it replaces their frame limiter. |
 | Blur+ | Big FPS drop with inventory or chat open | Known bug, being fixed. Open a support ticket with a spark profile. |
 | Better Statistics Screen | Lag in the stats screen | Known bug, being fixed. Open a support ticket with a spark profile. |
 
@@ -113,11 +115,11 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Ixeris | Mouse or camera randomly snaps | Known bug, being fixed. Open a support ticket with your latest.log. |
 | Ixeris | Axiom editor panels cannot be resized, mouse jitter | Known bug, being fixed. Open a support ticket with your latest.log. |
 | Ixeris | Periodic black flashes while the game is unfocused | Known bug, being fixed. Open a support ticket with your latest.log. See [Windows issues](../general_issues/windows.md). |
-| Exordium | Hotbar, hearts and XP bar missing unless a menu is open | Remove Exordium. See [VanillaHUD known issues](../mods/vanillahud.md). |
+| Exordium | Hotbar, hearts and XP bar missing unless a menu is open | Fixed in VanillaHUD 3.5.24. Update (OneClient: restart the launcher). |
 | Mint (1.8.9) | HUDs freeze and menus close while typing, `NoClassDefFoundError` for `PolyItemIcon` | Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out. |
 | Keyyyyyyyy 3.2.0 (1.8.9) | Hotbar number keys stop working for a few seconds | Remove it. It turns on key repeat in game. |
 | Legacy GUI Blur with PolyBlur (1.8.9) | Inventory and screen go black | Remove Legacy GUI Blur and restart. If it still happens: Known bug, being fixed. Open a support ticket with your latest.log. |
-| Better Screens (1.8.9) | Achievement lines draw outside the window, or content is clipped | Known bug. Fixed in the next Better Screens update. Restart the launcher once it is out. |
+| Better Screens (1.8.9) | Achievement lines draw outside the window, or content is clipped | Fixed in Better Screens 4.1.1. Update (OneClient: restart the launcher). |
 | Smooth Loading Screen with Screencapper | Screenshots on every world switch | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Impact Frames (older versions) | PolyPlus lobby GUI hidden | Update Impact Frames to 1.2.1.9-IMBLIND or newer. |
 | Simple Voice Chat 2.6.x | Kicked for exceeding the packet rate limit | Known bug. Fixed in Simple Voice Chat 2.7.0. Restart the launcher once it is out. See [Network and server issues](../general_issues/network-and-servers.md). |

@@ -19,6 +19,10 @@ Errors: a 404 during login, or `MinecraftProfile ... 404`.
 * The Microsoft account does not own Minecraft (wrong account, or a family member's account). Sign in with the account that owns it.
 * If it is the right account, the problem is on Microsoft's side (for example after changing the account email). It fails on other launchers too. Sign in through the official Minecraft Launcher first, or contact Microsoft.
 
+### Microsoft sign-in shows "Bad Request"
+
+The page is `account.live.com/Consent/Update`. This is a problem on Microsoft's side and it hits other launchers too. Try again in a few hours.
+
 ### Discord linking says "you must verify your account"
 
 This is Discord's own check, not OneClient. Verify your Discord account (email or phone), then try the link again, or in another browser.

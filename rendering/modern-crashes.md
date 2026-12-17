@@ -36,6 +36,8 @@ A resource pack or mod ships a shader that does not compile on Vulkan. OpenGL sk
 
 Fixed in Polydium 1.4.40. Update (OneClient: restart the launcher). If you turned off Polydium, PolyBlur or other mods to get past the crash, turn them back on.
 
+If the log still shows shader errors from a resource pack, the pack is made for an older Minecraft version. For example, its `post_effect/blur.json` uses `minecraft:post/blur`, which 1.21.11 does not have. Get a version of the pack for your Minecraft version, or remove it.
+
 ## Crash with Iris 1.12
 
 `java.lang.NoSuchMethodError: 'AbstractTexture net.irisshaders.iris.pbr.TextureTracker.getTexture(int)'`

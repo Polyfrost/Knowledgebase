@@ -130,6 +130,10 @@ Polydium shows a toast for raw OpenGL calls from mods. When it could not tell wh
 
 Fixed in Polydium 1.4.27. Toasts now name the mod or jar, and unknown callers share one "An unknown mod" toast.
 
+### Toast says Gnetum may not render correctly
+
+On Vulkan (1.21.11) Gnetum checks an OpenGL timer that Vulkan does not have. The toast is harmless and the HUD draws normally. Known bug, being fixed.
+
 ## Shaderpack shadows missing (Iris, Vulkan)
 
 With Iris shaders on Vulkan, terrain is fully lit and trees and blocks cast no shadows. Seen on AMD with RADV on Linux.
@@ -149,3 +153,11 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 ## Flashback camera or mouse doesn't work (26.2, 26.3)
 
 In the replay editor the camera follows the mouse with no button held. An Ixeris clash with Flashback's mouse and camera handling. Fixed in Ixeris 4.7.1. Update (OneClient: restart the launcher).
+
+## Flashback replay editor crashes after tabbing out (26.2, Vulkan)
+
+The game freezes or crashes with `IllegalArgumentException: Scissor size must be >0` when you tab out of the replay editor and back in. A bug in Flashback 0.43.6, the last version for 26.2.
+
+### Solution
+
+26.3 and 26.4 use Flashback 0.50.0 or newer, which has the fix. On 26.2: Known bug, being fixed. Open a support ticket with your latest.log.

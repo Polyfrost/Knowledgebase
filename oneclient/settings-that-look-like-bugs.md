@@ -46,7 +46,9 @@ Iris costs FPS even with no shader pack active. Known bug, being fixed. Open a s
 
 ## Loot beams on dropped items
 
-They come from the Loot Beams mod in the pack. Turn off Loot Beams (or its setting) in the mods list.
+They come from the Loot Beams mod in the pack. Since PolyPlus 2.7.2 they are off by default. You can turn Loot Beams on or off in the mods list.
+
+Beams that flicker with many items on the ground are a Loot Beams bug. It counts beams wrong at high FPS. Known bug, being fixed.
 
 ## Block or entity info tooltip at the top of the screen
 

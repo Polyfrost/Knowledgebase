@@ -18,6 +18,10 @@ The PolyPlus media card needs EvergreenHUD, and EvergreenHUD is disabled.
 
 Turn EvergreenHUD back on in the launcher mod list and restart.
 
+## Media card shows the browser icon instead of the song cover (Windows)
+
+With Chrome, the card can keep the Chrome icon for a whole song. The browser sends the title before the cover. Known bug, being fixed.
+
 ## HUD editor in the main menu is missing vanilla HUD parts
 
 The lobby and title screen are not a world. Vanilla HUD parts (hotbar, chat, title, boss bar, scoreboard, tab list and so on) are not drawn in the editor there.

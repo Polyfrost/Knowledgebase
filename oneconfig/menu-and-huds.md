@@ -63,6 +63,10 @@ The island swaps on hover, new HUDs are placed under the launcher bar, or the la
 
 Fixed in OneConfig 1.10.4. Update.
 
+## HUD editor shortcuts use the wrong key on AZERTY
+
+Undo and the other HUD editor shortcuts follow the QWERTY key position, not the letter on your keyboard. Known bug, being fixed.
+
 ## HUD positions reset after closing the game from the launcher
 
 Closing through the launcher skipped the save on shutdown.

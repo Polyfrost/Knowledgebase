@@ -64,6 +64,10 @@ The wheel used the theme's corner shape, so it turned square with a square-corne
 
 Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
 
+## Head icons show the default or old skin
+
+The small 2D heads in the PolyPlus menus show the default skin, or keep the old skin after you change it. The 3D model is right. Seen on 26.4. Known bug, being fixed. Open a support ticket with your latest.log.
+
 ## Alt account skin does not change
 
 The mods `skinchanger` and `secureskins` keep the old skin.
