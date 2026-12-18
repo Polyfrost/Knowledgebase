@@ -125,6 +125,7 @@ After switching an instance from Shared to Dedicated, or importing from another 
 * **Deleting an instance also deleted shared resource packs:** fixed in OneClient 2.11.0.
 * **Hand-added packs removed on launch:** fixed in OneClient 2.13.0.
 * **Packs with different names removed as duplicates:** fixed in OneClient 2.14.1.
+* **Packs you had show up switched off, under their Modrinth names:** known bug, being fixed. Turn them back on in the instance's resource packs.
 
 Update (OneClient: restart the launcher).
 
