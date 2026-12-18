@@ -12,6 +12,14 @@ PolyBlur's default Hybrid blur ran about 6 full-screen passes every frame on 1.8
 
 Known bug. Fixed in the next PolyBlur update. Restart the launcher once it is out.
 
+## Low FPS on older Intel integrated graphics from the HUD (1.8.9)
+
+Polydium's HUD cache redrew the whole screen every frame. On older Intel iGPUs (for example Haswell) that cost more than drawing the HUD normally, most at high resolutions.
+
+### Solution
+
+Improved in Polydium 1.4.46. The cache only redraws the parts of the screen with HUD on them, and turns itself off when it is slower. Update (OneClient: restart the launcher). Still low? Open a support ticket with a spark profile.
+
 ## Low FPS on a low-end PC with connected textures on
 
 Cera's **Connected Textures** is on by default. On weak CPUs (for example a dual-core laptop i3) it can cost a lot of FPS.

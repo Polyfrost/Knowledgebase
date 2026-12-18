@@ -39,6 +39,10 @@ Some network routes to the download servers are slow.
 
 For download errors and "No internet connection", see [Sign-in and network problems](sign-in-and-network.md).
 
+## Library download count stops short (for example 43/47)
+
+A display bug. Some libraries only hold native files and are counted but never shown as done. Nothing is missing. Known bug, being fixed.
+
 ## Data folder in OneDrive
 
 Error: `SQLite code 14`, or configs that cannot be saved.

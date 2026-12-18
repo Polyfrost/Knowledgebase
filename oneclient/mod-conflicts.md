@@ -114,6 +114,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | BestSaturation resource pack | Armor trims look grey on 26.x | Disable the pack. It replaces the trim textures. |
 | Ixeris | Flashback replay camera will not rotate or moves in the pause menu | Fixed in Ixeris 4.7.1. Update (OneClient: restart the launcher). |
 | Ixeris | Hotbar key + click (attribute swaps) not registering | Known bug, being fixed. Open a support ticket with your latest.log. |
+| Ixeris | W (or another held key) stops registering for a moment, or clicks double | Known bug, being fixed. Open a support ticket with your latest.log. |
 | Ixeris | Mouse or camera randomly snaps | Known bug, being fixed. Open a support ticket with your latest.log. |
 | Ixeris | Axiom editor panels cannot be resized, mouse jitter | Known bug, being fixed. Open a support ticket with your latest.log. |
 | Ixeris | Periodic black flashes while the game is unfocused | Known bug, being fixed. Open a support ticket with your latest.log. See [Windows issues](../general_issues/windows.md). |

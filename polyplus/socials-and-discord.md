@@ -96,6 +96,10 @@ The server counts an open launcher as a PolyPlus user. Seen on 1.8.9.
 
 Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
 
+## "Lost connection to PolyPlus. Reconnecting..." toast keeps showing
+
+The toast can show many times in a few minutes, and there is no setting to turn it off. Known bug, being fixed. If PolyPlus features stop working too, check the Polyfrost Discord's status channel for an outage.
+
 ## Poly+ sign-in or connection fails
 
 A Poly+ server outage.

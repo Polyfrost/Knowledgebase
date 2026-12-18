@@ -37,6 +37,10 @@ Wait until the door's opening time, then try again.
 
 The reward text comes from the event itself. It is not a bug in your game.
 
+## Referral code task
+
+The task "have 1 friend use your referral code" is for inviting new players. Your friend enters your code in **Social > Add friend**. A code works only within 3 days of the friend's first login, and an existing player cannot redeem it.
+
 ## "Link your Discord account" task shows unchecked
 
 The door has not opened yet. It shows "Revealed when it opens". Task progress is only checked on open doors.
