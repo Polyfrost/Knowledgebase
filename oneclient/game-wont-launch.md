@@ -86,7 +86,7 @@ A file was damaged on disk, often after a crash, forced shutdown, or bad downloa
 
 1. Open the instance settings and run **Verify Files**. It downloads damaged files again.
 2. On OneClient 2.14.0 or newer, **Verify and Repair** also clears the Fabric cache. On older versions, delete the `.fabric` folder in the instance folder.
-3. OneClient 2.14.1 also repairs corrupt Minecraft assets. Update (OneClient: restart the launcher).
+3. OneClient 2.14.1 also repairs corrupt Minecraft assets. OneClient 2.16.0 offers Verify Files when the game reads a damaged class, and Verify Files then also clears the cached game jar. Update the launcher.
 4. On a flaky network, use another connection (for example a phone hotspot) for the download.
 
 If one mod keeps crashing (for example on window focus), delete it and reinstall it from the launcher.

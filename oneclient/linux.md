@@ -32,7 +32,7 @@ Newer OneClient `.deb` packages install it for you.
 
 ## Launcher does not open maximized on X11
 
-Seen on Linux Mint XFCE. The window manager drops the maximize request. A fix is confirmed in a test build and comes in the next launcher release. Until then, maximize the window by hand.
+Seen on Linux Mint XFCE. The window manager drops the maximize request. Fixed in OneClient 2.16.0. Update the launcher.
 
 ## Game runs on the integrated GPU instead of the dedicated GPU
 

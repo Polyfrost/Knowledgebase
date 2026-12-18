@@ -10,11 +10,13 @@ You do not need to install a hit colour or hitbox mod. Hit colour is in Overflow
 
 ## OneClient mods gone on a 1.21.10 instance
 
-OneClient no longer ships 1.21.10. On the next launch, a 1.21.10 instance loses its OneClient mods and starts as plain Fabric. A launcher fix that keeps the mods on retired versions is in progress.
+OneClient no longer ships 1.21.10. On the next launch, a 1.21.10 instance loses its OneClient mods and starts as plain Fabric.
 
 ### Solution
 
-Create a new instance on 1.21.11 or newer. Copy `saves`, `servers.dat` and any mods you added yourself from the old instance.
+Fixed in OneClient 2.16.0. It brings the removed mods back and keeps them on retired versions. Update the launcher and launch the instance again.
+
+To move to a supported version instead, create a new instance on 1.21.11 or newer. Copy `saves`, `servers.dat` and any mods you added yourself from the old instance.
 
 ## Adding your own mods
 
@@ -97,7 +99,7 @@ Error: `Install failed — Invalid URL: relative URL without a base`
 The mod or modpack author turned off third-party downloads on CurseForge, so CurseForge gives the launcher no download link.
 
 * **For a mod:** download the file from its CurseForge page in your browser and add it to the instance's mods folder by hand.
-* **For a modpack:** it cannot be installed automatically yet. A launcher fix with a manual-download flow is in progress.
+* **For a modpack:** OneClient 2.16.0 and newer let you download the blocked files by hand during the install. Update the launcher.
 
 ## Moving to a newer Minecraft version
 
