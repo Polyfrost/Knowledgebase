@@ -26,6 +26,8 @@ Debugify's MC-118740 fix shows the real cooldown: digging really resets it, vani
 
 HyBedWars **Height Overlay** (on by default) darkens blocks at the map's height limit. HyBedWars config > Restylers > turn off Height Overlay or lower its opacity. HyBridge has the same overlay for The Bridge.
 
+Large dark see-through shapes in the empty sky at the height limit are a bug in the same overlay. Known bug, being fixed.
+
 ## ChatBlock does not block a message
 
 Each ChatBlock list entry is a regex that must match the whole message, not just part of it. A bare name only blocks a message that is exactly that name. Wrap it like `.*Name.*` to block any message that contains it.
@@ -117,3 +119,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## Stalls when tabbing back in (Dynamic FPS)
 
 Dynamic FPS **Run garbage collector** (off by default) forces a full garbage collection while the game is unfocused or hidden. Turn it off in both the unfocused and invisible settings.
+
+## AutoReconnect does not reconnect after "Timed out"
+
+The AutoReconnect mod (arrf) skips timeouts by default, with or without PolyPlus. You only get its manual Reconnect button.
+
+In Mod Menu, open AutoReconnect > Conditions and remove `disconnect.timeout` from **Condition Keys**.

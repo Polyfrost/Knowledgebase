@@ -52,6 +52,14 @@ The network or DNS drops the connections. A VPN is a common cause.
 1. Turn off the VPN, or restart the PC and router.
 2. Launch again.
 
+## Mods do not download, `UnknownIssuer` in the launcher log (Windows)
+
+Every download from `cdn.modrinth.com` fails with `UnknownIssuer`, and the game starts without the OneClient mods. Windows is missing the root certificate Modrinth uses, often because automatic root certificate updates are off or blocked.
+
+### Solution
+
+Known bug, being fixed. Until then, open `https://cdn.modrinth.com` once in Microsoft Edge so Windows can fetch the certificate, install pending Windows updates, then restart the launcher. If it still fails, open a support ticket with your launcher log.
+
 ## Black screen on first launch, `PKIX path building failed` in the log
 
 The router, ISP filter or antivirus intercepts secure connections, so downloads fail and game files are missing.

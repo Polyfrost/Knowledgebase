@@ -48,6 +48,10 @@ Vanilla loads all chunks at once after a view distance change, and Sarcio droppe
 
 Known bug. Fixed in the next Sarcio update. Restart the launcher once it is out.
 
+## World load stalls while new terrain generates
+
+Singleplayer worlds on 1.8.9 can load slowly where terrain is not generated yet. A Sarcio bug. Known bug, being fixed.
+
 ## 0 FPS after a server resource pack downloads (1.8.9)
 
 Seen on servers whose pack has many CIT lore rules (for example Hyleria). The game freezes at 0 FPS once the server pack loads. Lunar is fine.

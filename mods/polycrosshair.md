@@ -33,6 +33,10 @@ The saved crosshair config is bad. In the crosshair settings, click reset to def
 
 The server puts both duel players on one team, so PolyCrosshair treats the opponent as a friend. Known bug. Fixed in the next PolyCrosshair update (after 2.0.14). Restart the launcher once it is out.
 
+## Resource pack crosshair has a black square behind it (1.8.9)
+
+PolyCrosshair drew the pack's crosshair without blending it. Known bug, being fixed. Open a support ticket with the name of the pack.
+
 ## Much lower FPS with PolyCrosshair
 
 PolyCrosshair decoded the crosshair image again every frame. On a fast PC this cut FPS from thousands to about 1000.

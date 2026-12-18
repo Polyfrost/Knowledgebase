@@ -45,3 +45,11 @@ Remove legacy-lwjgl3. Pylon replaces it.
 ## Crashes or hangs with NVIDIA ShadowPlay
 
 See [1.8.9 fullscreen and window issues](legacy-fullscreen-and-window.md).
+
+## Crash in `ig7icd64.dll` (Intel HD 2500 and similar)
+
+`EXCEPTION_ACCESS_VIOLATION` in `ig7icd64.dll` soon after launch or when joining a world. Old Intel drivers crash on a terrain shader in Argentum 1.3.1.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with the `hs_err_pid` file from the game folder.

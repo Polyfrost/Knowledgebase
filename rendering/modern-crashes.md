@@ -128,13 +128,13 @@ Play through the OneClient launcher so the mods stay up to date.
 
 ## Crash after taking two screenshots quickly (Essential, Vulkan)
 
-`IllegalStateException: Cannot acquire a surface while it is already acquired` at `GpuSurface.acquireNextTexture`
+`IllegalStateException: Cannot acquire a surface while it is already acquired` at `GpuSurface.acquireNextTexture`, or `The screen image acquired early was not used by its frame`
 
 Essential skips a frame swap when you press F2 while its screenshot toast is still showing. Polydium's Vulkan present was tied to that swap.
 
 ### Solution
 
-A fix is coming in the Polydium release after 1.4.30. Update when it is out.
+Known bug, being fixed. Open a support ticket with your latest.log.
 
 ## Crash with Melinoe (Vulkan)
 

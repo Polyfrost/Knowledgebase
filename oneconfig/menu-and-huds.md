@@ -23,6 +23,10 @@ This is intended. Pressing the OneConfig key while the menu is open opens the HU
 
 Turn on **Keybind Closes GUI** in OneConfig settings to make the key close the menu instead.
 
+## Right Shift opens the OverflowAnimations page
+
+OverflowAnimations has its own **Open Mod Configuration** keybind, and it is set to Right Shift too. Open OneConfig > Keybinds, find Right Shift and clear or change the OverflowAnimations bind.
+
 ## Do combo (multi-key) keybinds work?
 
 Yes. Hold the keys together while setting the keybind.

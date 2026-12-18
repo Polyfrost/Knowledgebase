@@ -161,3 +161,7 @@ The game freezes or crashes with `IllegalArgumentException: Scissor size must be
 ### Solution
 
 26.3 and 26.4 use Flashback 0.50.0 or newer, which has the fix. On 26.2: Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Underwater fog has the wrong colour (26.4)
+
+With Iris installed and no shader pack on, the fog under water shows the sky instead of blue. Iris skips the sky under water and the old sky picture stays. Known bug, being fixed.

@@ -103,7 +103,11 @@ The mod or modpack author turned off third-party downloads on CurseForge, so Cur
 
 ## Moving to a newer Minecraft version
 
-You do not update an instance in place. Each version is its own instance: pick the new version (for example 26.4) in the version list. Settings carry over because instances share the game folder by default. Mods you added yourself are not moved automatically yet.
+You do not update an instance in place. Each version is its own instance: pick the new version (for example 26.4) in the version list. Settings carry over because instances share the game folder by default, and migrating an instance copies its settings too (OneClient 2.16.0 and newer). Mods you added yourself are not moved automatically yet.
+
+### 26.4.1 says 26.4 servers are incompatible
+
+Fixed in PolyPlus 2.7.5. Players on 26.4.1 can join 26.4 servers. Update (OneClient: restart the launcher).
 
 ## Changing the game folder
 

@@ -78,7 +78,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Old Tekst jar | Game will not launch | Delete the old Tekst file from the mods folder. |
 | Cart Optimizer | `ConcurrentModificationException` in `ExplosionOptimizer.processPendingExplosions` | Remove Cart Optimizer. |
 | Unstable Kingdoms 1.0.53 with C2ME | Crash at startup (`Bootstrap`), `BlendedNoiseMixin` `@WrapOperation` cannot inject | Remove Unstable Kingdoms until it updates. |
-| Voxy with Polydium (Indirect Terrain Draws) | Holes in the terrain near you, sky shows through the ground | Known bug, being fixed. Open a support ticket with your latest.log. |
+| Shine 3.1 (Polydium) | The sky is drawn over the terrain | Known bug, being fixed. Open a support ticket with your latest.log. |
+| Voxy with Polydium (Indirect Terrain Draws) | Holes in the terrain near you, sky shows through the ground (Linux, Mesa drivers) | Voxy leaves a GPU buffer active that Mesa then uses for Polydium's terrain. Known bug, being fixed. Open a support ticket with your latest.log. |
 | Vitrail 0.13.0-beta | `MixinShaderChunkRenderer` fails to apply on Sodium 0.9.4 | Built for another Sodium. Remove Vitrail until it updates. |
 | Pickup Animations 1.0 with SkyHanni 9.8.0 (26.2) | `Matrix3x2fStack` push limit crash in item decorations, often after earlier recovered crashes | Known incompatibility, being looked at. Remove Pickup Animations if the game will not stay open. |
 | Opticore 1.1.2.3 (26.2) | `NoClassDefFoundError: ...LevelRenderPassRenderContext` at startup | Remove Opticore. |

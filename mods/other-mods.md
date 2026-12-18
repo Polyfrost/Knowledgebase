@@ -94,6 +94,10 @@ Fixed in Freelook 3.0.0. Update (OneClient: restart the launcher).
 
 Update to MountOpacity 1.2.8 or newer, then turn on **Hide Horse Head** or **Hide Camel Head**. First person only.
 
+## MountOpacity: armor preview missing in the smithing table
+
+MountOpacity hides the armor stand in the smithing table screen. Known bug, being fixed.
+
 ## PolyNametag: nametag shows in the inventory preview
 
 Fixed in PolyNametag 1.4.0. Update (OneClient: restart the launcher) and remove any test jar.
@@ -117,6 +121,10 @@ Fixed in the next OverflowParticles release. Update.
 ## ChatTweaks: chat cut off at 100 characters on Hypixel (1.8.9)
 
 1.8.9 limits chat to 100 characters. Hypixel accepts 256. **Extended Chat Length** in ChatTweaks (1.8.9, on by default) allows 256 on Hypixel. It is coming in the next ChatTweaks release.
+
+### Kicked when sending a long command (1.8.9)
+
+ChatTweaks 1.2.5 allows commands over 100 characters on every server, but most servers only accept 100 from 1.8.9 and kick you. Known bug, being fixed. Until then, keep commands such as `/r` under 100 characters.
 
 ## Better Screens: no fractional or custom GUI scale (1.8.9)
 
