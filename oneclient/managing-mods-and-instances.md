@@ -23,8 +23,7 @@ To move to a supported version instead, create a new instance on 1.21.11 or newe
 Yes, you can add your own mods to any instance.
 
 * Drag the jar onto the launcher window, or use **Add from file** in the instance's Mods tab.
-* To swap a jar by hand: open the instance folder > `mods`, delete the old jar of that mod, add the new one, restart the game.
-* If the pack already ships that mod, turn off or delete the bundled copy first. If your jar is older than the bundled one, the launcher loads the newer bundled jar instead.
+* If the pack already ships that mod (for example a test build from a developer), add your jar next to the bundled one and do not delete the bundled jar. The launcher loads whichever copy is newer. Deleting the bundled jar switches the bundled mod off, and it stays off until you turn it back on, even after a fixed version ships.
 * You can turn off OneClient's mods. To start clean, make a new instance without the OneClient mods and add your own.
 
 Some mods are not in every pack. For example, Litematica is not bundled for 26.3: add Litematica and malilib yourself from the instance's Mods tab. Vitrail is not coming to OneClient; use Iris for shaders.
@@ -47,7 +46,7 @@ Use the launcher, not the file explorer. The launcher keeps its own list of inst
 
 ### Solution
 
-Use the mod's **Delete** / **Remove** action in the launcher, then launch once. If the mod replaced a bundled one (for example a custom PolyPlus jar), the bundled version comes back by itself.
+Use the mod's **Delete** / **Remove** action in the launcher, then launch once. If your jar replaced a bundled one (for example a custom PolyPlus jar) and you deleted or turned off the bundled jar for it, the bundled mod stays off. Turn it back on in the Mods tab.
 
 To clear greyed-out "Local file" cards left after deleting jars by hand, delete them from the mod card menu. To bring back a switched-off bundled mod, use the card toggle or the Enable button in the browser.
 
@@ -55,13 +54,12 @@ To clear greyed-out "Local file" cards left after deleting jars by hand, delete 
 
 A hand-added jar of a mod the pack already ships (for example a test build from a developer) causes trouble:
 
-* It can hide the bundled version, so the bundled one never updates and old bugs stay.
-* A bundle update can replace or switch off your copy before launch.
+* If you deleted the bundled jar to add yours, the bundled mod is switched off. It still updates, but stays off, so your old jar keeps loading and old bugs stay.
 * A hand-added VanillaHUD can show an update popup every launch.
 
 ### Solution
 
-Once a fix is released, delete hand-added copies of bundled mods and restart the launcher. If you still need your copy, add it again after the update. A launcher fix that lets newer bundle versions take over is in progress. For crashes caused by this, see [Game crashes or will not launch](game-wont-launch.md).
+Once a fix is released, delete hand-added copies of bundled mods, turn the bundled mod back on in the Mods tab if it is off, and restart the launcher. If you still need your copy, add it again after the update. For crashes caused by this, see [Game crashes or will not launch](game-wont-launch.md).
 
 ## Custom instance has no OneClient features
 

@@ -19,7 +19,7 @@ Errors such as:
 * `Critical injection failure` mixin crash
 * old bugs that were fixed long ago come back
 
-A jar you added by hand (an old test build, or an old OneConfig, PolyCompose, PolyPlus or Polydium) is still in the mods folder. The launcher does not replace hand-added jars, so it hides the newer version that comes with the pack. The launcher log lists these under "External mods" / "Removed mods".
+A jar you added by hand (an old test build, or an old OneConfig, PolyCompose, PolyPlus or Polydium) is still in the mods folder. If you deleted the pack's own jar to add it, the launcher switched the pack's mod off and keeps loading your old jar, even after the pack updates. The launcher log lists these under "External mods" / "Removed mods".
 
 ### Solution
 

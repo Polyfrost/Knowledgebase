@@ -46,7 +46,8 @@ Turning a feature off for some hardware, or changing a default to avoid a broken
 * Only tell the user to remove a third-party mod when it truly cannot work: it crashes, stops the game launching, or conflicts with no way around it. These go on the launcher's bad mods list.
 * If a Polyfrost mod already does the same job, tell them to swap (for example Time & Weather Changer to PolyTime and PolyWeather).
 * VulkanMod and Nvidium: remove them and use Polydium's Vulkan renderer (Minecraft 1.21.11 and newer).
-* Deleting old jars the user added by hand, such as test builds, is fine. The launcher then restores the bundled version.
+* Deleting old jars the user added by hand, such as test builds, is fine. If they deleted or turned off the bundled jar for it, the bundled mod stays off: tell them to turn it back on in the Mods tab.
+* When sending a test build, tell the user to add it next to the bundled jar, not to replace it. Deleting the bundled jar switches the bundled mod off until they turn it back on.
 * Unsupported Forge 1.8.9 mods: ask for the jar so support can be added.
 * Cheat clients get no compatibility work.
 
