@@ -10,9 +10,9 @@ Crashes on modern versions where Polydium is involved. Most are fixed in a Polyd
 Before anything else, check the mods folder for a Polydium jar the user added by hand (for example an old test or alpha build). It loads instead of the bundled one and causes many of the crashes below. Delete it and restart the launcher.
 {% endhint %}
 
-## Crash when minimizing the game (Intel GPU)
+## Crash when minimizing the game or leaving fullscreen (Intel GPU)
 
-Seen on older Intel GPUs with OpenGL on Windows.
+Seen on older Intel GPUs with OpenGL on Windows. The crash is in `glBlitFramebuffer`.
 
 Fixed in Polydium 1.4.45. Update (OneClient: restart the launcher).
 
@@ -251,3 +251,11 @@ It happens when many particles are on screen, for example in a Hypixel lobby or 
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your crash report so we can track it.
+
+## Crash at startup with AsyncParticles and Iris (Vulkan, 1.21.11 and 26.1)
+
+A critical mixin injection failure in AsyncParticles' `compat.iris.MixinParticlesRenderState`. Polydium turns off Iris's mixins on Vulkan on these versions, and AsyncParticles hooks into one of them.
+
+### Solution
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.

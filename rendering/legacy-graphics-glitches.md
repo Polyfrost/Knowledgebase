@@ -80,7 +80,7 @@ Argentum's lower sky plane turned dark with shader packs like BSL and Complement
 
 ### Solution
 
-A fix is coming in the next Argentum release. On older builds, make sure **Video > Environment > Lower Sky** is on.
+Cera 1.3.1 fixes the dark plane. The hard edge where a custom sky stops at the horizon is still there with shaders. Known bug, being fixed. On older builds, make sure **Video > Environment > Lower Sky** is on.
 
 ## Complementary Shaders white or too bright
 

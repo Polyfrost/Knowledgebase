@@ -12,6 +12,10 @@ Emotes stay in the idle pose in the preview and in the world. **Cosmetics > Cosm
 
 Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
 
+## Legs show through boots while walking or sneaking
+
+Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
+
 ## Grey patch inside boot cosmetics
 
 The pants layer of the skin (2D, or 3D skin layers) sits outside the boot and covers its sides.
@@ -66,7 +70,10 @@ Known bug. Fixed in the next OneConfig update. Restart the launcher once it is o
 
 ## Head icons show the default or old skin
 
-The small 2D heads in the PolyPlus menus show the default skin, or keep the old skin after you change it. The 3D model is right. Seen on 26.4. Known bug, being fixed. Open a support ticket with your latest.log.
+The small 2D heads in the PolyPlus menus show the default skin, or keep the old skin after you change it. The 3D model is right. Seen on 26.4.
+
+* **Default or old skin on 26.4:** known bug, being fixed. Open a support ticket with your latest.log.
+* **Your own head shows the previous account after switching accounts:** known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
 
 ## Alt account skin does not change
 
