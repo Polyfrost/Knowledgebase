@@ -19,3 +19,11 @@ The HUD editor's **Chat Window** settings only show Visibility Keybind. The back
 ### Solution
 
 Open the **Chat Visuals** (Chatting) settings > General > **Chat Background Color**.
+
+## Chat tab is empty or loses old messages (1.8.9)
+
+A tab such as PARTY or GUILD shows no old messages, or they disappear after a few minutes. On 1.8.9, every message the open tab hides cuts the whole chat history back to 100 messages.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -32,7 +32,7 @@ Known bug, being fixed. Open a support ticket with your latest.log and a spark p
 
 ## Low FPS or stutter on OpenGL (FenceBatch)
 
-FPS much lower than before (for example 300 to 100), or regular stutter, on OpenGL. Seen on 4-thread CPUs with little RAM, old AMD GPUs on Linux (Mesa radeonsi), and AMD GPUs running OpenGL over D3D12 (where it shows as flickering instead). Polydium's fence batching makes the game wait on the GPU on these setups.
+FPS much lower than before (for example 300 to 100), or regular stutter, on OpenGL. Seen on 4-thread CPUs with little RAM, old AMD GPUs on Linux (Mesa radeonsi), and AMD GPUs running OpenGL over D3D12 (where it shows as flickering instead). Polydium's fence batching makes the game wait on the GPU on these setups. It can also show as FPS drops near other players.
 
 Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 

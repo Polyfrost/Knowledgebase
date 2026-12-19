@@ -241,3 +241,13 @@ Fixed in Polydium 1.4.41. Update (OneClient: restart the launcher).
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your crash report.
+
+## Crash with many particles and Iris 1.12.5 (26.4.1)
+
+`ArrayIndexOutOfBoundsException: Index 1235 out of bounds for length 1024` (the numbers vary) in `iris$storeParticleId` or `iris$restoreParticleId`.
+
+It happens when many particles are on screen, for example in a Hypixel lobby or when breaking vines. It happens on Vulkan and OpenGL. Iris 1.12.5 keeps a new list of particle ids, and Polydium's parallel particle code does not grow it.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your crash report so we can track it.

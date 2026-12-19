@@ -25,6 +25,8 @@ The advent doors can only be clicked on the **Events** page. The board on the Ho
 
 Open the Events page in the lobby and click the door there.
 
+In the next PolyPlus update, clicking a door on the lobby's advent board opens the calendar on that day.
+
 ## Advent door is locked or not open yet
 
 Each door opens at a fixed time for everyone. It does not open at midnight in your own time zone.

@@ -89,3 +89,23 @@ Pandora Launcher's instance **Security > Sandbox** setting blocks the game from 
 ### Solution
 
 Turn off **Sandbox** for that instance in Pandora Launcher, or play through OneClient. The next PolyPlus update shows a clear error for this.
+
+## Tab list columns wider or shifted by the OneClient badge
+
+The badge made the name column wider, which moved custom tab list layouts (for example on CubeCraft and Hoplite).
+
+Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
+
+## Raw Input missing from the Mouse settings page (26.2 and older)
+
+The PolyPlus Mouse settings page did not have the vanilla **Raw Input** toggle.
+
+Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out. On 1.8.9 the toggle needs Pylon.
+
+## Options screen gets another OneClient button on every resize
+
+Fixed in PolyPlus 2.7.5. Update (OneClient: restart the launcher).
+
+## Kicked by a server's sign check with Debugify
+
+Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.

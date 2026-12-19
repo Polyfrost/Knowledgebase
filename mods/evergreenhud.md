@@ -97,3 +97,7 @@ Fixed in the EvergreenHUD release after 3.10.2. Update (OneClient: restart the l
 ## Armor HUD
 
 EvergreenHUD includes an armor HUD, so you do not need a separate armor HUD mod.
+
+## Keystrokes text has no shadow with the Poppins font
+
+The shadow setting only worked with the Minecraft font. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

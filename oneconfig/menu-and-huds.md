@@ -27,6 +27,10 @@ Turn on **Keybind Closes GUI** in OneConfig settings to make the key close the m
 
 OverflowAnimations has its own **Open Mod Configuration** keybind, and it is set to Right Shift too. Open OneConfig > Keybinds, find Right Shift and clear or change the OverflowAnimations bind.
 
+## HUD keybinds missing from the keybind menu
+
+HUD keybinds, such as HUD visibility or media previous, pause and next, are not listed in the keybind menu. Known bug, being fixed.
+
 ## Do combo (multi-key) keybinds work?
 
 Yes. Hold the keys together while setting the keybind.

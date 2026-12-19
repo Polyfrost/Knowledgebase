@@ -24,6 +24,10 @@ The vanilla Vulkan renderer also scrambles textures on this GPU and driver.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Block highlight missing or plain after picking a style in onboarding
+
+Custom Block Highlight 2.97 changed its config format, and the PolyPlus setup cards still use the old one. The preview shows no highlight, and your colour and width edits are ignored in game. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Block outline draws black with some resource packs
 
 The resource pack changes vanilla's line shader, and Custom Block Highlight's outline used it. Known bug. Fixed in the next Custom Block Highlight update. Restart the launcher once it is out.

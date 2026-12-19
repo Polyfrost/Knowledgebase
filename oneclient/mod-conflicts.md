@@ -58,6 +58,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | XaeroShare 1.3.1 | Crash or freeze on joining a world, `IndexOutOfBoundsException` at `InputConstants.isKeyDown` | Rebind XaeroShare's "Share" key in Controls, or remove XaeroShare. |
 | Random Cutscene 1.1.0 / 1.2.0 (with Iris) | `IllegalStateException: Tried to access entity ID before ID assignment` | Remove Random Cutscene. |
 | Lithium 0.27.0 on 26.4.1 | Crash at launch, a Lithium `LevelChunkMixin` injection fails | Update Lithium to 0.27.1. Mods you added for 26.4 need their 26.4.1 versions. |
+| Secondary Keybind 1.1.0 on 26.x | Crash at launch, `IllegalClassLoadError` on `KeyBindingAccessor`, entrypoint `secondarykeybind` | Remove it. Its newest version is for 1.21.11. |
 | Immersive Portals 6.0.7 with Iris | Crash at start, `NoSuchFieldException: pipeline` in Immersive Portals' Iris support | Known incompatibility, being fixed. Open a support ticket with your latest.log. |
 | Shoulder Surfing 5.3.1 with Iris 1.12.3 | `Cannot assign shadow shader SHADOW_TRANSLUCENT to main pipeline shouldersurfing:pipeline/glint_translucent` | Fixed in Shoulder Surfing 5.4.0. Update it. |
 | Better Hitreg+ with Armor Damage Tint (1.21.11) | Black menu, or the lobby falls back to the vanilla title screen. The log shows `@Redirect conflict` and an `InjectionError` from `better-pvp.mixins.json` | Remove one of the two. Both tint armor on hit and change the same code. This is not the normal Better Hitreg mod. |
@@ -140,6 +141,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Flashback Extras 1.3.3 | Broken with Flashback 0.50.0 | Remove it until it updates. |
 | Xaero's World Map 1.5.4 (copied from Prism) | Outdated | Update Xaero's World Map. |
 | Detail Armor Bar 5.3.2 | Wrong armor bar texture | Update to 5.3.3-beta.1. |
+| No Miss 1.0 and SpearSwapper (1.21.11) | The spear swap key does nothing when you are not aiming at a mob | No Miss cancels attack clicks at air, which also cancels the spear lunge. Press **N** to turn No Miss off, or remove it. Its fixed version 1.1 is only for 26.2 and newer. |
 
 ## Unofficial mod builds
 

@@ -37,3 +37,11 @@ Fixed in PolyPlus 2.5.4. Update (OneClient: restart the launcher).
 ## Crash: `VerifyError` from PolyCompose
 
 See [PolyCompose issues](polycompose.md#crash-verifyerror).
+
+## Freeze when deleting or moving a server in the server list
+
+The game rewrites the whole server list file while you wait. It is worst on a hard disk with many saved servers. Essential adds to it, because it writes its own backup copy at the same moment.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

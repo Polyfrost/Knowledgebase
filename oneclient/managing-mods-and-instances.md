@@ -107,7 +107,7 @@ You do not update an instance in place. Each version is its own instance: pick t
 
 ### 26.4.1 says 26.4 servers are incompatible
 
-Fixed in PolyPlus 2.7.5. Players on 26.4.1 can join 26.4 servers. Update (OneClient: restart the launcher).
+Fixed in PolyPlus 2.7.6. Players on 26.4.1 can join 26.4 servers. Version 2.7.5 already did this for most servers, 2.7.6 adds more, such as MCC Island. Update (OneClient: restart the launcher).
 
 ## Changing the game folder
 

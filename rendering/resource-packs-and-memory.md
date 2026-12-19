@@ -24,6 +24,16 @@ A shader compile error, for example in `core/rendertype_text.vsh`. Polydium's Vu
 
 Fixed in Polydium 1.4.26. Update (OneClient: restart the launcher).
 
+## Pack turns itself off on 1.21.11 Vulkan: `'main' function already has a body`
+
+`'main' function already has a body` and `'polydium_glMain' no matching overloaded function`, for example in `rendertype_clouds`. The game then turns off all packs. Seen with the Faithless 1.21.11 pack.
+
+Polydium's Vulkan path mishandles pack shaders that contain more than one `main` function, such as one in a comment or a disabled branch.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Freeze or long load when a server pack applies
 
 Fixed in Polydium 1.4.26. Update (OneClient: restart the launcher).

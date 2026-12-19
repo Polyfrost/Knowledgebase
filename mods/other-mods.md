@@ -96,11 +96,15 @@ Update to MountOpacity 1.2.8 or newer, then turn on **Hide Horse Head** or **Hid
 
 ## MountOpacity: armor preview missing in the smithing table
 
-MountOpacity hides the armor stand in the smithing table screen. Known bug, being fixed.
+MountOpacity hid the armor stand in the smithing table screen. Fixed in MountOpacity 1.2.10 (1.21.11 and newer). Update (OneClient: restart the launcher).
 
 ## PolyNametag: nametag shows in the inventory preview
 
 Fixed in PolyNametag 1.4.0. Update (OneClient: restart the launcher) and remove any test jar.
+
+## PolyNametag: fire covers the nametag of a burning player
+
+Vanilla draws the flames closer to the camera than the name, so they hide it. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## BlockHighlight: outline edges wrong or delayed (1.8.9)
 

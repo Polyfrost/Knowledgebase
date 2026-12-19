@@ -93,3 +93,7 @@ Simple Nick Hider's "hide skin" option shows the default skin.
 ### Solution
 
 Turn off "hide skin" in Simple Nick Hider.
+
+## Unequipping a glove pair only removes one glove
+
+Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
