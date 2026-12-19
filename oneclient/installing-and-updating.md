@@ -30,6 +30,17 @@ The launcher downloads the update, closes, and the next start is still the old v
 * **Installed in a custom folder:** the updater installs to the default folder, so the copy you start never changes. Check your shortcut target (right-click > Properties). A fix that installs into the running folder is coming in a launcher update.
 * **Installer never runs:** download the latest installer from the OneClient website and install it by hand. Newer launcher versions show a manual-download notice instead of looping.
 
+## "Update failed" on macOS: `Read-only file system (os error 30)`
+
+The launcher runs from a place macOS does not let it write to, such as the opened `.dmg`, so it cannot replace itself. The same error is in the launcher log.
+
+1. Close the launcher.
+2. Download the latest `.dmg` and open it.
+3. Drag OneClient into your **Applications** folder.
+4. Eject the `.dmg` and open OneClient from Applications.
+
+It can update itself from there.
+
 ## Downloads are very slow or stuck
 
 Some network routes to the download servers are slow.

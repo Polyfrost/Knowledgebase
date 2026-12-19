@@ -82,6 +82,10 @@ The tab list grows upwards from where you placed it, so a long list can push its
 
 Known bug, being fixed. Until then, open the HUD editor, hold Tab to see the full list, and drag it lower.
 
+## Names cut off in the tab list when the HUD is scaled down
+
+On servers with many columns, a tab list scaled below 1 gets squashed too much and cuts the ends of names. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Redaction hotbar draws over items, or slot numbers draw in front (26.3)
 
 VanillaHUD draws parts of Redaction's hotbar in the wrong order. With slot numbers set to **Behind Items**, they still draw in front. Known bug, being fixed.

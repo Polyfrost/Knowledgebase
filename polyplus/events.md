@@ -39,6 +39,10 @@ Wait until the door's opening time, then try again.
 
 The reward text comes from the event itself. It is not a bug in your game.
 
+## Task only says "Finish a task"
+
+Your PolyPlus is too old to know that kind of task, for example the referral code task. Update PolyPlus to 2.6.8 or newer (OneClient: restart the launcher).
+
 ## Referral code task
 
 The task "have 1 friend use your referral code" is for inviting new players. Your friend enters your code in **Social > Add friend**. A code works only within 3 days of the friend's first login, and an existing player cannot redeem it.

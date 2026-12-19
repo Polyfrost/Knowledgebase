@@ -109,6 +109,14 @@ You do not update an instance in place. Each version is its own instance: pick t
 
 Fixed in PolyPlus 2.7.6. Players on 26.4.1 can join 26.4 servers. Version 2.7.5 already did this for most servers, 2.7.6 adds more, such as MCC Island. Update (OneClient: restart the launcher).
 
+### 26.4.1 instance still has old 26.4 mods and crashes
+
+After moving from 26.4 to 26.4.1, bundled mods such as Lithium 0.27.0 or Iris 1.12.4 were never updated, and the game crashed at launch. Fixed in OneClient 2.16.0. Update the launcher, then launch again. If the launcher cannot update itself on a Mac, see [Installing and updating](installing-and-updating.md).
+
+### Settings not copied when the old instance has no mods
+
+Migrating an instance without any mods to move skips copying its settings. Known bug, being fixed.
+
 ## Changing the game folder
 
 OneClient copies your vanilla `.minecraft` only once, during onboarding.

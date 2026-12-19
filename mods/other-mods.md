@@ -133,3 +133,11 @@ ChatTweaks 1.2.5 allows commands over 100 characters on every server, but most s
 ## Better Screens: no fractional or custom GUI scale (1.8.9)
 
 Better Screens **Container GUI Scale** only takes whole numbers, and vanilla 1.8.9 has no custom GUI scale. Vanilla also caps the scale so the screen stays at least 320x240, so windowed mode can drop 4x to 3x. A **Custom GUI Scale** option (fractional, for example 3.5) is coming in the next Better Screens and OneConfig releases.
+
+## AutoText: macros with Ctrl, Alt or Shift do not fire (1.8.9)
+
+AutoText 0.1.2 checks the wrong key codes for modifier keys on 1.8.9. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Very Many Players (VMP): slowed for one extra tick after a teleport out of a cobweb
+
+VMP skips the move that clears the cobweb slowdown. Some server anticheats flag this. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -8,6 +8,10 @@ description: Settings and intended behaviour in OneClient that users often repor
 
 The lobby setting **Quit Without Asking** is on. With it on, the X button quits the game with no prompt. Turn it off in the PolyPlus lobby settings to get the confirmation back.
 
+## Discord status disappears when you close the launcher
+
+The launcher sets the Discord status, so it has to stay open while you play. To keep it out of the way, set **While Playing** to **Hide while playing** in the launcher settings instead of closing it.
+
 ## Flashback recording does nothing
 
 Starting a Flashback recording does nothing and no replay is saved. Flashback is turned off in OneConfig's mod list. Open OneConfig, find Flashback in the mods list and turn it back on.
