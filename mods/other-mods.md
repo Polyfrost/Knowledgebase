@@ -1,0 +1,143 @@
+---
+description: Known issues and answers for smaller mods found in Polyfrost packs.
+---
+
+# Other mods
+
+## Shield Statuses: opponent's disabled shield stays green (26.x)
+
+Your own disabled shield turns red, but an opponent's stays green. Raise Sound Limit Simplified handles sound packets off the game thread, so Shield Statuses never sees the shield-disable sound. Both ship with OneClient.
+
+Known bug, being fixed.
+
+## Sound cuts out with many sounds at once (Raise Sound Limit Simplified)
+
+Sounds cut out several times a second when lots of things make noise at once, for example a big item farm. Raise Sound Limit Simplified ships with OneClient.
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Steam opens "Spacewar" when the game starts (Controlify)
+
+Controlify 4.0.0 starts Steam's controller support by default, and Steam shows it as the app "Spacewar".
+
+Fixed in Controlify 4.1.0, which asks first. Update (OneClient: restart the launcher).
+
+## Gnetum: low FPS on Intel integrated graphics
+
+Gnetum's HUD cache is expensive on low-end integrated GPUs.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your `latest.log` and a spark profile so we can track it.
+
+## Gnetum: a huge item texture covers the screen after resizing the hotbar
+
+Gnetum's HUD downscale misdraws after scaling the hotbar in the HUD editor. Seen on Intel integrated graphics.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
+
+## Gnetum: first-person hand drawn over the hotbar (26.3)
+
+Gnetum HUD draw order bug. A fix is coming in the next Gnetum release (after 4.6.5).
+
+## Forge mods
+
+OneClient's ForgeCompat aims to run every Forge 1.8.9 mod, cheat-like ones included (for example HitDelayFix). If a 1.8.9 Forge mod doesn't load or breaks, open a support ticket with the mod's name and where you downloaded it, or send the jar, and we'll add support.
+
+Forge on modern Minecraft versions is not supported.
+
+## ForgeCompat: zoom does not work on 1.8.9
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
+
+## ForgeCompat: Ears does not work
+
+Fixed in ForgeCompat 1.1.7. Update (in Prism, reimport the pack).
+
+## ForgeCompat: Xaero's World Map stuck on "Preparing World Map" (1.8.9)
+
+The Forge Xaero's World Map stays on "Preparing World Map...", or opening waypoints from the map crashes with `NullPointerException` in `GuiWaypoints` ("this.displayedWorld is null").
+
+Fixed in ForgeCompat 1.1.11. Update (in Prism, reimport the pack).
+
+## PolyZoom: zoom sensitivity not lowered with Aim Utils (1.8.9)
+
+Aim Utils 1.5 overrides mouse sensitivity, which drops PolyZoom's sensitivity change. Known incompatibility. Fixed in the next Aim Utils update. Update Aim Utils once it is out.
+
+## Gamma Utils or PolyFullBright is gone (BetterGamma)
+
+OneClient replaced both with BetterGamma in December 2026. It imports your old settings the first time it starts. Toggle fullbright with **G**, `/bettergamma toggle`, or BetterGamma's switch in the OneConfig mod list. New installs start with it on in 1.8.9 and off in 1.21 and newer.
+
+## BetterGamma: blue or purple tint with fullbright on
+
+Fixed in BetterGamma 2.3.3. Update (OneClient: restart the launcher).
+
+## BetterGamma: fullbright does not work with some resource packs (1.8.9)
+
+Packs with a custom lightmap overrode fullbright through Cera. Fixed in BetterGamma 2.3.5. Update (OneClient: restart the launcher).
+
+## Freelook zooms out instead of switching instantly
+
+Freelook's **Smooth camera** default makes it ease out instead of switching instantly. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Freelook: kicked from some servers on join (1.8.9)
+
+Some servers kick you right after joining, with an error such as `Invaid payload capacity`. Freelook 2.3.5 sends its handshake to every server, even ones that do not support it.
+
+Fixed in Freelook 3.0.0. Update (OneClient: restart the launcher).
+
+## MountOpacity: hide the horse or camel head while riding
+
+Update to MountOpacity 1.2.8 or newer, then turn on **Hide Horse Head** or **Hide Camel Head**. First person only.
+
+## MountOpacity: armor preview missing in the smithing table
+
+MountOpacity hid the armor stand in the smithing table screen. Fixed in MountOpacity 1.2.10 (1.21.11 and newer). Update (OneClient: restart the launcher).
+
+## PolyNametag: nametag shows in the inventory preview
+
+Fixed in PolyNametag 1.4.0. Update (OneClient: restart the launcher) and remove any test jar.
+
+## PolyNametag: fire covers the nametag of a burning player
+
+Vanilla draws the flames closer to the camera than the name, so they hide it. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## BlockHighlight: outline edges wrong or delayed (1.8.9)
+
+Fixed in BlockHighlight 2.95. Update.
+
+## DamageTint: small white or yellow dots on the floor (1.8.9)
+
+Seen on Linux with NVIDIA. Cause unknown.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
+
+## OverflowParticles: multiplied particles stack in one spot
+
+Fixed in the next OverflowParticles release. Update.
+
+## ChatTweaks: chat cut off at 100 characters on Hypixel (1.8.9)
+
+1.8.9 limits chat to 100 characters. Hypixel accepts 256. **Extended Chat Length** in ChatTweaks (1.8.9, on by default) allows 256 on Hypixel. It is coming in the next ChatTweaks release.
+
+### Kicked when sending a long command (1.8.9)
+
+ChatTweaks 1.2.5 allows commands over 100 characters on every server, but most servers only accept 100 from 1.8.9 and kick you. Known bug, being fixed. Until then, keep commands such as `/r` under 100 characters.
+
+## Better Screens: no fractional or custom GUI scale (1.8.9)
+
+Better Screens **Container GUI Scale** only takes whole numbers, and vanilla 1.8.9 has no custom GUI scale. Vanilla also caps the scale so the screen stays at least 320x240, so windowed mode can drop 4x to 3x. A **Custom GUI Scale** option (fractional, for example 3.5) is coming in the next Better Screens and OneConfig releases.
+
+## AutoText: macros with Ctrl, Alt or Shift do not fire (1.8.9)
+
+AutoText 0.1.2 checks the wrong key codes for modifier keys on 1.8.9. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Very Many Players (VMP): slowed for one extra tick after a teleport out of a cobweb
+
+VMP skips the move that clears the cobweb slowdown. Some server anticheats flag this. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

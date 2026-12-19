@@ -1,0 +1,65 @@
+---
+description: OverflowAnimations settings and known issues.
+---
+
+# OverflowAnimations
+
+## Armor turns red when hit
+
+**Armor When Hit** defaults to Red (1.7 style). Set it to **Unchanged**.
+
+## Where is the 1.7 hit color setting?
+
+OverflowAnimations > Other > **Hit Color Style**.
+
+## Where are the "viewmodel" settings?
+
+The options do not use the word "viewmodel", so search finds nothing. Open OverflowAnimations > **Custom Item Size and Position**: Item Offset, Rotation and Scale X/Y/Z, Scale Hand With Item, First Person Item Positions.
+
+## Screen shake and swing style on 1.21+
+
+Set the hurt shake setting to the version you want (1.8 for the old style). **Swing When Swapping Items** restores the swap swing on 26.3.
+
+## Disable the item swing rotation
+
+Items > **Disable Swing Rotation**. Added in the release after 5.1.13. Update.
+
+## Held item position is wrong in 1.7 mode
+
+Fixed in OverflowAnimations 5.1.8. Update. It moves everyone to the AUTO mode.
+
+## Swapped-to item plays the spear's stab swing (26.3)
+
+Vanilla 26.3 locks the swing animation when the swing starts.
+
+### Solution
+
+Enable OverflowAnimations and keep Items > **Swing When Swapping Items** on **26.2** (the default). The swapped item then uses its own animation.
+
+## 1.9 equip animation differs between the 1.7 and Modern presets
+
+This is intended. The 1.7 equip animation does not re-equip when the stack count changes (for example a server refilling 63 to 64). Vanilla and Modern do. Change the item switch / equip animation setting if you want the other behaviour.
+
+## Camera snaps or feels stuck mid-air when hit in PvP (1.8.9)
+
+**[1.7] Offset Hurt Tilt Time** (on by default with the legacy preset) shifts the hurt tilt a tick early. The camera rolls on hit before the player moves.
+
+### Solution
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## Hand swings when clicking items in server GUI menus (1.8.9)
+
+**Drop Item Swing** plays a swing when a menu closes with an item on the cursor. Servers do this when they swap menus (for example party menus).
+
+### Solution
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## Hand "pops" when swapping elytra or armor
+
+Caused by OverflowAnimations' equip animation.
+
+### Solution
+
+Known bug. The instant armor swap fix ships in the next OverflowAnimations update. Restart the launcher once it is out.
