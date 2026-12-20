@@ -66,7 +66,7 @@ Known bug. The instant armor swap fix ships in the next OverflowAnimations updat
 
 ## Fishing Rod Position does nothing (1.8.9)
 
-The 1.13 and 1.17+ options only moved the line, not the held rod. The 1.7 option was skipped with **Lunar item positions** on or with a 3D rod model from a resource pack.
+The 1.13 and 1.17+ options only moved the line, not the held rod. The 1.7 option was skipped with the Lunar-style item positions option on, or with a 3D rod model from a resource pack.
 
 ### Solution
 
