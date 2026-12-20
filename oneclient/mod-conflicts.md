@@ -145,7 +145,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Flashback Extras 1.3.3 | Broken with Flashback 0.50.0 | Remove it until it updates. |
 | Xaero's World Map 1.5.4 (copied from Prism) | Outdated | Update Xaero's World Map. |
 | Detail Armor Bar 5.3.2 | Wrong armor bar texture | Update to 5.3.3-beta.1. |
-| No Miss 1.0 and SpearSwapper (1.21.11) | The spear swap key does nothing when you are not aiming at a mob | No Miss cancels attack clicks at air, which also cancels the spear lunge. Press **N** to turn No Miss off, or remove it. Its fixed version 1.1 is only for 26.2 and newer. |
+| No Miss 1.0 and SpearSwapper (1.21.11) | The spear swap key does nothing when you are not aiming at a mob | No Miss cancels attack clicks at air, which also cancels the spear lunge. Press **N** to turn No Miss off until it is fixed. No Miss 1.1 fixes it, but only for 26.2 and newer. A fix for older versions is being added to Polydium. |
 
 ## Unofficial mod builds
 

@@ -44,3 +44,7 @@ PolyCrosshair decoded the crosshair image again every frame. On a fast PC this c
 ### Solution
 
 Fixed in PolyCrosshair 2.0.14. Update (OneClient: restart the launcher).
+
+## Where did Invert Colors go?
+
+PolyCrosshair 2.1.0 replaced it with **Blending**. Turn Blending on and set **Blend Mode** to **Invert** for the vanilla look. Opacity now works with it too.

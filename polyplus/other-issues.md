@@ -125,3 +125,13 @@ XWayland ignores cursor moves while the cursor is visible. Seen on 1.21.11.
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## No Flashback button on the V1 main menu
+
+The V1 menu does not show the buttons of replay mods. The lobby has a **Replays** tab.
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Short black screen before Create World opens
+
+The lobby is not drawn for a moment while the game loads the world settings. Harmless. Known bug, being fixed.

@@ -126,3 +126,19 @@ The record button closes the menu and nothing happens. Flashback is turned off i
 ### Solution
 
 Open the OneConfig mods menu and turn Flashback back on.
+
+## Search does not find a mod's options
+
+Search only covers mods that have a page in OneConfig. Options that live in a mod's own Mod Menu screen, for example BactroMod, are not found. Support for more of these screens is being added.
+
+## Mod switch on the card and on its page do not match
+
+Seen with Simple Nick Hider. If you turn the mod on or off from its card, its settings page can still show the old state.
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Hotbar, hearts and hunger at the top left with a OneConfig profile
+
+The profile lost its HUD positions. Reset each HUD in the HUD editor: hover it and press `Ctrl+R`.
+
+Known bug, being fixed. Open a support ticket with your latest.log.

@@ -141,3 +141,27 @@ Dark speckles in corners and creases with the shader pack's anti-aliasing (FXAA)
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Wispy shaders do not compile (1.8.9)
+
+Errors about `uint` or `mediump`. Seen with Wispy 1.4.6 on Intel graphics. The pack uses words that strict drivers do not accept in old shaders, and Cera does not translate them.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Enchant glint on potions looks weaker than vanilla
+
+Argentum draws one glint for the whole item icon, vanilla draws one per layer. It also affects leather armor and spawn eggs.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Hitbox lines hidden behind the mob (F3+B)
+
+Argentum draws the hitbox before the mob, so lines in front of the model are covered.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.

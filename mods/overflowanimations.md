@@ -71,3 +71,9 @@ The 1.13 and 1.17+ options only moved the line, not the held rod. The 1.7 option
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Potions keep the old colour after turning off Colored Potion Bottles (1.8.9)
+
+Argentum keeps the already drawn item icons. Press F3+T to refresh them.
+
+Known bug, being fixed. Open a support ticket with your latest.log.

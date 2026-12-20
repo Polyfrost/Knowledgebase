@@ -34,6 +34,22 @@ Polydium's Vulkan path mishandles pack shaders that contain more than one `main`
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Pack turns itself off: `Could not find any texture` for `packed_packs.folderpack`
+
+`Could not find any texture .png for slot 'default' of minecraft:packed_packs.folderpack`. Packed Packs leaves `packed_packs.folderpack.json` files inside a pack, and Polytone then reads them as its own files.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Server HUD, minimap or icons missing or misplaced (26.3 and newer)
+
+Some servers draw their HUD with shaders in their resource pack, for example Ravengard. Polydium replaces pack shaders it takes for outdated ones with the vanilla ones. The log then says `has a pre-26.3 shader` and `using the one from vanilla instead`.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
 ## Freeze or long load when a server pack applies
 
 Fixed in Polydium 1.4.26. Update (OneClient: restart the launcher).
@@ -49,6 +65,10 @@ After a resource pack reload, the game seems stuck or blocks input. A hidden rel
 ### Solution
 
 Fixed in Polydium 1.4.38. Update (OneClient: restart the launcher).
+
+## No loading screen during a pack reload, game looks frozen
+
+Polydium hides the reload screen and keeps drawing the game, with no sign of progress. On a slow PC a long reload looks like a freeze. Wait for it to finish. A progress bar is being added.
 
 ## Packs get unequipped on reload: `VK_ERROR_OUT_OF_DEVICE_MEMORY`
 

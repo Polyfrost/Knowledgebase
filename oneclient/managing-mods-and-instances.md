@@ -48,7 +48,7 @@ Use the launcher, not the file explorer. The launcher keeps its own list of inst
 
 Use the mod's **Delete** / **Remove** action in the launcher, then launch once. If your jar replaced a bundled one (for example a custom PolyPlus jar) and you deleted or turned off the bundled jar for it, the bundled mod stays off. Turn it back on in the Mods tab.
 
-To clear greyed-out "Local file" cards left after deleting jars by hand, delete them from the mod card menu. To bring back a switched-off bundled mod, use the card toggle or the Enable button in the browser.
+To clear greyed-out "Local file" cards left after deleting jars by hand, delete them from the mod card menu. To bring back a switched-off bundled mod, use the card toggle or the Enable button in the browser. If you deleted a bundled mod in the launcher, open the instance's Mods page > **Deleted** tab and click **Restore**. Verify Files does not bring it back.
 
 ## Hand-added copies of bundled mods
 
@@ -89,6 +89,12 @@ Wait for the sync to finish. Launch turns back on by itself. If it does not, res
 * **Share an instance:** open the instance page > Share > save as file. Tick **Include settings** to export settings too. Import that file in the launcher.
   * Share codes only work up to 50 MB. For a bigger instance, use **Save as file**.
   * An export has mods, resource packs, shaders and settings, but no worlds. Copy the instance's `saves` folder by hand to move worlds.
+
+### Imported pack keeps old versions of performance mods
+
+If the imported pack has its own copy of a mod that OneClient also ships (for example an old Sodium or ImmediatelyFast), OneClient does not replace it with its newer one. This can cause low FPS or missing fixes.
+
+Known bug, being fixed. Open a support ticket with your latest.log.
 
 ### "Invalid URL: relative URL without a base"
 
@@ -146,6 +152,10 @@ Update (OneClient: restart the launcher).
 * **Game window opens at the wrong size on 1.8.9 and other old versions:** fixed in OneClient 2.13.0.
 
 Update (OneClient: restart the launcher).
+
+## Server playtime in the stats is far too low
+
+Only the first few seconds of each join are counted. Known bug, being fixed. Playtime that was already missed will not be added back.
 
 ## Mods show the wrong version after downloading
 

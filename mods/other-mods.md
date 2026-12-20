@@ -147,3 +147,21 @@ VMP skips the move that clears the cobweb slowdown. Some server anticheats flag 
 Every step of sliders such as Chat Text Size re-wraps the whole saved chat history. FPS is normal again after you let go. Seen on 1.21.11.
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## PolyZoom: zoom does nothing (1.8.9)
+
+With PolyZoom 1.0.5, the mod can be off while its card in the OneConfig mods list still looks on. The zoom key then does nothing, whatever you bind it to.
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## BetterHurtCam: camera always tilts the same way (1.8.9)
+
+1.8.9 servers do not send the direction of a hit, so the direction-based tilt looks the same as the old one.
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## TierTagger: game stuck while launching
+
+TierTagger downloads its tier lists during startup and waits with no time limit. If its server does not answer, the game never gets to the menu.
+
+Known bug, being fixed. Open a support ticket with your latest.log. If the game is stuck, use the launcher's thread dump button first and send that too.

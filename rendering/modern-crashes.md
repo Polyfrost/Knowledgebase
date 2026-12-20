@@ -277,3 +277,11 @@ Fixed in Polydium 1.4.47. Update (OneClient: restart the launcher).
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Crash when breaking path blocks (Sodium Shadowy Path Blocks)
+
+`NullPointerException: Cannot assign field "field_58161" because "$$4" is null`, with `sspb` in the stack trace. Seen on 1.21.11.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.

@@ -8,6 +8,8 @@ description: Fixes for OneClient games that crash on startup, hang, or fail with
 
 Open the instance (version) settings and run **Mod Diagnostics** (OneClient 2.14.1+). It tests your mods and names the one causing the crash. Also check [Known mod conflicts](mod-conflicts.md).
 
+After a Mod Diagnostics run, some mod keybinds can be back on their defaults. Known bug, being fixed. Set them again in Controls.
+
 ## Fabric "Incompatible mods" after adding jars by hand
 
 Errors such as:

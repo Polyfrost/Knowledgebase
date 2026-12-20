@@ -49,8 +49,14 @@ Turn off **Eye Height** too, make sure PolyHitbox is **Enabled**, and check per-
 
 ## Hitboxes render wrong through glass (1.8.9)
 
-Depth bug. A fix is coming in the next PolyHitbox release.
+Fixed in PolyHitbox 1.4.7. Update (OneClient: restart the launcher).
 
 ## Boat edges hidden at plank walls
 
-Depth bug at boat corners in PolyHitbox 1.4.5. A fix is coming in the next PolyHitbox release.
+Lines flush against a block face or corner were hidden. Fixed in PolyHitbox 1.4.7. Update (OneClient: restart the launcher).
+
+## Lines cannot go as thin as vanilla (1.8.9)
+
+The thinnest line PolyHitbox allows is still thicker than the thinnest vanilla one.
+
+Known bug, being fixed. Open a support ticket with your latest.log.

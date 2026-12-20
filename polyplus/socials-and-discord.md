@@ -74,6 +74,14 @@ Party voice drops about every 5 minutes, then comes back or stays silent.
 
 Fixed in PolyPlus 2.6.2. Update (OneClient: restart the launcher). A server-side part of the fix is still in progress, so short drops may still happen until it is live.
 
+## Party voice silent and friends cannot join your world (macOS)
+
+Seen with very large mod lists (500+ mods). Voice and world hosting stop working on macOS when the game has more than about 1000 files open.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
 ## Change a party member's voice volume
 
 ### Solution

@@ -63,3 +63,11 @@ FPS roughly halved, or lower than OptiFine. Seen on NVIDIA Optimus laptops and A
 ### Solution
 
 A fix is coming in the Pylon release after 0.3.2. It only uses window alpha when needed. Update when it is out.
+
+## External CPS limiter does nothing in game (1.8.9, Windows)
+
+A separate CPS limiter program works in the inventory but not while playing. Pylon reads mouse buttons directly from the mouse, so the program cannot block them.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
