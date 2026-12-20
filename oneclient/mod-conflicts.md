@@ -21,6 +21,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | QuickDraw (macOS) | `NoSuchMethodError` for names like `...$polydium_$md$...` or `...$fabric-particles-v1_$md$...`, or `Ticking Particle` | Remove QuickDraw and relaunch. |
 | HitColorX with CookeyMod | Stuck on the loading screen, `Duplicate bind name Sampler1` | Remove HitColorX (or CookeyMod). Both add the same sampler to the armor shader. |
 | SimpleNicknames with Noxesium | `IncompatibleClassChangeError: ... GameProfile ... not permitted subclass of ... Identity` | Remove SimpleNicknames. It bundles its own Adventure API. |
+| Geyser-Fabric with LibJF | `NoClassDefFoundError` for a `cloud` `minecraft-extras` class, game closes at startup (26.2, 26.3) | Known incompatibility, being fixed. Open a support ticket with your latest.log. |
 | Krypton with e4mc | `MixinTransformerError` / `Critical injection failure` on `ServerLoginPacketListenerImpl`, or `@Redirect conflict. Skipping krypton` | Remove Krypton (or e4mc). Both redirect the same login code. |
 | Spatial GUI | Crash on startup (`spatialGUI$pokeHand` in `HandRendererMixin`), or crash when a server transfers you | The startup crash is fixed in Spatial GUI 1.13.2-hotfix (26.3). Update Spatial GUI. If it still crashes, remove it. |
 | totem_highlight 1.0.0 | `InvalidMixinException` (`HandledScreenMixin`) | Remove totem_highlight. |
@@ -104,12 +105,15 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Legacy Dynamic FPS (1.8.9) | FPS problems when the window is unfocused | Remove it. It clashes with the client's own background FPS handling. |
 | StableFPS | Uneven frames or lag spikes, `Method overwrite conflict for limitDisplayFPS` in the log | Remove StableFPS. Polydium and Ixeris already do frame pacing and off-thread input, and it replaces their frame limiter. |
 | Blur+ | Big FPS drop with inventory or chat open | Known bug, being fixed. Open a support ticket with a spark profile. |
+| BetterGrassify (26.4) | Low FPS | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Better Statistics Screen | Lag in the stats screen | Known bug, being fixed. Open a support ticket with a spark profile. |
 
 ## Other problems
 
 | Mod | Symptom | Fix |
 | --- | --- | --- |
+| Raw Input Buffer with Ixeris | Camera locks and will not turn, menus still work | Remove Raw Input Buffer. Ixeris already does the same job, and OneClient now blocks the pair. |
+| Stella 1.0.8 (26.4) | Dragging items across slots gets stuck until you press the other mouse button | A bug in Stella on 26.4. Known incompatibility, being fixed. Open a support ticket with your latest.log. |
 | Krypton together with e4mc | Cannot join or open singleplayer worlds | Remove Krypton. |
 | Nvidium | Low FPS | Remove Nvidium and use Polydium's Vulkan renderer instead. |
 | gla (macOS older than 15.4) | 1.8.9 menus and GUI are invisible | Update macOS to 15.4 or newer. On older macOS: Known bug, being fixed. Open a support ticket with your latest.log. |
@@ -151,4 +155,4 @@ An old, unofficial Meteor Client build was found on an account that got hacked. 
 
 If the launcher says **Fabric incompatible mods** after an update, check for jars you added by hand, such as a test build a developer sent you. Old versions of PolyCompose, OneConfig or PolyPlus in the mods folder block the newer bundled ones. Delete the hand-added jar and restart the launcher.
 
-Old test or debug jars also cause odd crashes, mixin errors, unmet dependencies (for example `OneConfig 1.11.2 needs polycompose >= 3.1.5`) and very low FPS, since debug builds are slower. Keep only one jar per mod (for example only one Polydium), turn the bundled copies back on and use the normal release. On 1.8.9, an old Argentum test jar next to the bundled Cera 1.3.1 crashes every launch (`NameTagBatchMixin`). Ask support for a rebuilt jar if you still need one.
+Old test or debug jars also cause odd crashes, mixin errors, unmet dependencies (for example `OneConfig 1.11.2 needs polycompose >= 3.1.5`) and very low FPS, since debug builds are slower. Keep only one jar per mod (for example only one Polydium), turn the bundled copies back on and use the normal release. On 1.8.9, an old Argentum test jar next to the bundled Cera 1.3.1 crashes every launch (`NameTagBatchMixin`). A Cera jar older than 1.3.1 does not start with the bundled Custom Block Highlight 2.98. Ask support for a rebuilt jar if you still need one.

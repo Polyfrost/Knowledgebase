@@ -52,7 +52,7 @@ Known bug. Fixed in the next Polydium update. Restart the launcher once it is ou
 
 ### Camera snaps back or cursor leaves the window (Wayland, Vulkan)
 
-On Wayland compositors without fifo-v1 (for example niri), SDL falls back to XWayland and the mouse grab does not hold on Vulkan. OpenGL works.
+On Wayland compositors without fifo-v1 (for example niri), SDL falls back to XWayland and the mouse grab does not hold on Vulkan. The view moves a little and returns to the same direction. It can happen on some launches and not on others. The SDL 3.4.14 that comes with Minecraft 26.3 and newer has a mouse bug on XWayland that fits this. It is fixed in newer SDL versions.
 
 **Workaround:** Temporary, until the fix ships: in the instance settings, set the wrapper command to:
 

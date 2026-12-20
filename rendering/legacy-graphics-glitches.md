@@ -133,3 +133,11 @@ A fix is coming in the Chatting release after 3.2.8. Update when it is out.
 ### Solution
 
 Update to PolyCompose 3.1.0 and Argentum 1.1.0, turn Direct Rendering back on and restart.
+
+## Black dots on snow and other bright blocks with Complementary (1.8.9)
+
+Dark speckles in corners and creases with the shader pack's anti-aliasing (FXAA) on. The shader loader in Argentum and Cera 1.3.0 and 1.3.1 reads an outdated image.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.

@@ -87,3 +87,11 @@ Polydium's draw buffer grew to peak demand (up to 1 GB) and never shrank. Mods l
 ### Solution
 
 Fixed in Polydium 1.4.34. Update (OneClient: restart the launcher).
+
+## Low FPS near many dropped items or other moving models (Vulkan)
+
+FPS can fall from about 240 to 30-50. Polydium sent the model data to the graphics card in a slow way.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log and a spark profile.

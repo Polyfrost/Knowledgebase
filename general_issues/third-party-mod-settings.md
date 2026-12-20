@@ -104,7 +104,9 @@ Their shutdown threads are slow. Harmless. Wait or close the window.
 
 ## Game freezes when leaving a Flashback replay
 
-Flashback finishes work on exit. Wait, it recovers after a short time.
+Flashback finishes work on exit. A short freeze is normal, so wait first.
+
+If it never recovers and stays on "Saving worlds", that is a known bug, being fixed. Open a support ticket with your latest.log.
 
 ## Skyblocker or SkyHanni features missing on 26.3
 

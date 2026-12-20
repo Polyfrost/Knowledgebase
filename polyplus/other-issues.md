@@ -94,13 +94,13 @@ Turn off **Sandbox** for that instance in Pandora Launcher, or play through OneC
 
 The badge made the name column wider, which moved custom tab list layouts (for example on CubeCraft and Hoplite).
 
-Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
+Fixed in PolyPlus 2.7.7. Update (OneClient: restart the launcher). If the badge does not fit before the name, a smaller one sits on the player head. In the next PolyPlus update, only servers with custom tab icons or fonts get the small badge.
 
 ## Raw Input missing from the Mouse settings page (26.2 and older)
 
 The PolyPlus Mouse settings page did not have the vanilla **Raw Input** toggle.
 
-Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out. On 1.8.9 the toggle needs Pylon.
+Fixed in PolyPlus 2.7.7. Update (OneClient: restart the launcher). On 1.8.9 the toggle needs Pylon.
 
 ## Options screen gets another OneClient button on every resize
 
@@ -108,4 +108,20 @@ Fixed in PolyPlus 2.7.5. Update (OneClient: restart the launcher).
 
 ## Kicked by a server's sign check with Debugify
 
-Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
+Fixed in PolyPlus 2.7.7. Update (OneClient: restart the launcher).
+
+## Iris popup comes back and its buttons do nothing
+
+Happens in the lobby: pick **Prefer Vulkan** as the Graphics API, press Apply, then press No on the Iris popup. Leaving the next screen shows the same popup again, and Yes and No are dead. Seen on 26.2.
+
+### Solution
+
+Restart the game to get out of it. Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Cursor on Disconnect leaves the cursor in the middle (Linux)
+
+XWayland ignores cursor moves while the cursor is visible. Seen on 1.21.11.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.

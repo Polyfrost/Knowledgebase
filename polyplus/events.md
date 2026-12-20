@@ -25,7 +25,7 @@ The advent doors can only be clicked on the **Events** page. The board on the Ho
 
 Open the Events page in the lobby and click the door there.
 
-In the next PolyPlus update, clicking a door on the lobby's advent board opens the calendar on that day.
+Since PolyPlus 2.7.7, clicking a door on the lobby's advent board opens the calendar on that day.
 
 ## Advent door is locked or not open yet
 
@@ -46,6 +46,8 @@ Your PolyPlus is too old to know that kind of task, for example the referral cod
 ## Referral code task
 
 The task "have 1 friend use your referral code" is for inviting new players. Your friend enters your code in **Social > Add friend**. A code works only within 3 days of the friend's first login, and an existing player cannot redeem it.
+
+If it says `No player found with that username`, the code was typed in the username box. Enter it in the separate **Referral code** box below. That box is hidden when the account already used a code or joined too long ago.
 
 ## "Link your Discord account" task shows unchecked
 

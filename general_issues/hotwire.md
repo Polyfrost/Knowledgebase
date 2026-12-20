@@ -38,6 +38,6 @@ Known bug, being fixed. Update Hotwire (OneClient: restart the launcher). If it 
 
 ## Hotwire turned off a mod
 
-If Hotwire turned off a mod you added such as Bobby (`NullPointerException` in Bobby `Worlds.processMerge`), the bug is in that mod or in a mod it clashes with, not in Hotwire. Leave it off or update it. See [Known mod conflicts](../oneclient/mod-conflicts.md).
+If Hotwire turned off a mod you added such as Bobby (`NullPointerException` in Bobby `Worlds.processMerge`), the bug is in that mod or in a mod it clashes with, not in Hotwire. The Bobby crash (Dynamic Multi World, when several worlds merge) is fixed in Polydium 1.4.47, so update and turn Bobby back on. For other mods, leave it off or update it. See [Known mod conflicts](../oneclient/mod-conflicts.md).
 
 If it turned off a mod OneClient ships, such as wWaypoints, that is a known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -232,7 +232,7 @@ Mixin apply failure in Polydium's Cubes Without Borders compatibility when `Vulk
 
 ### Solution
 
-Fixed in Polydium 1.4.41. Update (OneClient: restart the launcher).
+Fixed in Polydium 1.4.41. The same kind of startup crash on 26.4.1 with Vulkan is fixed in Polydium 1.4.48. Update (OneClient: restart the launcher).
 
 ## Crash in the lobby with a sky pack (Skyboxify, 26.4)
 
@@ -246,11 +246,11 @@ Known bug, being fixed. Open a support ticket with your crash report.
 
 `ArrayIndexOutOfBoundsException: Index 1235 out of bounds for length 1024` (the numbers vary) in `iris$storeParticleId` or `iris$restoreParticleId`.
 
-It happens when many particles are on screen, for example in a Hypixel lobby or when breaking vines. It happens on Vulkan and OpenGL. Iris 1.12.5 keeps a new list of particle ids, and Polydium's parallel particle code does not grow it.
+It happens when many particles are on screen, for example in a Hypixel lobby or when breaking vines. It happens on Vulkan and OpenGL. Iris 1.12.5 keeps a new list of particle ids, and Polydium's parallel particle code did not grow it.
 
 ### Solution
 
-Known bug, being fixed. Open a support ticket with your crash report so we can track it.
+Fixed in Polydium 1.4.47. Update (OneClient: restart the launcher). If you added a test jar for this, delete it and turn the bundled Polydium back on in the Mods tab.
 
 ## Crash at startup with AsyncParticles and Iris (Vulkan, 1.21.11 and 26.1)
 
@@ -258,4 +258,22 @@ A critical mixin injection failure in AsyncParticles' `compat.iris.MixinParticle
 
 ### Solution
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.4.47. Update (OneClient: restart the launcher).
+
+## Crash when it rains with Serene Seasons (1.21.1)
+
+Fixed in Polydium 1.4.47. Update (OneClient: restart the launcher).
+
+## Iris shaders crash on Vulkan when the system language uses other digits
+
+Seen when the system language does not use the digits 0-9.
+
+Fixed in Polydium 1.4.47. Update (OneClient: restart the launcher).
+
+## Kicked with "Network Protocol Error" when joining Hypixel (26.4)
+
+`NullPointerException: Cannot invoke "String.isEmpty()" because "text" is null` in the log, from `DebugEntryTps`. A vanilla bug: the TPS line of the F3 screen is drawn before the server has sent its name. Other causes also show "Network Protocol Error", so check the log first.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.

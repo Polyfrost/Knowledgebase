@@ -141,3 +141,9 @@ AutoText 0.1.2 checks the wrong key codes for modifier keys on 1.8.9. Known bug,
 ## Very Many Players (VMP): slowed for one extra tick after a teleport out of a cobweb
 
 VMP skips the move that clears the cobweb slowdown. Some server anticheats flag this. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## ChatTweaks: FPS drops while dragging chat sliders
+
+Every step of sliders such as Chat Text Size re-wraps the whole saved chat history. FPS is normal again after you let go. Seen on 1.21.11.
+
+Known bug, being fixed. Open a support ticket with your latest.log.

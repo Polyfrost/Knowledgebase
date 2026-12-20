@@ -14,7 +14,7 @@ Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is ou
 
 ## Legs show through boots while walking or sneaking
 
-Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
+Fixed in PolyPlus 2.7.7. Update (OneClient: restart the launcher).
 
 ## Grey patch inside boot cosmetics
 
@@ -103,4 +103,4 @@ Turn off "hide skin" in Simple Nick Hider.
 
 ## Unequipping a glove pair only removes one glove
 
-Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
+Fixed in PolyPlus 2.7.7. Update (OneClient: restart the launcher).

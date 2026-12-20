@@ -160,8 +160,22 @@ The game freezes or crashes with `IllegalArgumentException: Scissor size must be
 
 ### Solution
 
-26.3 and 26.4 use Flashback 0.50.0 or newer, which has the fix. On 26.2: Known bug, being fixed. Open a support ticket with your latest.log.
+26.3 and 26.4 use Flashback 0.50.0 or newer, which has the fix. On 26.2: fixed in Polydium 1.4.47. Update (OneClient: restart the launcher).
 
 ## Underwater fog has the wrong colour (26.4)
 
 With Iris installed and no shader pack on, the fog under water shows the sky instead of blue. Iris skips the sky under water and the old sky picture stays. Known bug, being fixed.
+
+## Flashback replay does not open or hangs on the loading screen
+
+`Missing tag` errors in the log. The recording lacks some block or item tags the game needs. Seen on 26.2.
+
+### Solution
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+
+## Terrain, hand and HUD disappear with Distant Horizons (1.21.1)
+
+Happens with no shader pack on.
+
+Fixed in Polydium 1.4.47. Update (OneClient: restart the launcher).
