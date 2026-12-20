@@ -1,0 +1,135 @@
+---
+description: 1.8.9 visual glitches with Argentum, Polydium, PolyBlur and other rendering mods.
+---
+
+# 1.8.9 graphics glitches
+
+Update first. In OneClient, restart the launcher so the pack picks up the latest Argentum and Polydium.
+
+## Lobby shows no terrain, or is empty
+
+The PolyPlus lobby shows only players, the tree and presents, or nothing. Argentum 1.1.0 and 1.1.1 broke the lobby terrain shader.
+
+### Solution
+
+Fixed in Argentum 1.1.2. Update (OneClient: restart the launcher).
+
+## Black or flickering background behind inventory and pause menu (NVIDIA laptops)
+
+Seen on NVIDIA Optimus laptops. NVIDIA "Threaded optimization" breaks some of the draws Argentum uses. Argentum turns it off on its own for NVIDIA, but missed Optimus laptops.
+
+Known bug. Fixed in the next Argentum update. Restart the launcher once it is out.
+
+## Inventory and GUI backgrounds fully black with blur mods
+
+Legacy GUI Blur conflicts with PolyBlur.
+
+### Workaround
+
+Remove Legacy GUI Blur and restart the game. If it is still black (seen on an NVIDIA Quadro), open a support ticket with your latest.log so we can track it.
+
+## Every menu is a flat dark screen, or the screen turns flat light blue (AMD)
+
+Seen on AMD Radeon GPUs: every menu is flat dark (iGPU), or the whole window turns flat sky colour or light blue with no terrain or HUD when joining a server (older AMD GPUs and drivers). An Argentum framebuffer bug on AMD drivers.
+
+Fixed in Argentum 1.2.0. Update (OneClient: restart the launcher).
+
+## Player skin garbled in the inventory preview, or burning players invisible
+
+The inventory player preview shows a wrong texture (atlas, glyph noise, white head), or players on fire have no body. It happens at random and lasts for the session. An Argentum 1.1.2 bug.
+
+Fixed in Argentum 1.2.0. Update (OneClient: restart the launcher).
+
+## Leather or dyed armour shows grey or white
+
+On 1.8.9, coloured leather armour draws grey or white, like iron or white wool. An Argentum 1.1.2 bug.
+
+Fixed in Argentum 1.2.0. Update (OneClient: restart the launcher).
+
+## Blocks invisible or white (old Intel GPU)
+
+`sodium:blocks` shader fails to compile, `GL_EXT_gpu_shader4` not supported.
+
+The terrain shader needs an OpenGL feature that old Intel drivers do not have.
+
+### Workaround
+
+A fix is coming in an Argentum update. Until then, ask staff for a patched build.
+
+## Smeared or stale screen after closing a shop or dying (Mint mod)
+
+The Mint (Bedwars) mod leaves the render state out of sync when it draws waypoint icons. Seen in first person with Argentum direct rendering off.
+
+Known incompatibility, being looked at. Open a support ticket with your latest.log so we can track it.
+
+## Team-coloured outlines show white (LegacyEntityGlow)
+
+Argentum 1.1.1 and newer entity instancing ignores how LegacyEntityGlow sets the team colour.
+
+Known bug. Fixed in the next Argentum update. Restart the launcher once it is out.
+
+## 3D skin layers look flat (LegacySkinLayers)
+
+Argentum entity instancing skips the code that draws 3D layers, and Sarcio's `mem.leak.uploaded_texture_image` option clears the skin image LegacySkinLayers reads.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Hard line between sky and void with shaders, custom sky cut at the horizon
+
+Argentum's lower sky plane turned dark with shader packs like BSL and Complementary, and covered custom sky layers.
+
+### Solution
+
+Cera 1.3.1 fixes the dark plane. The hard edge where a custom sky stops at the horizon is still there with shaders. Known bug, being fixed. On older builds, make sure **Video > Environment > Lower Sky** is on.
+
+## Complementary Shaders white or too bright
+
+`unexpected '}'` shader compile errors. The shader loader misread some shader lines, which broke entities, hand, terrain and blocks.
+
+Known bug. Fixed in the next Argentum update. Restart the launcher once it is out.
+
+## F3 text flickers or vanishes with the pause menu open
+
+A Polydium 1.8.9 bug. Polydium 1.4.30 fixed one F3 flicker. A fix for the remaining F3 and pause menu flicker is coming in the next Polydium 1.8.9 release. Update (OneClient: restart the launcher).
+
+## One-frame flash with missing terrain when pressing F5
+
+Occlusion culling used the previous frame after a perspective change. A fix is coming in an Argentum update.
+
+## Hitch at sunrise and sunset
+
+An Argentum sky colour bug. A fix is coming in an Argentum update.
+
+## Sky and fog flash black as you move (Zelkam pack)
+
+The sky and fog keep switching between their normal colour and black when you walk or jump, usually around y=68–73. Seen with the Zelkam pack, but any pack with custom sky colours can do it.
+
+The pack's sky and fog colour images (`sky0.png` and `fog0.png`) have black areas in them. Cera reads one pixel from each, and which pixel depends on your height and biome, so moving can land you on a black one. OptiFine blends nearby pixels together, which is why the pack looks fine there.
+
+### Solution
+
+This is a problem with the pack and won't be fixed in Cera. Remove the broken images from the pack: unzip it in your `resourcepacks` folder, then delete `sky0.png` and `fog0.png` from `assets/minecraft/mcpatcher/colormap/`.
+
+## Broken blocks leave a black spot briefly
+
+Legacy Starlight computes light a tick late, so Argentum rebuilds the chunk with no light. A fix is coming in a Legacy Starlight update.
+
+## Fishing rod bobber and line appear late
+
+Sarcio's "delay close projectiles" render fix also hides the fishing bobber for its first 2 ticks.
+
+Fixed in Sarcio 1.2.1. Update (OneClient: restart the launcher).
+
+## Wrapped chat line loses its first part (Chatting)
+
+With the Poppins chat font in Chatting 3.2.7 and Argentum, wrapped chat drops the first chunk, and copying the message is broken too. Without Argentum the wrap works.
+
+### Solution
+
+A fix is coming in the Chatting release after 3.2.8. Update when it is out.
+
+## Ping menu missing with Direct Rendering
+
+### Solution
+
+Update to PolyCompose 3.1.0 and Argentum 1.1.0, turn Direct Rendering back on and restart.
