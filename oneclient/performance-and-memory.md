@@ -83,3 +83,9 @@ Spark comes with OneClient. Do not add a second spark jar. If `/sparkc` says `No
 3. Run `/sparkc profiler stop` and send the link from chat.
 
 If the link does not load, stop with `/sparkc profiler stop --save-to-file` and send the `.sparkprofile` file from `config/spark`. See also [Spark logs](../diagnosing_issues/spark.md).
+
+## Slow start on weak CPUs (1.21.1 and 1.21.11)
+
+StackDeobfuscator, which makes crash reports readable, builds its name cache while mods load. On a 2-core CPU this can add about 20 seconds to startup.
+
+Known bug, being fixed. Open a support ticket with your latest.log.

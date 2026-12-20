@@ -107,3 +107,7 @@ All sound is gone after a resource pack reload.
 Fixed in Polydium 1.4.28. Update (OneClient: restart the launcher).
 
 If you use the **Record-able** mod and still lose sound, Record-able shuts its audio down on reload and never restarts it. Known incompatibility, being looked at. Open a support ticket with your latest.log so we can track it.
+
+## Do packs moved in Packed Packs stay in the folder?
+
+Yes. Moving a pack between lists in the Packed Packs screen only changes which list it is in. The files stay in your `resourcepacks` folder.

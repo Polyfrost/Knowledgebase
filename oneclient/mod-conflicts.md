@@ -104,6 +104,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Krypton | Hard freezes on servers | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Legacy Dynamic FPS (1.8.9) | FPS problems when the window is unfocused | Remove it. It clashes with the client's own background FPS handling. |
 | StableFPS | Uneven frames or lag spikes, `Method overwrite conflict for limitDisplayFPS` in the log | Remove StableFPS. Polydium and Ixeris already do frame pacing and off-thread input, and it replaces their frame limiter. |
+| ParaMax | FPS far lower than in other launchers with the same mods | ParaMax's frame pacer holds frames back. Remove ParaMax. Polydium and Ixeris already do frame pacing. |
 | Blur+ | Big FPS drop with inventory or chat open | Known bug, being fixed. Open a support ticket with a spark profile. |
 | BetterGrassify (26.4) | Low FPS | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Better Statistics Screen | Lag in the stats screen | Known bug, being fixed. Open a support ticket with a spark profile. |
@@ -114,6 +115,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | --- | --- | --- |
 | Raw Input Buffer with Ixeris | Camera locks and will not turn, menus still work | Remove Raw Input Buffer. Ixeris already does the same job, and OneClient now blocks the pair. |
 | Stella 1.0.8 (26.4) | Dragging items across slots gets stuck until you press the other mouse button | A bug in Stella on 26.4. Known incompatibility, being fixed. Open a support ticket with your latest.log. |
+| FastServerPings (1.21.11 and newer) | Every saved server shows Offline in the Servers page, even though you can join them | FastServerPings' own pinger fails on some networks. Run `/fastping togglefastping` to use the normal pinger. A Polydium fallback for this is being added. |
 | Krypton together with e4mc | Cannot join or open singleplayer worlds | Remove Krypton. |
 | Nvidium | Low FPS | Remove Nvidium and use Polydium's Vulkan renderer instead. |
 | gla (macOS older than 15.4) | 1.8.9 menus and GUI are invisible | Update macOS to 15.4 or newer. On older macOS: Known bug, being fixed. Open a support ticket with your latest.log. |

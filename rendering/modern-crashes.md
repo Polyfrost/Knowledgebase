@@ -285,3 +285,11 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Crash with Horizon water reflections (26.4.1, OpenGL)
+
+`ArrayIndexOutOfBoundsException: Index 12 out of bounds for length 12` in `GlStateManager._bindTexture`, often followed by `colorTexture is null` and `Crash recovery failed`. The game only tracks 12 texture slots, and the terrain shader with Horizon's water reflections uses more.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
