@@ -135,3 +135,17 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 ## Short black screen before Create World opens
 
 The lobby is not drawn for a moment while the game loads the world settings. Harmless. Known bug, being fixed.
+
+## Cooldown box, timers or waypoints from the server (Apollo)
+
+Some servers, such as PvPHQ, send their own cooldowns, timers, waypoints and holograms through Lunar Client's Apollo API. PolyPlus 2.7.8 and newer draw them like Lunar does. An ender pearl cooldown box above the hotbar is one of these.
+
+Since PolyPlus 2.7.10, the cooldowns, timers and height limit are HUDs you can move in the HUD editor, and each Apollo feature has its own on/off setting.
+
+## Hit animation wrong after a missed hit (Minemen, PvP Club)
+
+On servers that turn off the miss penalty, the attack cooldown did not reset after a missed hit. Fixed in PolyPlus 2.7.11. Update (OneClient: restart the launcher).
+
+## F3 shows `[hidden]` instead of coordinates
+
+StreamHider was hiding your location. Since PolyPlus 2.7.10 it no longer hides the server, your location or chat by default, including on existing installs. Fixed in PolyPlus 2.7.10. Update (OneClient: restart the launcher).

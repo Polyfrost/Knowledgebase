@@ -34,6 +34,12 @@ Newer OneClient `.deb` packages install it for you.
 
 Seen on Linux Mint XFCE. The window manager drops the maximize request. Fixed in OneClient 2.16.0. Update the launcher.
 
+## Launcher is far too big on X11
+
+The whole launcher is drawn about twice as large and does not fit the screen. With no desktop DPI setting, the launcher works out its scale from the size your monitor reports, and some monitors report a wrong size.
+
+Known bug, being fixed. Temporary, until the fix ships: start the launcher from a terminal with `WINIT_X11_SCALE_FACTOR=1` set. Open a support ticket with your launcher log.
+
 ## Game runs on the integrated GPU instead of the dedicated GPU
 
 Seen on Intel iGPU + AMD Radeon laptops. Picking the dedicated GPU in the launcher did not apply, and `DRI_PRIME=1` did not work.
