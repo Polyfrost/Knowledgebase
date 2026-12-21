@@ -146,7 +146,7 @@ VMP skips the move that clears the cobweb slowdown. Some server anticheats flag 
 
 Every step of sliders such as Chat Text Size re-wraps the whole saved chat history. FPS is normal again after you let go. Seen on 1.21.11.
 
-Known bug, being fixed. Open a support ticket with your latest.log.
+Known bug. Fixed in the next ChatTweaks update. Restart the launcher once it is out.
 
 ## PolyZoom: zoom does nothing (1.8.9)
 
