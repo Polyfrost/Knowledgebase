@@ -32,7 +32,7 @@ Polydium's Vulkan path mishandles pack shaders that contain more than one `main`
 
 ### Solution
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
 
 ## Pack turns itself off: `Could not find any texture` for `packed_packs.folderpack`
 

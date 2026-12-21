@@ -94,7 +94,7 @@ Turn off **Sandbox** for that instance in Pandora Launcher, or play through OneC
 
 The badge made the name column wider, which moved custom tab list layouts (for example on CubeCraft and Hoplite).
 
-Fixed in PolyPlus 2.7.7. Update (OneClient: restart the launcher). If the badge does not fit before the name, a smaller one sits on the player head. In the next PolyPlus update, only servers with custom tab icons or fonts get the small badge.
+Fixed in PolyPlus 2.7.7. Update (OneClient: restart the launcher). If the badge does not fit before the name, a smaller one sits on the player head. Since PolyPlus 2.7.8, only servers with custom tab icons or fonts get the small badge.
 
 ## Raw Input missing from the Mouse settings page (26.2 and older)
 

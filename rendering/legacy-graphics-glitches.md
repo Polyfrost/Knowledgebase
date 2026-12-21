@@ -165,3 +165,9 @@ Argentum draws the hitbox before the mob, so lines in front of the model are cov
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## No terrain with Rescale (1.8.9)
+
+The world draws no terrain when Rescale is installed. Rescale sets the camera projection itself, which Polydium and ForgeCompat did not expect.
+
+Polydium-Legacy 1.4.47 has Polydium's part of the fix. The rest is fixed in the next ForgeCompat update. Restart the launcher once it is out.

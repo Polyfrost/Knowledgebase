@@ -152,7 +152,7 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 
 With PolyZoom 1.0.5, the mod can be off while its card in the OneConfig mods list still looks on. The zoom key then does nothing, whatever you bind it to.
 
-Known bug, being fixed. Open a support ticket with your latest.log.
+Known bug. Fixed in the next PolyZoom update. Restart the launcher once it is out.
 
 ## BetterHurtCam: camera always tilts the same way (1.8.9)
 
