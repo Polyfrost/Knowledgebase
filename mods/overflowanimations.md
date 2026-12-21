@@ -77,3 +77,9 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 Argentum keeps the already drawn item icons. Press F3+T to refresh them.
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Shield only shows raised for a moment while blocking (1.21.11 and older)
+
+With the 1.7 or 1.8 Equip Animation, holding right click with a shield shows it lowered most of the time, with only short raised frames. OverflowAnimations draws a copy of the held item, and the game only shows the raised shield for the real item.
+
+Known bug, being fixed. Open a support ticket with your latest.log.

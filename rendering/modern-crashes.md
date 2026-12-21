@@ -16,6 +16,14 @@ Seen on older Intel GPUs with OpenGL on Windows. The crash is in `glBlitFramebuf
 
 Fixed in Polydium 1.4.45. Update (OneClient: restart the launcher).
 
+## Game freezes or crashes when minimized (OpenGL, 26.2 and newer)
+
+Seen on Windows with an AMD integrated GPU and OpenGL. The game hangs while minimized, waiting for the graphics driver, and then crashes or never comes back.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
 ## Crash: "Can't use a closed render pass"
 
 `IllegalStateException: Can't use a closed render pass`, sometimes followed by `Close the existing render pass before creating a new one`.
