@@ -106,7 +106,7 @@ Their shutdown threads are slow. Harmless. Wait or close the window.
 
 Flashback finishes work on exit. A short freeze is normal, so wait first.
 
-If it never recovers and stays on "Saving worlds": Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+If it never recovers and stays on "Saving worlds": Fixed in Polydium 1.5.0. Update (OneClient: restart the launcher).
 
 ## Skyblocker or SkyHanni features missing on 26.3
 

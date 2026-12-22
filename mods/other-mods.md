@@ -164,4 +164,4 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 
 TierTagger downloads its tier lists during startup and waits with no time limit. If its server does not answer, the game never gets to the menu.
 
-Known bug, being fixed. Open a support ticket with your latest.log. If the game is stuck, use the launcher's thread dump button first and send that too.
+Fixed in Polydium 1.5.0: the game no longer waits for TierTagger's server. Update (OneClient: restart the launcher).

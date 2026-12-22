@@ -172,7 +172,7 @@ With Iris installed and no shader pack on, the fog under water shows the sky ins
 
 ### Solution
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.0. Update (OneClient: restart the launcher).
 
 ## Terrain, hand and HUD disappear with Distant Horizons (1.21.1)
 

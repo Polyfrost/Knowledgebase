@@ -35,8 +35,8 @@ Notes:
 
 ## Shader packs
 
-* **Iris** shader packs do not work on Vulkan yet. Switch the Graphics API to **OpenGL** to use them.
-* **Beryl** shaders need VulkanMod and cannot run on Polydium's Vulkan renderer. Use Iris shaders on OpenGL instead.
+* **Iris** shader packs work on Vulkan on 1.21.11 and newer, with Iris installed. On 1.21.11, 26.1 and 26.2 this needs Polydium 1.5.0. Update (OneClient: restart the launcher).
+* **Beryl** shaders need VulkanMod and cannot run on Polydium's Vulkan renderer. Use Iris shaders instead.
 * **Voxy** does not render on Polydium's Vulkan backend yet. Support is in progress. Switch the Graphics API to **OpenGL** while using Voxy.
 
 ## F3 shows "T0: Fallback" on NVIDIA (OpenGL)
