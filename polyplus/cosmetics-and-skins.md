@@ -78,7 +78,7 @@ The small 2D heads in the PolyPlus menus show the default skin, or keep the old 
 
 ## Alt account skin does not change
 
-The mods `skinchanger` and `secureskins` keep the old skin.
+The mods `skinchanger` and `secureskins` keep the old skin. Stream Hider also keeps the skin of the first account you played on during that game session.
 
 ### Solution
 

@@ -148,6 +148,6 @@ On servers that turn off the miss penalty, the attack cooldown did not reset aft
 
 ## F3 shows `[hidden]` instead of coordinates
 
-The third-party StreamHider mod hides your coordinates in F3, also in singleplayer. It is not part of OneClient. Turn off its coordinate hiding in its settings, or remove it.
+Stream Hider hid your coordinates in F3, the HUD and minimaps, also in singleplayer. Since PolyPlus 2.7.10 it no longer hides the server, your location or chat by default, including on existing installs. Update (OneClient: restart the launcher).
 
-PolyPlus has its own stream hiding too. Since PolyPlus 2.7.10 that no longer hides the server, your location or chat by default.
+If you still see `[hidden]` after updating, open Stream Hider's settings and turn off its coordinate hiding options.
