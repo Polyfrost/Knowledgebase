@@ -106,6 +106,14 @@ Fixed in PolyNametag 1.4.0. Update (OneClient: restart the launcher) and remove 
 
 Vanilla draws the flames closer to the camera than the name, so they hide it. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## PolyNametag: name tags look dim with ImmediatelyFast
+
+Fixed in PolyNametag 1.5.1. Update (OneClient: restart the launcher).
+
+## PolyNametag: your own name tag shows when the server hides it
+
+Fixed in PolyNametag 1.5.1. Update (OneClient: restart the launcher).
+
 ## BlockHighlight: outline edges wrong or delayed (1.8.9)
 
 Fixed in BlockHighlight 2.95. Update.

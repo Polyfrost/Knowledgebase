@@ -85,3 +85,15 @@ If the server or proxy skips one tab completion reply, every later completion is
 ### Workaround
 
 Close and reopen chat to get completions back. A fix is coming in the next OneConfig release (after 1.11.1).
+
+## SkyHanni 9.9.0 or newer does not start on 26.x
+
+SkyHanni fails to start unless the standalone Hypixel Mod API is installed. OneConfig ships an older nested copy of it.
+
+Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
+
+## Controlify on/off switch does nothing
+
+On Controlify 4.0.0 and newer the on/off switch on its mod card does nothing. On older versions the controller does not come back after switching it on again.
+
+Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.

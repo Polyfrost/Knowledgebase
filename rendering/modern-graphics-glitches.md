@@ -179,3 +179,9 @@ Fixed in Polydium 1.5.0. Update (OneClient: restart the launcher).
 Happens with no shader pack on.
 
 Fixed in Polydium 1.4.47. Update (OneClient: restart the launcher).
+
+## Broken geometry with some shader packs (Iris, Vulkan, 1.21.11)
+
+Since Polydium 1.5.0 Iris shader packs run on Vulkan on 1.21.11. Some packs draw the world with broken or stretched geometry there.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -301,3 +301,15 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Crash after minimizing the game (Vulkan, 26.2)
+
+`Attempt to use out of date swapchain` in the crash report after the window was minimized.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Crash on the first world frame with Bloop and Iris shaders (Vulkan)
+
+`invalid framebuffer attachments`. Bloop on MEDIUM makes its sky target smaller than the world, and Iris merges targets of different sizes.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
