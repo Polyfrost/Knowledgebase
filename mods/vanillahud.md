@@ -134,3 +134,9 @@ VanillaHUD kept some state outside the exported profile, so importing re-ran old
 ### Solution
 
 A fix is in progress. Once it is released, update VanillaHUD on both PCs, export the profile again, delete the broken imported profile and import the new export. Profiles exported with the broken version stay broken.
+
+## Tab list runs off both screen edges with "Don't Squash Long Names"
+
+On servers with many players, the tab list is wider than the screen: heads on the left and pings on the right are cut off. With **Don't Squash Long Names** on, VanillaHUD skips the width limit and nothing shrinks the list to fit.
+
+Known bug, being fixed. The fix will draw the whole list smaller when it does not fit. Open a support ticket with your latest.log so we can track it.

@@ -142,6 +142,8 @@ Some servers, such as PvPHQ, send their own cooldowns, timers, waypoints and hol
 
 Since PolyPlus 2.7.10, the cooldowns, timers and height limit are HUDs you can move in the HUD editor, and each Apollo feature has its own on/off setting.
 
+With an Apollo feature turned off, its HUD can still show greyed out in the HUD editor and cannot be deleted (seen on 26.4). Known bug, being fixed. Open a support ticket with your latest.log.
+
 ## Hit animation wrong after a missed hit (Minemen, PvP Club)
 
 On servers that turn off the miss penalty, the attack cooldown did not reset after a missed hit. Fixed in PolyPlus 2.7.11. Update (OneClient: restart the launcher).
@@ -150,4 +152,6 @@ On servers that turn off the miss penalty, the attack cooldown did not reset aft
 
 Stream Hider hid your coordinates in F3, the HUD and minimaps, also in singleplayer. Since PolyPlus 2.7.10 it no longer hides the server, your location or chat by default, including on existing installs. Update (OneClient: restart the launcher).
 
-If you still see `[hidden]` after updating, open Stream Hider's settings and turn off its coordinate hiding options.
+OneConfig profiles still hid them by default. Fixed in the next PolyPlus update. Profiles where you changed Stream Hider's settings stay as they are. Restart the launcher once it is out.
+
+If you still see `[hidden]` after that, open Stream Hider's settings and turn off its coordinate hiding options.

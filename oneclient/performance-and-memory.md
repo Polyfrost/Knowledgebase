@@ -89,3 +89,9 @@ If the link does not load, stop with `/sparkc profiler stop --save-to-file` and 
 StackDeobfuscator, which makes crash reports readable, builds its name cache while mods load. On a 2-core CPU this can add about 20 seconds to startup.
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Regular lag spikes when Mojang's servers are slow or blocked
+
+The game fetches Mojang's server block list. When that fails, it retries on the render thread, so every retry freezes the game for a moment. Common on networks that block or slow Mojang's hosts.
+
+Known bug, being fixed. Open a support ticket with your latest.log and a spark profile.
