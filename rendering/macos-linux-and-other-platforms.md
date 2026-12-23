@@ -95,3 +95,9 @@ Seen on PojavLauncher / MobileGlues with a Mali GPU on 26.2. The phone GPU lacks
 The game and audio keep running but the picture stops, often right after alt-tabbing. The Adreno Vulkan driver resets the GPU without reporting it, so the picture never comes back. A `swapchain out of date` line in the log is harmless.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Low FPS on macOS with OpenGL and gla
+
+With gla installed, Polydium's indirect terrain drawing is slow on macOS OpenGL.
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.

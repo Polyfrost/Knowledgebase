@@ -95,3 +95,15 @@ FPS can fall from about 240 to 30-50. Polydium sent the model data to the graphi
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log and a spark profile.
+
+## FPS stays below the FPS limit
+
+With an FPS limit set, the game lands below it, for example 210 at a 240 limit, while uncapped FPS is much higher.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Low FPS with Iris shaders on Vulkan (1.21.11)
+
+Iris shader packs on Vulkan on 1.21.11 run slower than they should.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

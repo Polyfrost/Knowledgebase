@@ -148,3 +148,13 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 After clearing or changing a OneConfig keybind, the old key still triggers it.
 
 Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
+
+## Reset a HUD's position
+
+Open the HUD editor, right-click the HUD and choose **Reset position**.
+
+## HUDs too big or hotbar off screen with Precise GUI Scale
+
+With a fractional GUI scale from Precise GUI Scale, HUDs draw too big and the hotbar can go off screen.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

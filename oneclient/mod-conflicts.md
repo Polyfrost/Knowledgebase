@@ -23,6 +23,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | SimpleNicknames with Noxesium | `IncompatibleClassChangeError: ... GameProfile ... not permitted subclass of ... Identity` | Remove SimpleNicknames. It bundles its own Adventure API. |
 | Geyser-Fabric with LibJF | `NoClassDefFoundError` for a `cloud` `minecraft-extras` class, game closes at startup (26.2, 26.3) | Known incompatibility, being fixed. Open a support ticket with your latest.log. |
 | Krypton with e4mc | `MixinTransformerError` / `Critical injection failure` on `ServerLoginPacketListenerImpl`, or `@Redirect conflict. Skipping krypton` | Remove Krypton (or e4mc). Both redirect the same login code. |
+| Sogar PvP Aqua resource pack | Name tags above other players are hidden, a little visible when sneaking | Known bug, being fixed. Open a support ticket with your latest.log. |
 | Natural Motion Blur with OBS game capture (Vulkan) | `VK_ERROR_DEVICE_LOST` crash mid-game while OBS is open | Remove Natural Motion Blur and use the bundled PolyBlur instead. |
 | Throwing Disc | Cannot join servers | Remove Throwing Disc. |
 | Carpet PVP | Sword blocking pose or right-click animation looks wrong | Known incompatibility, being looked at. Open a support ticket with your latest.log. |

@@ -108,3 +108,9 @@ A GPU crash or a leftover game process after quitting on Vulkan. A Polydium shut
 ### Solution
 
 Fixed in a Polydium update after 1.4.23. Update (OneClient: restart the launcher).
+
+## Freeze on F11 or alt-tab (Vulkan, 26.3)
+
+The game freezes when you press F11 or alt-tab out while on Vulkan.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
