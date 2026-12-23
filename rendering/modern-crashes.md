@@ -313,3 +313,15 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 `invalid framebuffer attachments`. Bloop on MEDIUM makes its sky target smaller than the world, and Iris merges targets of different sizes.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Crash every time a world opens after raising render distance very high
+
+Seen on 1.21.11 with render distance set to about 9000 by another mod or by editing options. Sodium crashes on every world open.
+
+Lower the render distance in Video Settings from the main menu. Known bug, being fixed: a stored value that high will reset to a normal one.
+
+## Crash on the first launch in `lwjgl.dll`
+
+The game crashes at `lwjgl.dll+0x10c5` on the first launch, and the next launch works. A bug in older LWJGL versions.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

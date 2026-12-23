@@ -155,3 +155,9 @@ Stream Hider hid your coordinates in F3, the HUD and minimaps, also in singlepla
 OneConfig profiles still hid them by default. Fixed in the next PolyPlus update. Profiles where you changed Stream Hider's settings stay as they are. Restart the launcher once it is out.
 
 If you still see `[hidden]` after that, open Stream Hider's settings and turn off its coordinate hiding options.
+
+## Server edit screen buttons overlap with Essential
+
+With Essential installed, the resource pack button, "Show to Friends", Done and Cancel overlap on the Edit Server screen.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

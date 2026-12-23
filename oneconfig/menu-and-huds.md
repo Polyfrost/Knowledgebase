@@ -142,3 +142,9 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 The profile lost its HUD positions. Reset each HUD in the HUD editor: hover it and press `Ctrl+R`.
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Old key still works after clearing or changing a keybind
+
+After clearing or changing a OneConfig keybind, the old key still triggers it.
+
+Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
