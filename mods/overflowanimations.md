@@ -89,3 +89,9 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 With OverflowAnimations 5.1.15, the glint is missing on some worn armor, and on held or dropped items in third person and on other players.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Hotbar icons show the background through enchanted items
+
+With item glint set to 1.7 style, enchanted items in the VanillaHUD hotbar let the background show through the icon.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -111,3 +111,9 @@ If you use the **Record-able** mod and still lose sound, Record-able shuts its a
 ## Do packs moved in Packed Packs stay in the folder?
 
 Yes. Moving a pack between lists in the Packed Packs screen only changes which list it is in. The files stay in your `resourcepacks` folder.
+
+## VRAM fills up on servers with big custom fonts
+
+Servers whose resource pack has many large font textures can push VRAM over budget, which causes GPU spikes when chunks load. ImmediatelyFast keeps a large texture for every font page.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -185,3 +185,9 @@ Fixed in Polydium 1.4.47. Update (OneClient: restart the launcher).
 Since Polydium 1.5.0 Iris shader packs run on Vulkan on 1.21.11. Some packs draw the world with broken or stretched geometry there.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Blurry block textures with shader packs (Iris, Vulkan)
+
+With a shader pack on Vulkan and **Texel Interpolation** set to Linear, block textures look blurry.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

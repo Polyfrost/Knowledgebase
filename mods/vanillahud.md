@@ -140,3 +140,15 @@ A fix is in progress. Once it is released, update VanillaHUD on both PCs, export
 On servers with many players, the tab list is wider than the screen: heads on the left and pings on the right are cut off. With **Don't Squash Long Names** on, VanillaHUD skips the width limit and nothing shrinks the list to fit.
 
 Known bug, being fixed. The fix will draw the whole list smaller when it does not fit. Open a support ticket with your latest.log so we can track it.
+
+## Hotbar shows the old item count after eating (1.8.9)
+
+Fixed in VanillaHUD 3.5.26. Update (OneClient: restart the launcher).
+
+## Tab list ignores its text shadow setting (1.8.9)
+
+Fixed in VanillaHUD 3.5.26. Update (OneClient: restart the launcher).
+
+## No HUD previews in Edit HUD from the title screen
+
+Since VanillaHUD 3.5.26, HUD previews show in Edit HUD even without a world. Update (OneClient: restart the launcher).

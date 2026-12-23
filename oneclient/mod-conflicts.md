@@ -142,7 +142,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | OpSec Enhanced | Disconnect with `Rendersystem called from wrong thread` on server transfer | Remove OpSec Enhanced. |
 | tcdcommons 5.1.0 (Better Statistics Screen) | Disconnect on Minehut server switch | Known bug, being fixed. Open a support ticket with your latest.log. |
 | LabyVoice 0.15.0 | Empty panel on the title screen | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
-| NotSoEssential | Essential's buttons break | Remove NotSoEssential until a fixed release is out. |
+| NotSoEssential | Essential's buttons break, or the friends tab is gone | Remove NotSoEssential until a fixed release is out. It removes the friends tab on purpose. |
 | Essential | Magenta title screen with Vulkan on macOS | Known incompatibility, being looked at. Open a support ticket with your latest.log. See [macOS issues](../general_issues/macos.md). |
 | Voxygen with Very Many Players | Voxy / Voxygen issues | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Third-party motion blur mod | Choppy or ghosted menus | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
