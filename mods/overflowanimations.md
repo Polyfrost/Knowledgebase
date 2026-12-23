@@ -83,3 +83,9 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 With the 1.7 or 1.8 Equip Animation, holding right click with a shield shows it lowered most of the time, with only short raised frames. OverflowAnimations draws a copy of the held item, and the game only shows the raised shield for the real item.
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Enchant glint missing on armor or held items
+
+With OverflowAnimations 5.1.15, the glint is missing on some worn armor, and on held or dropped items in third person and on other players.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

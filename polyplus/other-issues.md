@@ -161,3 +161,9 @@ If you still see `[hidden]` after that, open Stream Hider's settings and turn of
 With Essential installed, the resource pack button, "Show to Friends", Done and Cancel overlap on the Edit Server screen.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Dynamic FPS toggles itself after standing still
+
+PolyPlus's AFK detection changes Dynamic FPS's on/off toggle after about 3 minutes without moving.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

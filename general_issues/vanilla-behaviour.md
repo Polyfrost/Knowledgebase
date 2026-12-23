@@ -82,3 +82,7 @@ Open Options > Chat Settings and raise **Chat Text Opacity**.
 ## Only the space key works in game
 
 A Chinese (or other IME) input method is active. Vanilla does the same. Switch the keyboard input to English while playing.
+
+## Your own potion, firework or eating particles are missing
+
+**Particles** in Video Settings is set to **Minimal**, which stops these from spawning. Set it to **All**.
