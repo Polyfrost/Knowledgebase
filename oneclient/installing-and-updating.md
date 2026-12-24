@@ -90,3 +90,7 @@ If the newest log there is old, check the legacy folder:
 * Linux: `~/.local/share/oneclient/logs`
 
 **Game log** (`latest.log`): `%appdata%\Polyfrost\OneClient\.minecraft\logs` on Windows. This is the shared game folder. Instances with their own folder have a `logs` folder in the instance directory.
+
+## OneForAll is not OneClient
+
+OneForAll is a fork made by other people, not by Polyfrost. We can't help with it. Download OneClient from [polyfrost.org/projects/oneclient](https://polyfrost.org/projects/oneclient).

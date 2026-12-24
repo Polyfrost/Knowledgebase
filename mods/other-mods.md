@@ -104,6 +104,10 @@ Fixed in PolyNametag 1.5.1. Update (OneClient: restart the launcher).
 
 Fixed in PolyNametag 1.5.1. Update (OneClient: restart the launcher).
 
+## PolyNametag: your own name tag is missing, or shows your real name while nicked
+
+PolyNametag 1.5.2 fixes your own name tag missing on servers that hide it without drawing their own, and shows your nickname when a server has you nicked. Update (OneClient: restart the launcher).
+
 ## DamageTint: small white or yellow dots on the floor (1.8.9)
 
 Seen on Linux with NVIDIA. Cause unknown.
