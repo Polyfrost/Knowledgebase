@@ -122,7 +122,9 @@ Known bug, being fixed. Open a support ticket with your `latest.log` so we can t
 
 ### Kicked when sending a long command (1.8.9)
 
-ChatTweaks 1.2.5 allows commands over 100 characters on every server, but most servers only accept 100 from 1.8.9 and kick you. Known bug, being fixed. Until then, keep commands such as `/r` under 100 characters.
+ChatTweaks 1.2.5 allows commands over 100 characters on every server, but most servers only accept 100 from 1.8.9 and kick you.
+
+Fixed in ChatTweaks 1.2.7. Update (OneClient: restart the launcher).
 
 ## Better Screens: no fractional or custom GUI scale (1.8.9)
 
@@ -173,3 +175,17 @@ Seen with the name tag background turned off. Fixed in PolyNametag 1.5.3. Update
 Quickplay 2.0.8 fails to start on the Java version OneClient uses, so its commands are never added.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## SoundFix: block sounds play almost only in one ear (1.8.9)
+
+SoundFix uses a newer sound library that moves sounds to the left or right much harder than vanilla 1.8.9. It happens even with **Directional Audio** off.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## PolyNametag: your own name tag shows while you are invisible
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## PolyBlur: motion blur does not show on some Intel GPUs
+
+Known bug. Fixed in the next PolyBlur update. Restart the launcher once it is out.

@@ -128,3 +128,9 @@ Update (OneClient: restart the launcher).
 ## Hotbar Text > Size no longer resizes the whole hotbar
 
 Since VanillaHUD 3.5.27, **Text > Size** only scales the stack counts. Use **Scale** or the corner handles to resize the hotbar.
+
+## Simple Voice Chat icons disappear with a hidden HUD (1.21.1)
+
+Hiding a HUD such as the status effects also hid what other mods draw with it.
+
+Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.

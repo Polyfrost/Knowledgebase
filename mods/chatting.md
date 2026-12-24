@@ -50,6 +50,6 @@ Open the HUD editor and show **Chat Window** again. If it is not hidden, open a 
 
 ## Chat jumps when you delete a message
 
-Clicking the delete button on a chat line moves the chat away from where you had scrolled.
+Clicking the delete button on a chat line moves the chat away from where you had scrolled. In a chat tab, it can also do nothing or hide other messages.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Chatting update. Restart the launcher once it is out.

@@ -31,7 +31,9 @@ The saved crosshair config is bad. In the crosshair settings, click reset to def
 
 ## Enemy crosshair never shows in Minemen duels
 
-The server puts both duel players on one team, so PolyCrosshair treats the opponent as a friend. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+The server puts both duel players on one team, so PolyCrosshair treated the opponent as a friend.
+
+Fixed in PolyCrosshair 2.1.0. Update (OneClient: restart the launcher). Delete any PolyCrosshair test jar you added by hand. If it still happens, open a support ticket with your latest.log from a Minemen match.
 
 ## Resource pack crosshair has a black square behind it (1.8.9)
 

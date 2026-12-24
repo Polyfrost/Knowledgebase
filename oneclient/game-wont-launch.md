@@ -106,6 +106,8 @@ A third-party antivirus (for example Bitdefender) locked or quarantined mod file
 
 On Windows 11, the game fails to start because Smart App Control blocks a native library, for example `lwjgl_vma.dll` on 26.2 or LWJGL files on 1.8.9.
 
+The crash on 1.21.11 and 26.1 when it blocks `spirv-cross.dll` is a known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+
 ### Workaround
 
 Turn off Smart App Control (Windows Security > App & browser control > Smart App Control). It cannot be turned back on without reinstalling Windows.

@@ -12,6 +12,15 @@ The lobby setting **Quit Without Asking** is on. With it on, the X button quits 
 
 The launcher sets the Discord status, so it has to stay open while you play. To keep it out of the way, set **While Playing** to **Hide while playing** in the launcher settings instead of closing it.
 
+## Discord status never shows (Windows)
+
+Discord is running as administrator, so Windows does not let the launcher connect to it.
+
+### Solution
+
+1. End every Discord process in Task Manager.
+2. Open Discord normally, not with **Run as administrator**.
+
 ## Flashback recording does nothing
 
 Starting a Flashback recording does nothing and no replay is saved. Flashback is turned off in OneConfig's mod list. Open OneConfig, find Flashback in the mods list and turn it back on.
