@@ -204,7 +204,7 @@ Fixed in Polydium 1.4.47. Update (OneClient: restart the launcher).
 
 ### Solution
 
-Known bug, being fixed. Open a support ticket with your latest.log.
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
 
 ## Crash when breaking path blocks (Sodium Shadowy Path Blocks)
 
@@ -212,7 +212,7 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 
 ### Solution
 
-Known bug, being fixed. Open a support ticket with your latest.log.
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
 
 ## Crash with Horizon water reflections (26.4.1, OpenGL)
 
@@ -220,13 +220,13 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 
 ### Solution
 
-Known bug, being fixed. Open a support ticket with your latest.log.
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
 
 ## Crash after minimizing the game (Vulkan, 26.2)
 
-`Attempt to use out of date swapchain` in the crash report after the window was minimized.
+`Attempt to use out of date swapchain` in the crash report after the game was minimized, for example when tabbing back into exclusive fullscreen.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
 
 ## Crash on the first world frame with Bloop and Iris shaders (Vulkan)
 
@@ -245,3 +245,25 @@ Lower the render distance in Video Settings from the main menu. Known bug, being
 The game crashes at `lwjgl.dll+0x10c5` on the first launch, and the next launch works. A bug in older LWJGL versions.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Crash at startup with a corrupted Indigo config
+
+Fabric API's Indigo config file is damaged, so the game crashes while starting.
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. It resets the file and keeps a copy of the broken one next to it.
+
+## Crash when joining a world with Immersive Portals and Sodium (OpenGL)
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. On Vulkan, Immersive Portals still crashes when you join a world. Known incompatibility, being looked at. Open a support ticket with your latest.log.
+
+## Crash when a mod adds a chat message (Vulkan)
+
+Some mods add chat messages from a background thread, for example Simple Voice Chat when it can't open your microphone. On Vulkan this can crash the game. Seen on 1.21.11 and newer.
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+
+## Crash with shader packs and PvPInsight (Vulkan)
+
+Mods that read the terrain draw list, such as PvPInsight, crash the game with a shader pack on. Seen on 1.21.11, 26.1 and 26.2.
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.

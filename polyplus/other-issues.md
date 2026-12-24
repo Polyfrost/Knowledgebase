@@ -119,3 +119,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 PolyPlus's AFK detection changes Dynamic FPS's on/off toggle after about 3 minutes without moving.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## New worlds have no villages or other structures
+
+A world made with the default settings on the Create World screen can have structures off, even though the switch shows on. Seen on 26.4.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it. Until then, type a world name before you create the world, which sets structures correctly.

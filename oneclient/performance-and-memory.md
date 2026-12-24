@@ -49,6 +49,10 @@ Flashback Extras 1.3.3 is broken on Flashback 0.50 and spams an `EditorStateMixi
 
 Remove Flashback Extras until it is updated. Delete the huge `cluster-output.log` in the instance folder.
 
+## Launcher uses all memory on startup
+
+Fixed in OneClient launcher 2.16.1. Restart the launcher to update it.
+
 ## Keyboard and mouse freeze together for a moment (1.21.11)
 
 Seen on 2-core CPUs with Intel HD graphics. Vanilla Raw Input was off, so Ixeris uses slow mouse polling that starves a weak CPU. This can come from a copied `options.txt`.
@@ -86,4 +90,4 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 
 The game fetches Mojang's server block list. When that fails, it retries on the render thread, so every retry freezes the game for a moment. Common on networks that block or slow Mojang's hosts.
 
-Known bug, being fixed. Open a support ticket with your latest.log and a spark profile.
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.

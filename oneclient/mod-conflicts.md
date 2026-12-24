@@ -22,8 +22,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | HitColorX with CookeyMod | Stuck on the loading screen, `Duplicate bind name Sampler1` | Remove HitColorX (or CookeyMod). Both add the same sampler to the armor shader. |
 | SimpleNicknames with Noxesium | `IncompatibleClassChangeError: ... GameProfile ... not permitted subclass of ... Identity` | Remove SimpleNicknames. It bundles its own Adventure API. |
 | Geyser-Fabric with LibJF | `NoClassDefFoundError` for a `cloud` `minecraft-extras` class, game closes at startup (26.2, 26.3) | Known incompatibility, being fixed. Open a support ticket with your latest.log. |
-| Krypton with e4mc | `MixinTransformerError` / `Critical injection failure` on `ServerLoginPacketListenerImpl`, or `@Redirect conflict. Skipping krypton` | Remove Krypton (or e4mc). Both redirect the same login code. |
-| Sogar PvP Aqua resource pack | Name tags above other players are hidden, a little visible when sneaking | Known bug, being fixed. Open a support ticket with your latest.log. |
+| Krypton with e4mc | `MixinTransformerError` / `Critical injection failure` on `ServerLoginPacketListenerImpl`, or `@Redirect conflict. Skipping krypton` | Both redirect the same login code. Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
+| Sogar PvP Aqua resource pack | Name tags above other players are hidden, a little visible when sneaking | The pack has an outdated text shader. Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
 | Natural Motion Blur with OBS game capture (Vulkan) | `VK_ERROR_DEVICE_LOST` crash mid-game while OBS is open | Remove Natural Motion Blur and use the bundled PolyBlur instead. |
 | Throwing Disc | Cannot join servers | Remove Throwing Disc. |
 | Carpet PVP | Sword blocking pose or right-click animation looks wrong | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
@@ -117,7 +117,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Raw Input Buffer with Ixeris | Camera locks and will not turn, menus still work | Remove Raw Input Buffer. Ixeris already does the same job, and OneClient now blocks the pair. |
 | Stella 1.0.8 (26.4) | Dragging items across slots gets stuck until you press the other mouse button | A bug in Stella on 26.4. Known incompatibility, being fixed. Open a support ticket with your latest.log. |
 | FastServerPings (1.21.11 and newer) | Every saved server shows Offline in the Servers page, even though you can join them | FastServerPings' own pinger fails on some networks. Run `/fastping togglefastping` to use the normal pinger. A Polydium fallback for this is being added. |
-| Krypton together with e4mc | Cannot join or open singleplayer worlds | Remove Krypton. |
+| Krypton together with e4mc | Cannot join or open singleplayer worlds | Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
 | Nvidium | Low FPS | Remove Nvidium and use Polydium's Vulkan renderer instead. |
 | gla (macOS older than 15.4) | 1.8.9 menus and GUI are invisible | Update macOS to 15.4 or newer. On older macOS: Known bug, being fixed. Open a support ticket with your latest.log. |
 | BestSaturation resource pack | Armor trims look grey on 26.x | Disable the pack. It replaces the trim textures. |

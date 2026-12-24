@@ -57,6 +57,8 @@ Lines flush against a block face or corner were hidden. Fixed in PolyHitbox 1.4.
 
 ## Lines cannot go as thin as vanilla (1.8.9)
 
-The thinnest line PolyHitbox allows is still thicker than the thinnest vanilla one.
+The thinnest line PolyHitbox allowed was thicker than the thinnest vanilla one. Since PolyHitbox 1.5.1 the thickness sliders go down to 1 pixel. Update (OneClient: restart the launcher).
 
-Known bug, being fixed. Open a support ticket with your latest.log.
+## Draw Over Entity turns off next to nearby blocks
+
+Fixed in PolyHitbox 1.5.1. Update (OneClient: restart the launcher).

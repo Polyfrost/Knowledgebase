@@ -40,7 +40,7 @@ A fix is coming in the Pylon release after 0.3.2. Update when it is out.
 
 Pylon ignores Essential's **Windowed Fullscreen** handling, so the window keeps its title bar or goes back to the old size after F11.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Fixed in ForgeCompat 1.1.12. Restart the launcher to get it once the OneClient pack includes it.
 
 ## Hazy or washed-out picture, screenshots look fine
 

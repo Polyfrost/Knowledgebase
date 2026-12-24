@@ -150,7 +150,7 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 
 The world draws no terrain when Rescale is installed. Rescale sets the camera projection itself, which Polydium and ForgeCompat did not expect.
 
-Polydium-Legacy 1.4.47 has Polydium's part of the fix. The rest is fixed in the next ForgeCompat update. Restart the launcher once it is out.
+Polydium-Legacy 1.4.47 has Polydium's part of the fix. The rest is fixed in ForgeCompat 1.1.12. Restart the launcher to get it once the OneClient pack includes it.
 
 ## Colours look oversaturated after changing resource packs (1.8.9)
 

@@ -130,7 +130,7 @@ Better Screens **Container GUI Scale** only takes whole numbers, and vanilla 1.8
 
 ## AutoText: macros with Ctrl, Alt or Shift do not fire (1.8.9)
 
-AutoText 0.1.2 checks the wrong key codes for modifier keys on 1.8.9. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+AutoText 0.1.2 checks the wrong key codes for modifier keys. It also happens on 26.3 and newer. Fixed in AutoText 0.1.3. Update (OneClient: restart the launcher).
 
 ## Very Many Players (VMP): slowed for one extra tick after a teleport out of a cobweb
 
@@ -140,13 +140,13 @@ VMP skips the move that clears the cobweb slowdown. Some server anticheats flag 
 
 Every step of sliders such as Chat Text Size re-wraps the whole saved chat history. FPS is normal again after you let go. Seen on 1.21.11.
 
-Known bug. Fixed in the next ChatTweaks update. Restart the launcher once it is out.
+Fixed in ChatTweaks 1.2.7. Update (OneClient: restart the launcher).
 
 ## PolyZoom: zoom does nothing (1.8.9)
 
 With PolyZoom 1.0.5, the mod can be off while its card in the OneConfig mods list still looks on. The zoom key then does nothing, whatever you bind it to.
 
-Known bug. Fixed in the next PolyZoom update. Restart the launcher once it is out.
+Fixed in PolyZoom 1.0.6. Update (OneClient: restart the launcher).
 
 ## BetterHurtCam: camera always tilts the same way (1.8.9)
 

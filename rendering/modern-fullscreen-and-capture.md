@@ -106,3 +106,9 @@ Temporary, until the fix ships: switch the Graphics API to OpenGL. Open a suppor
 The game freezes when you press F11 or alt-tab out while on Vulkan.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Recording is scrambled (OpenGL)
+
+Some game capture software records a scrambled picture on OpenGL while the game itself looks fine. Seen on 1.21.11 and newer.
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.

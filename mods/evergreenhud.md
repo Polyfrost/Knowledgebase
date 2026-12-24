@@ -38,7 +38,7 @@ Known bug. Proposed fix: [EvergreenHUD #327](https://github.com/Polyfrost/Evergr
 
 ## Keystrokes light up and CPS counts while a GUI or chat is open
 
-Keystrokes read raw keyboard and mouse state, so they count clicks even with a screen open. A fix is coming in the next EvergreenHUD release.
+Keystrokes read raw keyboard and mouse state, so they count clicks even with a screen open. Since EvergreenHUD 3.10.6, keys no longer light up while you type in chat or click in a menu on 1.8.9. Update (OneClient: restart the launcher). To get the old behaviour back, turn on **Show Keys In Menus** in the Keystrokes settings.
 
 ## A white dot drifts away from the crosshair when turning
 
@@ -80,4 +80,8 @@ EvergreenHUD includes an armor HUD, so you do not need a separate armor HUD mod.
 
 ## Keystrokes text has no shadow with the Poppins font
 
-The shadow setting only worked with the Minecraft font. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+The shadow setting only worked with the Minecraft font. Fixed in EvergreenHUD 3.10.6. Update (OneClient: restart the launcher).
+
+## Potion Effects shows every frame of an animated icon at once
+
+Happens with resource packs that have animated effect icons. Fixed in EvergreenHUD 3.10.6. Update (OneClient: restart the launcher).

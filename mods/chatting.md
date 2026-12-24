@@ -27,3 +27,15 @@ A tab such as PARTY or GUILD shows no old messages, or they disappear after a fe
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## PARTY or PM tab misses some messages
+
+Messages that another mod recolors or shortens did not show in these tabs. Fixed in Chatting 3.2.10. Update (OneClient: restart the launcher).
+
+## Chat still shows after hiding it with the Chat Window keybind
+
+Fixed in Chatting 3.2.10. Update (OneClient: restart the launcher).
+
+## Turn off the hover background and the copy and delete buttons
+
+Turn off **Hover Highlight** in the Chatting settings. Needs Chatting 3.2.10 or newer.

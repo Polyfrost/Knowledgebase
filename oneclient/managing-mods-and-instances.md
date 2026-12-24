@@ -156,6 +156,13 @@ Mods were left over from an older install or added to the wrong instance.
 
 Run the OneClient migration for the instance. If it still happens, this is a known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Bundled mods stay old or go missing after an update
+
+* **Optional mods you turned on stop updating** after the instance moves to a new Minecraft version.
+* **Your own copy of a mod is turned off** before the newer bundled one has finished downloading, so neither is on.
+
+Fixed in OneClient launcher 2.16.1. Restart the launcher to update it.
+
 ## Using the OneClient pack in Prism or other launchers
 
 * **1.21.1 and newer:** in your launcher, Add Instance > Modrinth > search "oneclient" and install the OneClient modpack. Instances made without the Modrinth pack link never update. Your old instance stays as it is. To move over, copy `saves`, `servers.dat` and any mods you added yourself into the new instance.

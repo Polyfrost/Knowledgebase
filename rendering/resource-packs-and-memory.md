@@ -38,7 +38,7 @@ Packs with many custom items make vanilla model baking very slow, worst on low-e
 
 ## No loading screen during a pack reload, game looks frozen
 
-Polydium hides the reload screen and keeps drawing the game, with no sign of progress. On a slow PC a long reload looks like a freeze. Wait for it to finish. A progress bar is being added.
+Polydium hides the reload screen and keeps drawing the game, with no sign of progress. On a slow PC a long reload looks like a freeze. Wait for it to finish. The next Polydium update shows a progress bar.
 
 ## Crash: "Could not load image: Out of memory"
 
@@ -71,3 +71,9 @@ Yes. Moving a pack between lists in the Packed Packs screen only changes which l
 Servers whose resource pack has many large font textures can push VRAM over budget, which causes GPU spikes when chunks load. ImmediatelyFast keeps a large texture for every font page.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Text or player names are invisible with an old resource pack
+
+The pack has core shaders made for an older Minecraft version, for example an old `rendertype_text_see_through`. They load without an error but draw nothing. Seen on 1.21.11, 26.1 and 26.2.
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
