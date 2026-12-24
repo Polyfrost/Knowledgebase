@@ -118,7 +118,7 @@ Known bug, being fixed. Open a support ticket with your `latest.log` so we can t
 
 ## ChatTweaks: chat cut off at 100 characters on Hypixel (1.8.9)
 
-1.8.9 limits chat to 100 characters. Hypixel accepts 256. **Extended Chat Length** in ChatTweaks (1.8.9, on by default) allows 256 on Hypixel. It is coming in the next ChatTweaks release.
+1.8.9 limits chat to 100 characters. Hypixel accepts 256. **Extended Chat Length** in ChatTweaks (1.8.9, on by default) allows 256 on Hypixel. Needs ChatTweaks 1.2.7 or newer. Update (OneClient: restart the launcher).
 
 ### Kicked when sending a long command (1.8.9)
 
@@ -159,3 +159,17 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 TierTagger downloads its tier lists during startup and waits with no time limit. If its server does not answer, the game never gets to the menu.
 
 Fixed in Polydium 1.5.0: the game no longer waits for TierTagger's server. Update (OneClient: restart the launcher).
+
+## ChatTweaks: play a sound when someone says your name
+
+Turn on **Mention Ping**. Needs ChatTweaks 1.2.8 or newer.
+
+## PolyNametag: bars at the edges of name tags with Essential
+
+Seen with the name tag background turned off. Fixed in PolyNametag 1.5.3. Update (OneClient: restart the launcher).
+
+## Quickplay: `/qp` says "Unknown command" (1.8.9)
+
+Quickplay 2.0.8 fails to start on the Java version OneClient uses, so its commands are never added.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

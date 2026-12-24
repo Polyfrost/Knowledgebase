@@ -48,7 +48,7 @@ Known bug, being fixed. Until then, open the HUD editor, hold Tab to see the ful
 
 ## Names cut off in the tab list when the HUD is scaled down
 
-On servers with many columns, a tab list scaled below 1 gets squashed too much and cuts the ends of names. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Fixed in VanillaHUD 3.5.27. Update (OneClient: restart the launcher).
 
 ## Redaction hotbar draws over items, or slot numbers draw in front (26.3)
 
@@ -89,7 +89,6 @@ Update (OneClient: restart the launcher).
 These were confirmed fixed in test builds. Update once the release is out (OneClient: restart the launcher).
 
 * **Poppins font not centred in Title, Subtitle or Action Bar HUDs (1.8.9).**
-* **SkyHanni replaced words overlap in the tab list or scoreboard.**
 
 ## HUD layout lost after importing a OneConfig profile
 
@@ -101,9 +100,7 @@ A fix is in progress. Once it is released, update VanillaHUD on both PCs, export
 
 ## Tab list runs off both screen edges with "Don't Squash Long Names"
 
-On servers with many players, the tab list is wider than the screen: heads on the left and pings on the right are cut off. With **Don't Squash Long Names** on, VanillaHUD skips the width limit and nothing shrinks the list to fit.
-
-Known bug, being fixed. The fix will draw the whole list smaller when it does not fit. Open a support ticket with your latest.log so we can track it.
+Fixed in VanillaHUD 3.5.27: the whole list is drawn smaller when it does not fit. Update (OneClient: restart the launcher).
 
 ## Hotbar shows the old item count after eating (1.8.9)
 
@@ -116,3 +113,18 @@ Fixed in VanillaHUD 3.5.26. Update (OneClient: restart the launcher).
 ## No HUD previews in Edit HUD from the title screen
 
 Since VanillaHUD 3.5.26, HUD previews show in Edit HUD even without a world. Update (OneClient: restart the launcher).
+
+## Fixed in VanillaHUD 3.5.27
+
+Update (OneClient: restart the launcher).
+
+* **Words changed by SkyHanni's Visual Words do not show, or overlap, in the tab list and scoreboard.**
+* **HUDs flicker with Gnetum when you open or close the inventory.**
+* **The item name and action bar are covered by extra heart rows.**
+* **The tab list jumps to another height in game after you drop it in the middle of the screen.**
+* **HUD text in a server's resource pack font is misplaced with a text case, bold or Poppins selected.**
+* **The hotbar and held item previews are empty in Edit HUD while in spectator mode.**
+
+## Hotbar Text > Size no longer resizes the whole hotbar
+
+Since VanillaHUD 3.5.27, **Text > Size** only scales the stack counts. Use **Scale** or the corner handles to resize the hotbar.

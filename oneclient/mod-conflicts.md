@@ -23,6 +23,9 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | SimpleNicknames with Noxesium | `IncompatibleClassChangeError: ... GameProfile ... not permitted subclass of ... Identity` | Remove SimpleNicknames. It bundles its own Adventure API. |
 | Geyser-Fabric with LibJF | `NoClassDefFoundError` for a `cloud` `minecraft-extras` class, game closes at startup (26.2, 26.3) | Known incompatibility, being fixed. Open a support ticket with your latest.log. |
 | Krypton with e4mc | `MixinTransformerError` / `Critical injection failure` on `ServerLoginPacketListenerImpl`, or `@Redirect conflict. Skipping krypton` | Both redirect the same login code. Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
+| Custom Scoreboard 1.14.2 with SkyBlock Item List (26.2, 26.3) | Crash on startup with a crafting recipe in the item list favorites | Fixed: OneClient went back to Custom Scoreboard 1.14.1. Restart the launcher. |
+| A Good Place (26.4.1) | Game will not launch, it asks for Minecraft 26.4 | Fixed in OneClient. Restart the launcher. |
+| TxFastLoad 1.0.0 | Black window at startup, after the loading bar | It clashes with PolyPlus's startup screen. Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | Sogar PvP Aqua resource pack | Name tags above other players are hidden, a little visible when sneaking | The pack has an outdated text shader. Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
 | Natural Motion Blur with OBS game capture (Vulkan) | `VK_ERROR_DEVICE_LOST` crash mid-game while OBS is open | Remove Natural Motion Blur and use the bundled PolyBlur instead. |
 | Throwing Disc | Cannot join servers | Remove Throwing Disc. |
@@ -118,6 +121,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Stella 1.0.8 (26.4) | Dragging items across slots gets stuck until you press the other mouse button | A bug in Stella on 26.4. Known incompatibility, being fixed. Open a support ticket with your latest.log. |
 | FastServerPings (1.21.11 and newer) | Every saved server shows Offline in the Servers page, even though you can join them | FastServerPings' own pinger fails on some networks. Run `/fastping togglefastping` to use the normal pinger. A Polydium fallback for this is being added. |
 | Krypton together with e4mc | Cannot join or open singleplayer worlds | Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
+| LibrGetter 4.0.1 | Vanilla title screen instead of the PolyPlus lobby, `Lobby scene tick failed` in the log | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
+| HyInfo 3.4.0 (1.8.9) | Tab list names, stats and heads do not line up | Fixed: OneClient went back to HyInfo 3.3.2. Restart the launcher. |
 | Nvidium | Low FPS | Remove Nvidium and use Polydium's Vulkan renderer instead. |
 | gla (macOS older than 15.4) | 1.8.9 menus and GUI are invisible | Update macOS to 15.4 or newer. On older macOS: Known bug, being fixed. Open a support ticket with your latest.log. |
 | BestSaturation resource pack | Armor trims look grey on 26.x | Disable the pack. It replaces the trim textures. |
@@ -129,7 +134,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Ixeris | Periodic black flashes while the game is unfocused | Known bug, being fixed. Open a support ticket with your latest.log. See [Windows issues](../general_issues/windows.md). |
 | Exordium | Hotbar, hearts and XP bar missing unless a menu is open | Fixed in VanillaHUD 3.5.24. Update (OneClient: restart the launcher). |
 | Keyyyyyyyy 3.2.0 (1.8.9) | Hotbar number keys stop working for a few seconds | Remove it. It turns on key repeat in game. |
-| Legacy GUI Blur with PolyBlur (1.8.9) | Inventory and screen go black | Remove Legacy GUI Blur and restart. If it still happens: Known bug, being fixed. Open a support ticket with your latest.log. |
+| Legacy GUI Blur with PolyBlur (1.8.9) | Inventory and screen go black | Known bug, being fixed. Open a support ticket with your latest.log. |
 | Better Screens (1.8.9) | Achievement lines draw outside the window, or content is clipped | Fixed in Better Screens 4.1.1. Update (OneClient: restart the launcher). |
 | Smooth Loading Screen with Screencapper | Screenshots on every world switch | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Impact Frames (older versions) | PolyPlus lobby GUI hidden | Update Impact Frames to 1.2.1.9-IMBLIND or newer. |

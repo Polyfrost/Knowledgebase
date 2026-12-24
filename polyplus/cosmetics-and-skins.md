@@ -89,3 +89,9 @@ Turn off "hide skin" in Simple Nick Hider.
 ## Unequipping a glove pair only removes one glove
 
 Fixed in PolyPlus 2.7.7. Update (OneClient: restart the launcher).
+
+## Classic (wide arm) skin turns slim
+
+The bundled Black Bar Concealer changes a classic skin to slim when the outer pixels of its arms are empty.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -150,10 +150,16 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 
 The world draws no terrain when Rescale is installed. Rescale sets the camera projection itself, which Polydium and ForgeCompat did not expect.
 
-Polydium-Legacy 1.4.47 has Polydium's part of the fix. The rest is fixed in ForgeCompat 1.1.12. Restart the launcher to get it once the OneClient pack includes it.
+Polydium-Legacy 1.4.47 has Polydium's part of the fix. The rest is fixed in ForgeCompat 1.1.12. Update (OneClient: restart the launcher).
 
 ## Colours look oversaturated after changing resource packs (1.8.9)
 
 Any resource pack makes colours look oversaturated until you press F5. The vanilla "Super Secret Settings" shader comes back on every pack reload.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Inventory shows your player from behind (1.8.9)
+
+The bundled Legacy GUI Blur leaves a render setting off after it blurs the screen. It shows only sometimes, mostly with Fast graphics.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

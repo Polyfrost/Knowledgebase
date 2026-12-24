@@ -22,7 +22,7 @@ Set the hurt shake setting to the version you want (1.8 for the old style). **Sw
 
 ## Disable the item swing rotation
 
-Items > **Disable Swing Rotation**.
+The next OverflowAnimations update adds a **Disable Swing Rotation** option. Restart the launcher once it is out.
 
 ## Swapped-to item plays the spear's stab swing (26.3)
 
@@ -76,18 +76,37 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 
 ## Shield only shows raised for a moment while blocking (1.21.11 and older)
 
-With the 1.7 or 1.8 Equip Animation, holding right click with a shield shows it lowered most of the time, with only short raised frames. OverflowAnimations draws a copy of the held item, and the game only shows the raised shield for the real item.
+With the 1.7 or 1.8 Equip Animation, holding right click with a shield shows it lowered most of the time, with only short raised frames.
 
-Known bug, being fixed. Open a support ticket with your latest.log.
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
 
 ## Enchant glint missing on armor or held items
 
 With OverflowAnimations 5.1.15, the glint is missing on some worn armor, and on held or dropped items in third person and on other players.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+* **Worn armor on 26.3:** known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+* **Held or dropped items:** known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Hotbar icons show the background through enchanted items
 
 With item glint set to 1.7 style, enchanted items in the VanillaHUD hotbar let the background show through the icon.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## No arrow on the bow while drawing it (1.21.11 to 26.2)
+
+Happens in first person with the 1.7 or 1.8 Equip Animation.
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## "Equip Animation When Using Items" does nothing
+
+Happens with the 1.7 or 1.8 Equip Animation.
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## Server armor textures look wrong while a player is hurt
+
+The hurt tint replaced the special armor shaders some server packs use.
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.

@@ -60,11 +60,13 @@ Known bug. Fixed in the next Polydium update. Restart the launcher once it is ou
 
 ## Versefall sky covers the ground
 
-Polydium draws the sky after terrain, and Versefall's sky effect has no depth test, so it covers the ground and reflections go missing.
+Polydium draws the sky after terrain, and Versefall's sky effect has no depth test, so it covers the ground and reflections go missing. All blocks can look invisible.
 
 ### Solution
 
-A fix is coming in the next Polydium update. Versefall also crashes on Vulkan by itself. That is a known incompatibility being looked at. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+
+Versefall can also crash the game on Vulkan. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Polydium toast says Gnetum may not render correctly
 
@@ -125,5 +127,27 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## Blurry block textures with shader packs (Iris, Vulkan)
 
 With a shader pack on Vulkan and **Texel Interpolation** set to Linear, block textures look blurry.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Menu drawn twice after changing resource packs (Resource Pack Optimizer)
+
+After a resource reload in game, the OneConfig menu can go blank and tooltips can show under the inventory until you restart.
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+
+## Crystal Glow effects do not show on end crystals
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+
+## Name tags with a server's custom font look dark (ImmediatelyFast)
+
+Seen on 1.21.1, 1.21.11 and 26.1.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Armor bar shows on servers that hide it (Detail Armor Bar)
+
+Detail Armor Bar draws its row even when the server's resource pack makes the armor icons empty.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

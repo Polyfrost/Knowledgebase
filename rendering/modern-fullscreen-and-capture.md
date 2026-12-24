@@ -112,3 +112,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Some game capture software records a scrambled picture on OpenGL while the game itself looks fine. Seen on 1.21.11 and newer.
 
 Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+
+## Fullscreen Resolution goes back to an old value after a restart
+
+The bundled Remember My Txt writes the old resolution and refresh rate back to `options.txt` after you pick **Current**.
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.

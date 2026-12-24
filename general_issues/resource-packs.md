@@ -90,3 +90,11 @@ A pack's shader uses a word that GLSL reserves, such as `active`, `filter` or `i
 ### Solution
 
 Fixed in Polydium 1.4.47. Update (OneClient: restart the launcher), then turn your packs back on.
+
+## A resource pack will not delete ("Folder In Use")
+
+Windows says the file is open in **OpenJDK Platform binary**. That is Minecraft: the running game can keep pack files open, even for packs that are turned off.
+
+### Solution
+
+Close Minecraft fully, then delete the pack.

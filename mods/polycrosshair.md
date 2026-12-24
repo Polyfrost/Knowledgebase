@@ -31,7 +31,7 @@ The saved crosshair config is bad. In the crosshair settings, click reset to def
 
 ## Enemy crosshair never shows in Minemen duels
 
-The server puts both duel players on one team, so PolyCrosshair treats the opponent as a friend. Known bug. Fixed in the next PolyCrosshair update (after 2.0.14). Restart the launcher once it is out.
+The server puts both duel players on one team, so PolyCrosshair treats the opponent as a friend. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Resource pack crosshair has a black square behind it (1.8.9)
 
@@ -48,3 +48,15 @@ Fixed in PolyCrosshair 2.0.14. Update (OneClient: restart the launcher).
 ## Where did Invert Colors go?
 
 PolyCrosshair 2.1.0 replaced it with **Blending**. Turn Blending on and set **Blend Mode** to **Invert** for the vanilla look. Opacity now works with it too.
+
+## Friendly crosshair does not show on villagers, golems or axolotls
+
+Fixed in PolyCrosshair 2.1.1. Update (OneClient: restart the launcher).
+
+## Undo and Redo buttons stay grey in the crosshair editor
+
+Fixed in PolyCrosshair 2.1.1. Update (OneClient: restart the launcher).
+
+## Ready-made crosshairs
+
+PolyCrosshair 2.1.1 adds 56 presets, including see-through ones. Update (OneClient: restart the launcher).

@@ -29,3 +29,11 @@ Remove legacy-lwjgl3. Pylon replaces it.
 ### Solution
 
 Known bug, being fixed. Open a support ticket with the `hs_err_pid` file from the game folder.
+
+## Crash on Intel HD 3000 (`ig4icd64.dll`)
+
+`EXCEPTION_ACCESS_VIOLATION` when the first terrain is drawn in a world. The Intel driver gives Argentum a bad memory address.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with the `hs_err_pid` file from the game folder.

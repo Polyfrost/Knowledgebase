@@ -39,3 +39,17 @@ Fixed in Chatting 3.2.10. Update (OneClient: restart the launcher).
 ## Turn off the hover background and the copy and delete buttons
 
 Turn off **Hover Highlight** in the Chatting settings. Needs Chatting 3.2.10 or newer.
+
+## Chat only shows while it is open
+
+Since Chatting 3.2.10, hiding **Chat Window** in the HUD editor also hides chat until you press T. Before that, hiding it did nothing, so chat can disappear after the update if it was hidden earlier.
+
+### Solution
+
+Open the HUD editor and show **Chat Window** again. If it is not hidden, open a support ticket with your latest.log.
+
+## Chat jumps when you delete a message
+
+Clicking the delete button on a chat line moves the chat away from where you had scrolled.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -50,12 +50,17 @@ Use the mod's **Delete** / **Remove** action in the launcher, then launch once. 
 
 To clear greyed-out "Local file" cards left after deleting jars by hand, delete them from the mod card menu. To bring back a switched-off bundled mod, use the card toggle or the Enable button in the browser. If you deleted a bundled mod in the launcher, open the instance's Mods page > **Deleted** tab and click **Restore**. Verify Files does not bring it back.
 
+### A restored mod says a library is missing
+
+Restoring a bundled mod does not bring back the hidden libraries it needs, such as LibJF, Resourceful Config or ZConfig. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Hand-added copies of bundled mods
 
 A hand-added jar of a mod the pack already ships (for example a test build from a developer) causes trouble:
 
 * If you deleted the bundled jar to add yours, the bundled mod is switched off. It still updates, but stays off, so your old jar keeps loading and old bugs stay.
 * A hand-added VanillaHUD can show an update popup every launch.
+* The launcher does not update jars you added by hand.
 
 ### Solution
 
@@ -88,7 +93,7 @@ Wait for the sync to finish. Launch turns back on by itself. If it does not, res
 * **Old resource packs show up after importing from Minecraft:** the import copies every pack in the vanilla launcher's `resourcepacks` folder, including ones you no longer use. Delete them from the instance's resource packs.
 * **Share an instance:** open the instance page > Share > save as file. Tick **Include settings** to export settings too. Import that file in the launcher.
   * Share codes only work up to 50 MB. For a bigger instance, use **Save as file**.
-  * An export has mods, resource packs, shaders and settings, but no worlds. Copy the instance's `saves` folder by hand to move worlds.
+  * An export has mods, resource packs, shaders and settings, but no worlds. Copy the instance's `saves` folder by hand to move worlds, and the `xaero` folder to move Xaero's waypoints and maps.
 
 ### Imported pack keeps old versions of performance mods
 

@@ -107,3 +107,9 @@ On 1.21.11 and 26.1 to 26.3, turn on **Render Tweaks > Fishing Bobber > Hide Bob
 ## Keep Vulkan when you also play 1.8.9
 
 If 1.8.9 and a modern version share the same `.minecraft` folder, launching 1.8.9 rewrites `options.txt` and Polydium falls back to OpenGL. Use a separate game folder for 1.8.9 and for modern versions.
+
+## Tab as a hotbar key swaps the wrong slot (26.4)
+
+With a hotbar or offhand key bound to Tab, an arrow key, Enter or Space, pressing it over an item swaps the helmet or first slot instead.
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.

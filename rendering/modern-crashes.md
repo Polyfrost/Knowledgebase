@@ -267,3 +267,9 @@ Known bug. Fixed in the next Polydium update. Restart the launcher once it is ou
 Mods that read the terrain draw list, such as PvPInsight, crash the game with a shader pack on. Seen on 1.21.11, 26.1 and 26.2.
 
 Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+
+## Crash when pasting a schematic with Litematica
+
+`IndexOutOfBoundsException` in malilib `ListData.getFloatAt`. The schematic has an entity, such as an armor stand, with no saved rotation. This can happen with builds converted from Bedrock.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
