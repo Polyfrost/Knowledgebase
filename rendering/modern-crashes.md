@@ -34,48 +34,6 @@ Seen on 26.3 with Render Chest, which is bundled in SkyBlock mods like Skyblocke
 
 Fixed in Polydium 1.4.42. Update (OneClient: restart the launcher).
 
-## Crash: "Pipeline is not valid" (Vulkan)
-
-`IllegalStateException: Pipeline is not valid`, often when opening a menu (from the menu blur pass).
-
-A resource pack or mod ships a shader that does not compile on Vulkan. OpenGL skips the broken shader. Older Polydium versions crashed on Vulkan instead.
-
-### Solution
-
-Fixed in Polydium 1.4.40. Update (OneClient: restart the launcher). If you turned off Polydium, PolyBlur or other mods to get past the crash, turn them back on.
-
-If the log still shows shader errors from a resource pack, the pack is made for an older Minecraft version. For example, its `post_effect/blur.json` uses `minecraft:post/blur`, which 1.21.11 does not have. Get a version of the pack for your Minecraft version, or remove it.
-
-## Crash with Iris 1.12
-
-`java.lang.NoSuchMethodError: 'AbstractTexture net.irisshaders.iris.pbr.TextureTracker.getTexture(int)'`
-
-Iris 1.12 changed a method Polydium calls.
-
-### Solution
-
-Fixed in Polydium 1.4.35. Update (OneClient: restart the launcher), then turn Iris back on.
-
-## Crash: `NoClassDefFoundError: org/polyfrost/polydium/api/PolydiumText`
-
-`NoClassDefFoundError: org/polyfrost/polydium/api/PolydiumText` at `tektonikal.tekst.TextCache.prepare`, or a crash about a missing Polydium text method.
-
-Tekst 2.0.0 and newer needs a newer Polydium than the one loaded. This also happens with an old hand-added Polydium jar or an unreleased Polydium alpha.
-
-### Solution
-
-Update Polydium to 1.4.30 or newer (the released version, not an alpha). Remove any Polydium jar you added by hand so the bundled one loads.
-
-## Crash: `"slots" is null`
-
-`NullPointerException ... VulkanDynamicState.setSlot ... "slots" is null`
-
-A bug in Polydium 1.4.31.
-
-### Solution
-
-Fixed in Polydium 1.4.32. Update (OneClient: restart the launcher).
-
 ## Crash: "The deferred sky draws into another target than the main pass"
 
 `IllegalStateException: The deferred sky draws into another target than the main pass`, every frame in a world.
@@ -94,16 +52,6 @@ A fix is coming in the first Polydium release after 1.4.39. It falls back to the
 
 A fix is coming in the first Polydium release after 1.4.39. Update when it is out.
 
-## Random native crash on 26.2 Vulkan with NVIDIA
-
-`EXCEPTION_ACCESS_VIOLATION` with "Problematic frame: C 0x..." and no module name.
-
-An NVIDIA driver crash triggered by Polydium 1.4.30 while uploading font glyphs.
-
-### Solution
-
-Fixed in Polydium 1.4.31. Update (OneClient: restart the launcher).
-
 ## Native crash on server join with an old NVIDIA driver
 
 `EXCEPTION_ACCESS_VIOLATION` inside the NVIDIA driver (`hs_err` log). The game closes right after joining a server with no Java exception. Seen on a GeForce GT 710 with a 2020 driver.
@@ -121,7 +69,6 @@ Update the NVIDIA driver to the newest one for your card. Older Kepler cards sti
 There are a few causes:
 
 * **GPU overclock.** Laptop vendor apps like MSI Dragon Center ("Extreme Performance", core or VRAM offsets) can make the GPU unstable. Turn off the overclock or performance mode, or set core and memory offsets to 0.
-* **Polydium bug.** A device lost bug and a hang after device loss were fixed in Polydium updates (1.4.26 and a later release). Update (OneClient: restart the launcher).
 * **Linux AMD (RADV) after loading a resource pack.** Cause not pinned yet. Temporary, until the fix ships: switch the Graphics API to OpenGL. Open a support ticket with your latest.log so we can track it.
 
 ## Crash: "5s timeout reached when waiting for VK semaphore"
@@ -152,14 +99,6 @@ Melinoe's NanoVG renderer makes OpenGL calls while Polydium runs on Vulkan.
 
 Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
 
-## Crash placing a waypoint (wWaypoints)
-
-`Render type wwaypoints_depth_lines does not have OIT pipelines set up`
-
-### Solution
-
-Fixed in Polydium 1.4.23. Update (OneClient: restart the launcher).
-
 ## Game won't launch with VulkanMod installed
 
 `InvalidInjectionException`, for example in xaerolib `MixinRenderType`.
@@ -169,10 +108,6 @@ VulkanMod conflicts with Polydium, Sodium and other mods. It is on OneClient's i
 ### Solution
 
 Remove VulkanMod. To use Vulkan, go to **Video Settings > General > Graphics API** and pick **Vulkan**.
-
-## Crash: PolyReflex `VulkanQueueSubmissionMixin` failed
-
-See [PolyReflex](polyreflex.md#crash-on-startup-with-polydium-vulkan).
 
 ## Crash in Polydium `SortState` mixin with Dawn / Feather jars
 
@@ -201,22 +136,7 @@ The game crashes at launch in `atio6axx.dll` during `SDL_GL_LoadLibrary`. Seen o
 ### Solution
 
 1. Update your AMD graphics driver. This fixed it for a user.
-2. Make sure Polydium is 1.4.20 or newer (OneClient: restart the launcher).
-3. Launch the game twice. After the crash, Polydium switches to Vulkan.
-
-## Crash on CubeCraft (26.3)
-
-A Polydium bug. Fixed in a Polydium update from November 2026. Update (OneClient: restart the launcher).
-
-## Game hangs on close: "Client shutdown from post-main"
-
-`Client shutdown from post-main`
-
-Hotwire 0.9.7.3 bug with packs that have their own main menu.
-
-### Solution
-
-Fixed in Hotwire 0.9.7.4. Update (OneClient: restart the launcher).
+2. Launch the game twice. After the crash, Polydium switches to Vulkan.
 
 ## Crash in `igvk64.dll` while typing a command (Intel, Vulkan)
 

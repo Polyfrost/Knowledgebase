@@ -22,11 +22,7 @@ Set the hurt shake setting to the version you want (1.8 for the old style). **Sw
 
 ## Disable the item swing rotation
 
-Items > **Disable Swing Rotation**. Added in the release after 5.1.13. Update.
-
-## Held item position is wrong in 1.7 mode
-
-Fixed in OverflowAnimations 5.1.8. Update. It moves everyone to the AUTO mode.
+Items > **Disable Swing Rotation**.
 
 ## Swapped-to item plays the spear's stab swing (26.3)
 

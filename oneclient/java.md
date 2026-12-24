@@ -4,16 +4,6 @@ description: Fixes for Java download, setup and Java runtime crashes in the OneC
 
 # Java problems
 
-## Java download fails with a hash mismatch
-
-Errors: `hash mismatch` (sometimes says SHA-1 or sha256) on the Microsoft JDK 21 or 25 download, `java setup was cancelled`, or the launcher downloading Java over and over.
-
-Microsoft re-published its JDK files under the same name, so the launcher's checksum did not match.
-
-### Solution
-
-Fixed in OneClient 2.13.1. Update (OneClient: restart the launcher), then retry.
-
 ## Java download fails with almost no disk space
 
 Free up space on the drive, then retry the download.
@@ -39,10 +29,6 @@ The Java that OneClient installed is missing files. This happens after a PC clea
 2. Delete the `microsoft-jdk-25...` folder in `%appdata%\Polyfrost\OneClient\metadata\java\`.
 3. Open the launcher and launch. It downloads Java again.
 
-## Pinned Java (for example GraalVM) gets replaced by Microsoft Java
-
-Fixed in OneClient 2.14.1. Update (OneClient: restart the launcher). A pinned Java is now only replaced by one from the same vendor.
-
 ## JVM crash with `EXCEPTION_ACCESS_VIOLATION` on Java 25
 
 Seen on 1.21.11 on an older Intel CPU, in compiled code. Compact object headers on Java 25 trigger it.
@@ -54,7 +40,3 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Seen on 1.21.11 on a 2-core CPU with 8 GB RAM, only on Java 25.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
-
-## Windows on ARM
-
-See [Windows on ARM](windows-on-arm.md) for "No Java 25 runtime was found" and ARM64 Java problems.

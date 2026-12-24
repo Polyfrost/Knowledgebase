@@ -18,7 +18,7 @@ Add a second FPS HUD and set its format to `#low1` (1% low). Other tokens: `#low
 
 ### Solution
 
-Use the FPS HUD **Update Rate** slider (EvergreenHUD 3.10.2+), or use `#avg`. A further fix for the refresh rate is coming in the next EvergreenHUD release.
+Use the FPS HUD **Update Rate** slider, or use `#avg`.
 
 ## Keystrokes "Custom" mode only shows one "G" key
 
@@ -27,10 +27,6 @@ This is intended. Custom mode draws one key per HUD, and the default key is G.
 ### Solution
 
 Add one Keystrokes HUD per extra key and set the key and label on each. For the usual WASD layout, use Normal mode with rows.
-
-## Keystrokes HUD does not show each jump
-
-Fixed in EvergreenHUD 3.10.1. Update.
 
 ## Keystrokes HUD still shows the old key after rebinding
 
@@ -70,18 +66,6 @@ Inventory HUD settings > **Style: Vanilla** (uses your resource pack's container
 
 In the Inventory HUD designer tab, turn **Static Size** on and off again.
 
-## TPS HUD shows a wrong tick rate (for example 0.17)
-
-Fixed in EvergreenHUD 3.10.4. Update (OneClient: restart the launcher).
-
-## Position HUD shows real coordinates in the HUD editor
-
-It showed live coordinates instead of placeholders while editing, which can leak your location on stream.
-
-### Solution
-
-Fixed in EvergreenHUD 3.10.3. Update.
-
 ## Show only the Y level
 
 Add the Position HUD and turn off **Show X** and **Show Z**.
@@ -89,10 +73,6 @@ Add the Position HUD and turn off **Show X** and **Show Z**.
 ## Media Player HUD bar can't be clicked
 
 This is intended. The media bar is display only.
-
-## Arabic or right-to-left song titles show reversed in the media HUD
-
-Fixed in the EvergreenHUD release after 3.10.2. Update (OneClient: restart the launcher).
 
 ## Armor HUD
 

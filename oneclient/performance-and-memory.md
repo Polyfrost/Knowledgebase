@@ -41,14 +41,6 @@ More RAM does not add FPS. Setting it close to your total system RAM makes the P
 * **8 GB Macs (M1/M2):** set RAM to 3072 MB and keep JVM arguments empty. 4 GB leaves too little for the GPU and system. Older installs may still have a 4096 MB default saved.
 * **4 GB PCs:** set the instance max memory to about 1500 MB and close the browser and other apps. The full 26.3 pack needs about 3 GB on its own. Do not set a very low custom max heap.
 
-## Very high RAM use or freezes everywhere
-
-Older launchers used the ZGC garbage collector, which took the whole heap, and froze PCs that had little free RAM.
-
-### Solution
-
-Fixed in OneClient 2.12.1. Update (OneClient: restart the launcher). The launcher now caps the heap and picks G1 on PCs with little free RAM. Do not add custom JVM flags. Close other heavy apps to free RAM.
-
 ## Launcher memory keeps growing, huge `cluster-output.log`
 
 Flashback Extras 1.3.3 is broken on Flashback 0.50 and spams an `EditorStateMixin` error every tick. The log grows to gigabytes and the launcher keeps it in memory.

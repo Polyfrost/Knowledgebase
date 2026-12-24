@@ -56,7 +56,6 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Sodium or a Sodium add-on updated by hand | Fabric incompatible mods screen (for example "Sodium 0.9.4 incompatible with Iris 1.11.4", "Sodium Extra requires Sodium 0.9.2"), lobby breaks, crash on server join, `OcclusionCuller` mixin error | Keep the Sodium version the pack ships. Remove the hand-added Sodium or add-on and re-add it from Browse, or update Sodium, Iris and all add-ons together. |
 | Debugify or Client Commands (with ModernFix) | `MIXINEXTRAS:EXPRESSION is not a valid injection point specifier` | Known bug, being fixed. Open a support ticket with your latest.log. Remove Client Commands if it fails. Temporary, until the fix ships: put `mixinextras-fabric-0.5.5.jar` from Maven Central in the mods folder so the newer MixinExtras wins. |
 | Packed Packs | `NullPointerException` ... `Config.get()` in `packed_packs MinecraftMixin.addAdditionalFolders` | The config is empty. Delete `OneClient/.minecraft/config/packed_packs/config.json` (the shared `.minecraft`, not the instance folder). |
-| Packed Packs | Game freezes | Update Fabric API to 0.141.7 or newer. |
 | Gamma Utils | `ArithmeticException: / by zero` in `SodiumConfigBuilder` | Open `config/gammautils.json` and set `"gammaStep"` above 0 (for example 5 or 10). |
 | CIT Resewn Continuation | `NullPointerException: Components not bound yet` on the title screen | Known bug, being fixed. Open a support ticket with your latest.log. Triggered when another mod (for example HD Skins) draws an item on the title screen. |
 | Meteor Client | `NullPointerException: Components not bound yet` (AutoTool `ItemListSetting.load`) | Meteor is a cheat client. It is not supported. |
@@ -67,13 +66,11 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Immersive Portals 6.0.7 with Iris | Crash at start, `NoSuchFieldException: pipeline` in Immersive Portals' Iris support | Known incompatibility, being fixed. Open a support ticket with your latest.log. |
 | Shoulder Surfing 5.3.1 with Iris 1.12.3 | `Cannot assign shadow shader SHADOW_TRANSLUCENT to main pipeline shouldersurfing:pipeline/glint_translucent` | Fixed in Shoulder Surfing 5.4.0. Update it. |
 | Better Hitreg+ with Armor Damage Tint (1.21.11) | Black menu, or the lobby falls back to the vanilla title screen. The log shows `@Redirect conflict` and an `InjectionError` from `better-pvp.mixins.json` | Remove one of the two. Both tint armor on hit and change the same code. This is not the normal Better Hitreg mod. |
-| Distant Horizons 3.4.0 with Iris (26.3) | `Distant Horizons 3.4.0 breaks iris <1.11.99` | Downgrade Distant Horizons to 3.3.4 until a matching Iris release is out. |
 | Immersive Interfaces 0.8.3 (26.3) | Stretched streaks of GUI text and icons over the PolyPlus server list | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Voxy with Iris on Vulkan | `IllegalStateException` at `voxy.client.TimingStatistics$TimeSampler.reset` every frame | Known incompatibility, being looked at. Open a support ticket with your latest.log. Remove Voxy until then. |
 | Voxy 0.2.20-beta (26.3) | Lobby falls back to the vanilla menu, worlds fail to load, `MixinTransformerError` on Sodium `DefaultChunkRenderer` | Disable Voxy until a version for the new Sodium (0.2.21+) is out. |
 | Devonian 1.37.9 | Crash entering SkyBlock dungeons, `Cannot dereference handle with no underlying resource` | Disable Devonian until a fixed version is released. |
 | Time & Weather Changer with wWaypoints | `NullPointerException` in `wwaypoints$openSneakSettings` when opening Time & Weather Changer settings | Remove Time & Weather Changer and use PolyTime and PolyWeather instead. |
-| ItemPhysic with ItemPhysic Lite | `Pose stack not empty` | Remove the hand-added ItemPhysic. Update ItemPhysic Lite Config to 1.2.2 or newer. |
 | Cosmetica | `NoSuchElementException` in `onSubmitNametag` | Remove Cosmetica. |
 | Mine Frame Gen | `Cannot configure a surface while it is acquired` | Remove Mine Frame Gen. |
 | Frostbyte Improved Inventory | Crash on shulker tooltip (`NullPointerException`) | Remove it. |
@@ -131,7 +128,6 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Ixeris | Axiom editor panels cannot be resized, mouse jitter | Known bug, being fixed. Open a support ticket with your latest.log. |
 | Ixeris | Periodic black flashes while the game is unfocused | Known bug, being fixed. Open a support ticket with your latest.log. See [Windows issues](../general_issues/windows.md). |
 | Exordium | Hotbar, hearts and XP bar missing unless a menu is open | Fixed in VanillaHUD 3.5.24. Update (OneClient: restart the launcher). |
-| Mint (1.8.9) | HUDs freeze and menus close while typing, `NoClassDefFoundError` for `PolyItemIcon` | Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out. |
 | Keyyyyyyyy 3.2.0 (1.8.9) | Hotbar number keys stop working for a few seconds | Remove it. It turns on key repeat in game. |
 | Legacy GUI Blur with PolyBlur (1.8.9) | Inventory and screen go black | Remove Legacy GUI Blur and restart. If it still happens: Known bug, being fixed. Open a support ticket with your latest.log. |
 | Better Screens (1.8.9) | Achievement lines draw outside the window, or content is clipped | Fixed in Better Screens 4.1.1. Update (OneClient: restart the launcher). |

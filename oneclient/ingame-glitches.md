@@ -48,10 +48,6 @@ Discord does not see the game started by OneClient as Minecraft. Adding the laun
 
 While the game runs, open Discord > Settings > Registered Games, add the game process (for example "Minecraft 1.8.9") and turn on the overlay for it. A launcher fix is coming.
 
-## 1.8.9: villages and temples in different places than vanilla for the same seed
-
-Sarcio's `fast_random` option changed the world's random generator. This moves structures such as villages, temples, witch huts and ocean monuments. Terrain is not affected. Fixed in Sarcio 1.2.1, which removes that option. Update (OneClient: restart the launcher).
-
 ## Game runs on the integrated GPU on Linux
 
 See [Linux](linux.md).

@@ -68,12 +68,6 @@ PVP Optimizer adds these on purpose. Turn them off in its settings, or remove it
 
 HQ Tiers rebuilds the whole chat history each time it fetches tier data (about 300 ms stutters). Turn off its "chat stats" setting.
 
-## Hypixel text colours switch back to vanilla colours (Tekst)
-
-Tekst's **String Quads** option bakes text colour into a texture, so the Hypixel pack's text shader cannot recolour it.
-
-Fixed in Tekst 2.2.0. Update (OneClient: restart the launcher).
-
 ## SkyBlock: left click acts like middle click in chests
 
 LegacySkyblock's **Middle Click GUI Items** exclude list only matches English chest titles. In other languages, island chests are not excluded. Turn the option off, or switch the game language to English.

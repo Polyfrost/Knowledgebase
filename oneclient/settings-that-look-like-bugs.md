@@ -16,10 +16,6 @@ The launcher sets the Discord status, so it has to stay open while you play. To 
 
 Starting a Flashback recording does nothing and no replay is saved. Flashback is turned off in OneConfig's mod list. Open OneConfig, find Flashback in the mods list and turn it back on.
 
-## Game crashes right away after adding JVM arguments
-
-Some JVM flags only work on newer Java versions. For example, `-XX:+UseCompactObjectHeaders` needs Java 24 or newer, and makes the game fail to start on Java 21 (unrecognized VM option). Remove any custom JVM arguments you added in the instance settings and launch again. Only use that flag on Java 25 instances.
-
 ## Friends list empty in game
 
 A leftover `polyplus.apiUrl` JVM argument points PolyPlus at a test server. Remove it from both the instance and the global JVM arguments. An empty instance JVM argument list is filled from the global one, so check both.

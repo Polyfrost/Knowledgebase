@@ -6,7 +6,7 @@ description: Fixes for OneClient games that crash on startup, hang, or fail with
 
 ## Find the mod that crashes the game
 
-Open the instance (version) settings and run **Mod Diagnostics** (OneClient 2.14.1+). It tests your mods and names the one causing the crash. Also check [Known mod conflicts](mod-conflicts.md).
+Open the instance (version) settings and run **Mod Diagnostics**. It tests your mods and names the one causing the crash. Also check [Known mod conflicts](mod-conflicts.md).
 
 After a Mod Diagnostics run, some mod keybinds can be back on their defaults. Known bug, being fixed. Set them again in Controls.
 
@@ -64,16 +64,6 @@ Remove the Sodium you added. OneClient already ships a working one.
 
 The game will not launch after a pack update on 1.21.11. Re-add Sodium Extra to the instance, then launch.
 
-## `Pose stack not empty` crash when items drop
-
-Error: `IllegalStateException: Pose stack not empty` when you die or drop an item.
-
-The bundled ItemPhysic Lite clashes with other item-render mods you added, such as Item Scale, or full ItemPhysic with CreativeCore.
-
-### Solution
-
-Known bug. Fixed in the next ItemPhysic Lite update. Restart the launcher once it is out. Until then, remove the hand-added Item Scale / ItemPhysic / CreativeCore jars.
-
 ## Damaged or corrupt files
 
 Errors such as:
@@ -87,8 +77,8 @@ A file was damaged on disk, often after a crash, forced shutdown, or bad downloa
 ### Solution
 
 1. Open the instance settings and run **Verify Files**. It downloads damaged files again.
-2. On OneClient 2.14.0 or newer, **Verify and Repair** also clears the Fabric cache. On older versions, delete the `.fabric` folder in the instance folder.
-3. OneClient 2.14.1 also repairs corrupt Minecraft assets. OneClient 2.16.0 offers Verify Files when the game reads a damaged class, and Verify Files then also clears the cached game jar. Update the launcher.
+2. Run **Verify and Repair**. It also clears the Fabric cache.
+3. OneClient 2.16.0 offers Verify Files when the game reads a damaged class, and Verify Files then also clears the cached game jar. Update the launcher.
 4. On a flaky network, use another connection (for example a phone hotspot) for the download.
 
 If one mod keeps crashing (for example on window focus), delete it and reinstall it from the launcher.

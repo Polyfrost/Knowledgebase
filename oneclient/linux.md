@@ -57,7 +57,3 @@ Known bug, being fixed. Open a support ticket with your latest.log and a spark p
 ## 26.3 freezes or logs you out on a 4 GB machine
 
 The full 26.3 pack needs about 3 GB on its own. See [Low FPS, stutter and memory](performance-and-memory.md#how-much-ram-to-give-the-game).
-
-## "No internet connection" in the launcher
-
-See [Sign-in and network problems](sign-in-and-network.md#no-internet-connection-or-social-features-do-not-load).

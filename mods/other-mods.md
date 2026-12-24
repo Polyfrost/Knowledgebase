@@ -48,16 +48,6 @@ OneClient's ForgeCompat aims to run every Forge 1.8.9 mod, cheat-like ones inclu
 
 Forge on modern Minecraft versions is not supported.
 
-## ForgeCompat: zoom does not work on 1.8.9
-
-### Solution
-
-Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
-
-## ForgeCompat: Ears does not work
-
-Fixed in ForgeCompat 1.1.7. Update (in Prism, reimport the pack).
-
 ## ForgeCompat: Xaero's World Map stuck on "Preparing World Map" (1.8.9)
 
 The Forge Xaero's World Map stays on "Preparing World Map...", or opening waypoints from the map crashes with `NullPointerException` in `GuiWaypoints` ("this.displayedWorld is null").
@@ -92,7 +82,7 @@ Fixed in Freelook 3.0.0. Update (OneClient: restart the launcher).
 
 ## MountOpacity: hide the horse or camel head while riding
 
-Update to MountOpacity 1.2.8 or newer, then turn on **Hide Horse Head** or **Hide Camel Head**. First person only.
+Turn on **Hide Horse Head** or **Hide Camel Head**. First person only.
 
 ## MountOpacity: armor preview missing in the smithing table
 
@@ -114,10 +104,6 @@ Fixed in PolyNametag 1.5.1. Update (OneClient: restart the launcher).
 
 Fixed in PolyNametag 1.5.1. Update (OneClient: restart the launcher).
 
-## BlockHighlight: outline edges wrong or delayed (1.8.9)
-
-Fixed in BlockHighlight 2.95. Update.
-
 ## DamageTint: small white or yellow dots on the floor (1.8.9)
 
 Seen on Linux with NVIDIA. Cause unknown.
@@ -125,10 +111,6 @@ Seen on Linux with NVIDIA. Cause unknown.
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
-
-## OverflowParticles: multiplied particles stack in one spot
-
-Fixed in the next OverflowParticles release. Update.
 
 ## ChatTweaks: chat cut off at 100 characters on Hypixel (1.8.9)
 

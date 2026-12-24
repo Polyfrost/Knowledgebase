@@ -4,17 +4,9 @@ description: 1.8.9 fullscreen, borderless, alt-tab and window problems with Arge
 
 # 1.8.9 fullscreen and window issues
 
-On 1.8.9, Argentum and Pylon handle the game window. The fullscreen mode is set in **Video Settings > Fullscreen Mode** or **OneConfig > Argentum > General > Fullscreen Mode**. Since Argentum 1.1.1, **Borderless** is the default.
+On 1.8.9, Argentum and Pylon handle the game window. The fullscreen mode is set in **Video Settings > Fullscreen Mode** or **OneConfig > Argentum > General > Fullscreen Mode**. **Borderless** is the default.
 
 For crashes when entering fullscreen, see [1.8.9 crashes](legacy-crashes.md).
-
-## Crashes or hangs with NVIDIA ShadowPlay
-
-Argentum 1.1.0's default "overhanging" borderless mode breaks ShadowPlay capture.
-
-### Solution
-
-Update Argentum to 1.1.1 or newer (OneClient: restart the launcher). Borderless is the default there.
 
 ## Alt-tab goes black, "Borderless" acts like exclusive fullscreen (NVIDIA)
 

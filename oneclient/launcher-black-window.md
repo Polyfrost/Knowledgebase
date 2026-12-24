@@ -1,5 +1,5 @@
 ---
-description: Fixes for the OneClient launcher window being black, blank, laggy, missing text, covered in specks or shrunk to a tiny bar.
+description: Fixes for the OneClient launcher window being black, blank, missing text, covered in specks or shrunk to a tiny bar.
 ---
 
 # Launcher window is black or blank
@@ -41,12 +41,6 @@ Icons and the logo show, but all labels are blank. This happens on old ATI/AMD G
 ### Temporary workaround
 
 Temporary, until the fix ships: run `setx FREYA_RENDERER software` in Command Prompt, fully quit OneClient from the tray, then reopen it. Open a support ticket with your launcher log.
-
-## Launcher menus lag on Windows on ARM
-
-On Snapdragon X laptops (Adreno GPU) the launcher menus are slow. The default launcher renderer is slow on Adreno.
-
-Known bug, being fixed. Open a support ticket with your launcher log so we can track it.
 
 ## Launcher shrinks to a tiny bar after a monitor is turned off (Windows)
 

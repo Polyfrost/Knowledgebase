@@ -16,14 +16,6 @@ Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is ou
 
 Fixed in PolyPlus 2.7.7. Update (OneClient: restart the launcher).
 
-## Grey patch inside boot cosmetics
-
-The pants layer of the skin (2D, or 3D skin layers) sits outside the boot and covers its sides.
-
-### Solution
-
-Fixed in PolyPlus 2.5.4. Boots now fit over the pants layer. Update (OneClient: restart the launcher).
-
 ## Capes look stretched with WaveyCapes
 
 An unknown conflict with WaveyCapes on some setups.
@@ -51,14 +43,6 @@ Use a skin with a hat layer.
 ## Ping wheel takes a moment to open
 
 This is intended. Hold the key for 350 ms and the wheel opens.
-
-## Ping wheel invisible on 1.8.9
-
-A PolyCompose drawing bug.
-
-### Solution
-
-Update PolyCompose to a version newer than 3.0.10.
 
 ## Emote or ping wheel glass looks square
 

@@ -63,25 +63,9 @@ OneConfig draw order bug. A fix is coming in the next OneConfig release.
 
 OneConfig text HUD alignment bug, seen on 26.3. A fix is coming in the next OneConfig release.
 
-## HUD editor quirks
-
-The island swaps on hover, new HUDs are placed under the launcher bar, or the launcher shows when the editor is opened from OneConfig.
-
-### Solution
-
-Fixed in OneConfig 1.10.4. Update.
-
 ## HUD editor shortcuts use the wrong key on AZERTY
 
 Undo and the other HUD editor shortcuts follow the QWERTY key position, not the letter on your keyboard. Known bug, being fixed.
-
-## HUD positions reset after closing the game from the launcher
-
-Closing through the launcher skipped the save on shutdown.
-
-### Solution
-
-Fixed in OneConfig 1.10.1. Update.
 
 ## The same HUD layout shows on 1.8.9 and 26.x
 
@@ -98,10 +82,6 @@ This is intended. The Minecraft font snaps the UI to pixel-crisp sizes, which ro
 ### Solution
 
 To get the smaller size with Poppins, lower **Themes > GUI > UI Scale** to about 85.
-
-## Glass theme text looks wrong with the Minecraft font
-
-Fixed in OneConfig 1.10.3. Update.
 
 ## Emote wheel glass looks square
 

@@ -22,56 +22,6 @@ Fabric says VanillaHUD requires a newer OneConfig (for example 1.10.3+). An old 
 
 Delete any jars you added by hand to the mods folder and restart the launcher so the bundled versions load.
 
-## "The UI hit a rendering error and had to close" (Mint)
-
-`The UI hit a rendering error and had to close.`
-
-The log shows `NoClassDefFoundError: org/polyfrost/oneconfig/api/ui/v1/item/PolyItemIconKt`. Mint uses an API that OneConfig 1.10 removed, so its HUD preview crashes the menu. Typing in the Mods filter can trigger it, and the filter is remembered, so every reopen crashes again.
-
-### Solution
-
-Fixed in OneConfig 1.11.0. Update (OneClient: restart the launcher), then clear the Mods filter.
-
-## Grey screen with TierTagger
-
-Clicking the TierTagger tier list button gives a grey screen.
-
-### Solution
-
-Fixed in OneConfig 1.10.1. Update.
-
-## Game hangs on quit with FastQuit
-
-OneConfig's config save on shutdown blocked with FastQuit.
-
-### Solution
-
-Fixed in OneConfig 1.10.0. Update.
-
-## ModMenu or pack repository errors on 1.8.9 (Ornithe)
-
-Errors mention `ModMenuEntrypoint`, or `Mixin_PackRepository` conflicts with OSL, or the resource pack repository crashes with a newer OSL resource-loader.
-
-### Solution
-
-Fixed in OneConfig 1.10.0. Update.
-
-## Crash in NotificationsManager
-
-`NotificationsManager.mutate`
-
-### Solution
-
-Fixed in OneConfig 1.8.0. Update.
-
-## Log spam with SkyHanni or SkySoft
-
-Repeated config watcher lines in the log. OneConfig logged every config write other mods made. This is log spam only, it does not cause lag.
-
-### Solution
-
-Fixed in OneConfig 1.10.0. Update and restart the launcher.
-
 ## OneConfig "failed to download", or `ClassNotFoundException` for `OneConfigTweaker` (1.8.9 Forge)
 
 `"autoUpdate": false` in the instance's `OneConfig/OneConfig.json` stops the loader from loading OneConfig at all, so the game will not start. Known bug, being fixed.

@@ -6,14 +6,6 @@ description: 1.8.9 visual glitches with Argentum, Polydium, PolyBlur and other r
 
 Update first. In OneClient, restart the launcher so the pack picks up the latest Argentum and Polydium.
 
-## Lobby shows no terrain, or is empty
-
-The PolyPlus lobby shows only players, the tree and presents, or nothing. Argentum 1.1.0 and 1.1.1 broke the lobby terrain shader.
-
-### Solution
-
-Fixed in Argentum 1.1.2. Update (OneClient: restart the launcher).
-
 ## Black or flickering background behind inventory and pause menu (NVIDIA laptops)
 
 Seen on NVIDIA Optimus laptops. NVIDIA "Threaded optimization" breaks some of the draws Argentum uses. Argentum turns it off on its own for NVIDIA, but missed Optimus laptops.
@@ -90,7 +82,7 @@ Known bug. Fixed in the next Argentum update. Restart the launcher once it is ou
 
 ## F3 text flickers or vanishes with the pause menu open
 
-A Polydium 1.8.9 bug. Polydium 1.4.30 fixed one F3 flicker. A fix for the remaining F3 and pause menu flicker is coming in the next Polydium 1.8.9 release. Update (OneClient: restart the launcher).
+A Polydium 1.8.9 bug. A fix is coming in the next Polydium 1.8.9 release. Update (OneClient: restart the launcher).
 
 ## One-frame flash with missing terrain when pressing F5
 
@@ -114,12 +106,6 @@ This is a problem with the pack and won't be fixed in Cera. Remove the broken im
 
 Legacy Starlight computes light a tick late, so Argentum rebuilds the chunk with no light. A fix is coming in a Legacy Starlight update.
 
-## Fishing rod bobber and line appear late
-
-Sarcio's "delay close projectiles" render fix also hides the fishing bobber for its first 2 ticks.
-
-Fixed in Sarcio 1.2.1. Update (OneClient: restart the launcher).
-
 ## Wrapped chat line loses its first part (Chatting)
 
 With the Poppins chat font in Chatting 3.2.7 and Argentum, wrapped chat drops the first chunk, and copying the message is broken too. Without Argentum the wrap works.
@@ -127,12 +113,6 @@ With the Poppins chat font in Chatting 3.2.7 and Argentum, wrapped chat drops th
 ### Solution
 
 A fix is coming in the Chatting release after 3.2.8. Update when it is out.
-
-## Ping menu missing with Direct Rendering
-
-### Solution
-
-Update to PolyCompose 3.1.0 and Argentum 1.1.0, turn Direct Rendering back on and restart.
 
 ## Black dots on snow and other bright blocks with Complementary (1.8.9)
 

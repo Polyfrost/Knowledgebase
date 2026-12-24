@@ -6,12 +6,11 @@ description: Help with PolyPlus events, the Christmas lobby and the advent calen
 
 ## Christmas lobby, advent board or other event content missing
 
-There are two common causes.
+Online services are off.
 
 ### Solution
 
-* **Online services are off.** Events need online services. Go to Settings > PolyPlus > Privacy and turn **Accept Terms of Service & Privacy Policy** back on. Then restart the game.
-* **PolyPlus is outdated.** Events were added after PolyPlus 2.3.0. Update PolyPlus (OneClient: restart the launcher so it pulls the current bundle).
+Events need online services. Go to Settings > PolyPlus > Privacy and turn **Accept Terms of Service & Privacy Policy** back on. Then restart the game.
 
 ## Advent calendar door numbers flicker (1.8.9)
 

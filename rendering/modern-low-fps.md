@@ -1,18 +1,10 @@
 ---
-description: Fixes for low FPS, stutter and memory growth on 1.21.11 and 26.x with Polydium.
+description: Fixes for low FPS and stutter on 1.21.11 and 26.x with Polydium.
 ---
 
 # Low FPS and stutter (1.21.11 and 26.x)
 
 Start by making sure Polydium is up to date. In OneClient, restart the launcher. Many FPS issues below were fixed in a Polydium release. If FPS is low only in fullscreen, see [Fullscreen, alt-tab and screen capture](modern-fullscreen-and-capture.md). For PolyReflex, see [PolyReflex](polyreflex.md).
-
-## Vulkan FPS lower than other clients
-
-Older Polydium versions had slow Vulkan paths: frame present ran on the render thread, the mailbox present mode limited FPS, and AMD drivers were slow (one user went from 800 to 1300+ FPS after updating).
-
-### Solution
-
-Fixed in Polydium 1.4.24. Update (OneClient: restart the launcher).
 
 ## Vulkan much slower than OpenGL on some GPUs
 
@@ -48,22 +40,6 @@ PolyBlur motion blur (Hybrid mode) and ColorSaturation each add full-screen GPU 
 
 Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
-## 10 to 40 FPS with the Waypoints mod (26.3)
-
-The wWaypoints mod checks every player every tick.
-
-### Solution
-
-Update Polydium. It now patches the wWaypoints lag.
-
-## Big FPS drop after pressing R (Iris shader reload)
-
-Reloading Iris shaders with no shader pack active made every chunk rebuild over and over.
-
-### Solution
-
-Fixed in a Polydium update after 1.4.23. Update (OneClient: restart the launcher).
-
 ## FPS slowly drops in a world (Vulkan)
 
 FPS drops over time (for example 80 to 30). Seen on 26.3 Vulkan with an AMD iGPU. Cause unknown.
@@ -79,14 +55,6 @@ Polydium got removed by accident while adding Sodium, so the game ran on plain O
 ### Solution
 
 Reinstall Polydium and use the Vulkan backend.
-
-## Memory use grows by several GB over a session
-
-Polydium's draw buffer grew to peak demand (up to 1 GB) and never shrank. Mods like Gnetum make this worse. Seen mostly on 8 GB Macs.
-
-### Solution
-
-Fixed in Polydium 1.4.34. Update (OneClient: restart the launcher).
 
 ## Low FPS near many dropped items or other moving models (Vulkan)
 

@@ -24,10 +24,6 @@ Slipstream's macOS present path drops frames when VSync is off.
 
 Known bug. Fixed in the next Slipstream update. Restart the launcher once it is out.
 
-### Memory grows by several GB over a session
-
-Fixed in Polydium 1.4.34. Update (OneClient: restart the launcher).
-
 ### 1.8.9 menus and GUI are invisible
 
 gla needs macOS 15.4 or newer.
@@ -47,14 +43,6 @@ With gla installed, Polydium's indirect terrain drawing is slow on macOS OpenGL.
 Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
 
 ## Linux
-
-### Game and whole PC freeze, missing menu text, 0 FPS (Intel, Mesa)
-
-Seen on Intel Iris Xe with Mesa 26.x on OpenGL, with Polydium 1.4.24 and 1.4.25. The Intel Mesa driver reads a GPU buffer before Polydium finishes copying it, which hangs the GPU.
-
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
-
-**Workaround:** Temporary, until the fix ships: set **Indirect Terrain Draws** (`glIndirectTerrain`) to off in the Polydium settings. Open a support ticket with your latest.log so we can track it.
 
 ### Camera snaps back or cursor leaves the window (Wayland, Vulkan)
 
@@ -77,14 +65,6 @@ Open a support ticket with your latest.log so we can track it.
 ### Stutter on OpenGL with an old AMD GPU
 
 Polydium's fence batching misbehaves on old AMD GPUs with Mesa radeonsi. Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it. See [Low FPS and stutter](modern-low-fps.md#low-fps-or-stutter-on-opengl-fencebatch).
-
-### 1.8.9: "Unable to access address of buffer" on every server join
-
-`Unable to access address of buffer`
-
-On Linux with Java 16 or newer, 1.8.9's old networking library fails on every read, so you disconnect.
-
-**Solution:** Install Sarcio 1.2.0 or newer. It ships a fixed version.
 
 ## Android
 

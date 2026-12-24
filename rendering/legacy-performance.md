@@ -32,22 +32,6 @@ When the GPU is the limit, Argentum waits for the GPU after reading mouse input,
 
 Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
-## Input lag and low FPS in lobbies full of maps
-
-Argentum 1.1.0 drew item frame maps one by one.
-
-### Solution
-
-Fixed in Argentum 1.1.1. Update (OneClient: restart the launcher).
-
-## World load freezes for a long time at high view distance
-
-Vanilla loads all chunks at once after a view distance change, and Sarcio dropped terrain it had loaded ahead.
-
-### Solution
-
-Known bug. Fixed in the next Sarcio update. Restart the launcher once it is out.
-
 ## World load stalls while new terrain generates
 
 Singleplayer worlds on 1.8.9 can load slowly where terrain is not generated yet. A Sarcio bug. Known bug, being fixed.

@@ -1,5 +1,5 @@
 ---
-description: Microsoft sign-in, Discord linking, "No internet connection" and download errors in OneClient.
+description: Microsoft sign-in, Discord linking, connection and download errors in OneClient.
 ---
 
 # Sign-in and network problems
@@ -27,11 +27,11 @@ The page is `account.live.com/Consent/Update`. This is a problem on Microsoft's 
 
 This is Discord's own check, not OneClient. Verify your Discord account (email or phone), then try the link again, or in another browser.
 
-## "No internet connection" or social features do not load
+## Social features or the marketplace do not load
 
-Error: `No internet connection`, and socials or the marketplace do not load while normal internet works.
+Socials or the marketplace do not load while normal internet works.
 
-Your ISP blocks or cannot reach Cloudflare. The launcher's connection check and Polyfrost online services are behind Cloudflare.
+Your ISP blocks or cannot reach Cloudflare. Polyfrost online services are behind Cloudflare.
 
 ### Workaround
 

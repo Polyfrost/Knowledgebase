@@ -136,22 +136,13 @@ Switching an instance from Shared to Dedicated makes your configs, servers and w
 
 After switching an instance from Shared to Dedicated, or importing from another launcher, Litematica keeps the old folder path. In the load browser, go to the root and open the instance's `schematics` folder, or delete `last_directories` from `config/litematica/litematica_*.json`. A launcher fix is in progress.
 
-## Resource packs deleted
+## Resource packs show up switched off, under their Modrinth names
 
-* **Deleting an instance also deleted shared resource packs:** fixed in OneClient 2.11.0.
-* **Hand-added packs removed on launch:** fixed in OneClient 2.13.0.
-* **Packs with different names removed as duplicates:** fixed in OneClient 2.14.1.
-* **Packs you had show up switched off, under their Modrinth names:** known bug, being fixed. Turn them back on in the instance's resource packs.
+Known bug, being fixed. Turn them back on in the instance's resource packs.
 
-Update (OneClient: restart the launcher).
+## Local resource packs show a "?" icon and raw `§` codes in the name
 
-## Other fixed launcher bugs
-
-* **Local resource packs show a "?" icon and raw `§` codes in the name:** fixed in OneClient 2.15.0. A few packs can still show "?" on 2.15.0. Known bug, being fixed. Open a support ticket with the pack zip.
-* **"Migrate to a new instance" crashes the launcher:** fixed in OneClient 2.14.1.
-* **Game window opens at the wrong size on 1.8.9 and other old versions:** fixed in OneClient 2.13.0.
-
-Update (OneClient: restart the launcher).
+Fixed in OneClient 2.15.0. Update (OneClient: restart the launcher). A few packs can still show "?" on 2.15.0. Known bug, being fixed. Open a support ticket with the pack zip.
 
 ## Server playtime in the stats is far too low
 

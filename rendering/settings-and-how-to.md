@@ -43,7 +43,7 @@ Notes:
 
 On 26.3, vanilla turns off persistent buffer mapping on all NVIDIA OpenGL drivers, so Sodium uses its fallback path. This is expected.
 
-To change it, turn on **NVIDIA Persistent Buffers** in the Polydium settings (Polydium 1.4.38 and newer) and restart. F3 then shows "Mapped". It is off by default because it causes lag spikes on some setups, and the FPS gain on Windows was small in testing.
+To change it, turn on **NVIDIA Persistent Buffers** in the Polydium settings and restart. F3 then shows "Mapped". It is off by default because it causes lag spikes on some setups, and the FPS gain on Windows was small in testing.
 
 ## `/polydium gpuprofile` command is missing
 
@@ -80,7 +80,7 @@ Your own cape only shows if your account owns an OptiFine cape.
 
 ## Can't find Shader Packs on 1.8.9
 
-Newer PolyPlus versions (after 2.5.4) add a **Shader Packs** page to the OneClient settings when Cera is installed. Restart the launcher to update.
+Go to **Options > Shader Packs**, or the **Shader Packs** tab in Video Settings. It only shows when Cera is installed.
 
 ## Armor is invisible on 1.8.9
 
@@ -102,7 +102,7 @@ The server spawns a lightning bolt as a kill effect, and lightning brightens the
 
 ## Hide a fishing bobber hooked onto you
 
-Update RenderTweaks to 2.3.0 or newer (1.21.11 and 26.1 to 26.3), then turn on **Render Tweaks > Fishing Bobber > Hide Bobbers Hooked On You**.
+On 1.21.11 and 26.1 to 26.3, turn on **Render Tweaks > Fishing Bobber > Hide Bobbers Hooked On You**.
 
 ## Keep Vulkan when you also play 1.8.9
 
