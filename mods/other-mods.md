@@ -82,7 +82,7 @@ Fixed in Freelook 3.0.0. Update (OneClient: restart the launcher).
 
 ## MountOpacity: hide the horse or camel head while riding
 
-Turn on **Hide Horse Head** or **Hide Camel Head**. First person only.
+Turn on **Hide Horse Head** or **Hide Camel Head**. First person only. The 1.8.9 version does not have these options yet.
 
 ## MountOpacity: armor preview missing in the smithing table
 
@@ -192,9 +192,9 @@ Known bug. Fixed in the next PolyBlur update. Restart the launcher once it is ou
 
 ## ChatTweaks: game freezes for a moment when chat opens (1.8.9)
 
-With a long chat history, opening chat, changing chat settings or switching Chatting's tabs can freeze the game for up to about a second.
+With a long chat history, opening chat, changing chat settings or switching Chatting's tabs could freeze the game for up to about a second.
 
-Known bug. Fixed in the next ChatTweaks update. Restart the launcher once it is out.
+Fixed in ChatTweaks 1.2.9 and Chatting 3.2.11. Update both (OneClient: restart the launcher).
 
 ## OverflowParticles: no-clip option does nothing (1.8.9)
 
@@ -211,3 +211,22 @@ Known bug. Fixed in the next Polydium update. Restart the launcher once it is ou
 Updating from an older wWaypoints can turn its Extras on by itself. The popup then shows on servers that do not allow them.
 
 Known bug. Fixed in the next wWaypoints update. Restart the launcher once it is out.
+
+## ChatTweaks: Shift+Enter and timestamp fixes
+
+Fixed in ChatTweaks 1.2.9. Update (OneClient: restart the launcher).
+
+* **Only Show New Timestamps** sometimes hid a timestamp completely.
+* The Up key skipped messages sent with Shift+Enter or by clicking a command in chat.
+* Shift+Enter in Chatting's search box sent the half-typed message.
+* Shift+Enter ignored Chatting's command shortcuts and tab prefixes (1.8.9).
+
+## PolyNametag: your own name tag shows twice with Essential
+
+Happens on servers that draw their own name tags, with Essential's option to show your own name tag on.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Detail Armor Bar: vertical armor list with percentages
+
+This is Detail Armor Bar's own **Durability HUD**. It is not in the OneConfig HUD editor. Move it or turn it off in Detail Armor Bar's settings.

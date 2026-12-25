@@ -125,3 +125,7 @@ In Mod Menu, open AutoReconnect > Conditions and remove `disconnect.timeout` fro
 ## Show player stats in chat when a Bed Wars game starts
 
 The Mellow mod (1.8.9, on Modrinth) can do this. Turn on Stats > **Print Stats to Chat**. **Minimum BedWars FKDR** limits it to strong players.
+
+## Clear water does not work on servers (Sodium Extra)
+
+Sodium Extra only changes water fog in singleplayer and on servers that allow it. This is intended.

@@ -36,6 +36,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | totem_highlight 1.0.0 | `InvalidMixinException` (`HandledScreenMixin`) | Remove totem_highlight. |
 | HeroBot with SnapClip | Critical injection failure on `canSeeWorld` in WorldRenderer | Remove one of them. Removing SnapClip lets you keep HeroBot. |
 | Totem Party Popper with Totem Tweaks | `InjectionError ... tpp.mixins.json:TotemRenderMixin ... @ModifyConstant ... Scanned 0 targets` | Remove one of them. |
+| Totem Pop Chams 1.1.1 (26.3 and newer) | Crash when a totem pops, `Render pass color attachment count must match pipeline color target state count` | Its wireframe mode does not work on these versions. Known incompatibility, being fixed. Open a support ticket with your latest.log. |
 | polinex-loader | Game exits with `exit code 173` | Remove polinex-loader. |
 | Mods with `echoloader` | `UnsatisfiedLinkError: An Application Control policy has blocked this file` in preLaunch of mod `echoloader` | Remove that mod. It extracts an unsigned DLL that Windows blocks. |
 | Velaris.jar (mod id `clumps`) | JVM crash, `hs_err` log points at Velaris.jar | Remove Velaris.jar. |
@@ -152,6 +153,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Essential | Magenta title screen with Vulkan on macOS | Known incompatibility, being looked at. Open a support ticket with your latest.log. See [macOS issues](../general_issues/macos.md). |
 | Voxygen with Very Many Players | Voxy / Voxygen issues | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Third-party motion blur mod | Choppy or ghosted menus | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
+| Blur+ on 26.4 | Not available | Blur+ has no 26.4 version yet. |
 | crosshairindicator | Crosshair 1 px off centre | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | ReplayMod | Any ReplayMod problem, for example replays playing back wrong on some servers (Minemen) | Not supported. Use Flashback instead. |
 | Flashback Extras 1.3.3 | Broken with Flashback 0.50.0 | Remove it until it updates. |

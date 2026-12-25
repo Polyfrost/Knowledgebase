@@ -163,3 +163,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 The bundled Legacy GUI Blur leaves a render setting off after it blurs the screen. It shows only sometimes, mostly with Fast graphics.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Jacket under the chin disappears with 3D skin layers (1.8.9)
+
+Argentum draws the 3D skin layers in the wrong order, so the hat layer can hide the jacket.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -163,3 +163,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 With **Hide Reload Overlay** on, blocks show the wrong textures for a moment when a resource pack loads in a world, for example a server pack.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Blocks are black or missing, only animated blocks show (Vulkan, 1.21.11)
+
+Blocks such as water, lava, fire and sea lanterns look normal, all others are black. The cause is not known yet.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

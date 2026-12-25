@@ -23,3 +23,9 @@ The game rewrites the whole server list file while you wait. It is worst on a ha
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Crash when closing the game (macOS)
+
+A native crash in `libEOSSDK-Mac-Shipping.dylib` right after you quit. Your settings are already saved at that point.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -22,11 +22,9 @@ Open the **Chat Visuals** (Chatting) settings > General > **Chat Background Colo
 
 ## Chat tab is empty or loses old messages (1.8.9)
 
-A tab such as PARTY or GUILD shows no old messages, or they disappear after a few minutes. On 1.8.9, every message the open tab hides cuts the whole chat history back to 100 messages.
+A tab such as PARTY or GUILD showed no old messages, or they disappeared after a few minutes. On 1.8.9, every message the open tab hid cut the whole chat history back to 100 messages.
 
-### Solution
-
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Fixed in Chatting 3.2.11. Update (OneClient: restart the launcher).
 
 ## PARTY or PM tab misses some messages
 
@@ -50,6 +48,14 @@ Open the HUD editor and show **Chat Window** again. If it is not hidden, open a 
 
 ## Chat jumps when you delete a message
 
-Clicking the delete button on a chat line moves the chat away from where you had scrolled. In a chat tab, it can also do nothing or hide other messages.
+Clicking the delete button on a chat line moved the chat away from where you had scrolled. In a chat tab, it could also do nothing or hide other messages.
 
-Known bug. Fixed in the next Chatting update. Restart the launcher once it is out.
+Fixed in Chatting 3.2.11. Update (OneClient: restart the launcher).
+
+## Player heads in chat disappear when the player leaves
+
+Fixed in Chatting 3.2.11. Update (OneClient: restart the launcher).
+
+## Delete only one line of a message with Ctrl
+
+Chatting 3.2.11 removed this. The delete button now always deletes the whole message.

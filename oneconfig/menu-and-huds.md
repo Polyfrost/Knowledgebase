@@ -144,3 +144,15 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 In the menu and the HUD editor, G alone triggers the keybind when it is set to Ctrl + G.
 
 Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
+
+## HUD Scale shows 1x with Follow GUI Scale off
+
+The number is relative to the GUI scale you had when you turned **Follow GUI Scale** off, so it does not show the real scale. The HUD's size is right.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The OneConfig welcome popup shows on every launch
+
+It can also show raw text such as `oneconfig.notification.first_launch.title`. The popup opens before the config has loaded, so OneConfig does not remember that you have seen it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

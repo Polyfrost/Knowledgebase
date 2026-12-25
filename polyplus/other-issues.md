@@ -131,3 +131,13 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 EvergreenHUD's media buttons can take the clicks while the media card is hidden behind the menu.
 
 Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
+
+## Main menu breaks after clicking your avatar in the lobby (Debugify)
+
+The log shows `Compose scene for PolyPlusLobbyScreen failed` with a `NullPointerException` in Debugify. Seen on 1.21.11.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## A server warns about Debugify
+
+Some servers, such as Minemen, warn about Debugify's gameplay fixes. PolyPlus turns off the MC-231097 and MC-136249 fixes unless you enable gameplay fixes in multiplayer yourself.

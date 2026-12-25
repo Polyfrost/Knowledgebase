@@ -134,3 +134,11 @@ Since VanillaHUD 3.5.27, **Text > Size** only scales the stack counts. Use **Sca
 Hiding a HUD such as the status effects also hid what other mods draw with it.
 
 Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.
+
+## Tab list, scoreboard and held item name positions (1.8.9)
+
+* **The tab list looks wrong for the first frames each time you open it.**
+* **A scoreboard anchored to Middle Right drifts up when its height changes.**
+* **The held item name moves after every restart, even when locked.**
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
