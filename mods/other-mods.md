@@ -66,6 +66,12 @@ OneClient replaced both with BetterGamma in December 2026. It imports your old s
 
 Fixed in BetterGamma 2.3.3. Update (OneClient: restart the launcher).
 
+## BetterGamma: pink or lavender blocks during some games (1.8.9)
+
+A server boss bar that darkens the sky also tints the light while fullbright is on. Seen on Hypixel.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## BetterGamma: fullbright does not work with some resource packs (1.8.9)
 
 Packs with a custom lightmap overrode fullbright through Cera. Fixed in BetterGamma 2.3.5. Update (OneClient: restart the launcher).

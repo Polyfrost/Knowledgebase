@@ -62,6 +62,12 @@ A fix is coming in a Polydium update. Until then, use a lighter sky pack.
 
 All sound is gone after a resource pack reload. The **Record-able** mod shuts its audio down on reload and never restarts it. Known incompatibility, being looked at. Open a support ticket with your latest.log so we can track it.
 
+## Sounds slowly cut out while playing, until nothing plays
+
+A resource pack has a broken sound file, for example a hurt sound. Every time the game fails to play it, one sound slot stays taken. Once all slots are taken, new sounds stop.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Do packs moved in Packed Packs stay in the folder?
 
 Yes. Moving a pack between lists in the Packed Packs screen only changes which list it is in. The files stay in your `resourcepacks` folder.

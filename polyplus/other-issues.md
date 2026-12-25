@@ -163,3 +163,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## Dynamic FOV setting moved (1.8.9)
 
 Since PolyPlus 2.7.13 it is in Argentum Extras' **Camera Effects** settings.
+
+## Small OneClient logo on your head in the tab list (Kolify, 1.8.9)
+
+With some Kolify name styles, the OneClient badge moves onto the player head instead of next to the name.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

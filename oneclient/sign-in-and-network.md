@@ -29,6 +29,12 @@ Xbox error `2148916238`. Child accounts cannot sign in to OneClient at the momen
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+### Servers reject you after you changed your Minecraft username
+
+The launcher can keep your old name for up to a day after the change.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ### Discord linking says "you must verify your account"
 
 This is Discord's own check, not OneClient. Verify your Discord account (email or phone), then try the link again, or in another browser.

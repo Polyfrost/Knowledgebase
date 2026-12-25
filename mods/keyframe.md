@@ -18,11 +18,27 @@ You can change the keys in the settings.
 
 ## Open, edit and export a recording
 
-1. On the main menu, open **Replays** (or **Edit** on the vanilla title screen).
+1. On the main menu, open the **Replays** tab next to Singleplayer and Multiplayer (or **Edit** on the vanilla title screen). No **Replays** tab? Restart the launcher to update PolyPlus.
 2. Open the recording.
 3. Go to the **Export** tab and export. You get a normal video file, MP4 by default.
 
 Press `?` in the editor to see every shortcut.
+
+## A recording or clip does not open on my PC (`.pbrm`)
+
+`.pbrm` files are Keyframe recordings, not videos, so Windows and macOS can't play them. Open them in the game and export them as shown above.
+
+## No Edit button on the V1 main menu
+
+Keyframe's **Edit** button only shows on the vanilla title screen, and the V1 menu does not show replay buttons yet. Use the **Replays** tab in the lobby.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## "Save the kill" or "Save the combo" prompts show with Keyframe turned off
+
+Turning Keyframe off in OneConfig's mods list does not stop its clip prompts.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Where are my exported videos?
 
