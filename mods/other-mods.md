@@ -230,3 +230,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## Detail Armor Bar: vertical armor list with percentages
 
 This is Detail Armor Bar's own **Durability HUD**. It is not in the OneConfig HUD editor. Move it or turn it off in Detail Armor Bar's settings.
+
+## Detail Armor Bar: durability alerts are gone
+
+PolyPlus 2.7.13 turned them off by default, once for existing players too. To get them back, turn on **Durability Alerts** in Detail Armor Bar's settings.

@@ -34,22 +34,24 @@ If the server or proxy skips one tab completion reply, every later completion is
 
 ### Workaround
 
-Close and reopen chat to get completions back. A fix is coming in the next OneConfig release (after 1.11.1).
+Close and reopen chat to get completions back.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## SkyHanni 9.9.0 or newer does not start on 26.x
 
-SkyHanni fails to start unless the standalone Hypixel Mod API is installed. OneConfig ships an older nested copy of it.
+SkyHanni failed to start unless the standalone Hypixel Mod API was installed. OneConfig shipped an older nested copy of it.
 
-Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
+Fixed in OneConfig 1.13.0. Update (OneClient: restart the launcher).
 
 ## Controlify on/off switch does nothing
 
-On Controlify 4.0.0 and newer the on/off switch on its mod card does nothing. On older versions the controller does not come back after switching it on again.
+On Controlify 4.0.0 and newer the on/off switch on its mod card did nothing. On older versions the controller did not come back after switching it on again.
 
-Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
+Fixed in OneConfig 1.13.0. Update (OneClient: restart the launcher).
 
 ## A mod's settings reset after removing another mod
 
-A saved option that needs the removed mod made the whole config go back to defaults.
+A saved option that needs the removed mod made the whole config go back to defaults, for example DamageTint after removing OverflowAnimations.
 
-Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out. Only that option then uses its default, and its saved value comes back with the mod.
+Fixed in OneConfig 1.13.0. Update (OneClient: restart the launcher). Only that option now uses its default, and its saved value comes back with the mod.

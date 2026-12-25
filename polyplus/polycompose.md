@@ -34,4 +34,10 @@ Known bug, being fixed. Open a support ticket with your `latest.log` and a spark
 
 ## Menu blur is missing with Blur+
 
-Known bug. Fixed in the next PolyCompose update. Restart the launcher once it is out.
+Fixed in PolyCompose 3.3.0. Update (OneClient: restart the launcher).
+
+## A profiler overlay opens when you press F9
+
+Older versions put PolyCompose's profiler overlay on F9, which is also Keyframe's record key.
+
+Fixed in PolyCompose 3.3.0. Update (OneClient: restart the launcher). The overlay key is now unbound. If you use the overlay, bind **Toggle profiler overlay** in Controls again.

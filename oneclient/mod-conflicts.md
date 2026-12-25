@@ -117,6 +117,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Better Statistics Screen | Lag in the stats screen | Known bug, being fixed. Open a support ticket with a spark profile. |
 | Orbital+ 1.4 (1.21.11 and newer) | Low FPS with many players around | Known bug, being fixed. Open a support ticket with a spark profile. |
 | Litematica (1.21.11 to 26.3) | Small stutters while playing | It saves a debug file to disk when nothing changed. Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
+| Litematica with a very large schematic | Freezes when you turn the camera | It builds every newly visible part of the schematic in one frame. Known bug, being fixed. Open a support ticket with a spark profile. |
 
 ## Other problems
 
@@ -155,7 +156,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Third-party motion blur mod | Choppy or ghosted menus | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Blur+ on 26.4 | Not available | Blur+ has no 26.4 version yet. |
 | crosshairindicator | Crosshair 1 px off centre | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
-| ReplayMod | Any ReplayMod problem, for example replays playing back wrong on some servers (Minemen) | Not supported. Use Flashback instead. |
+| ReplayMod | Any ReplayMod problem, for example replays playing back wrong on some servers (Minemen) | Not supported. Use Keyframe instead. It ships with OneClient. |
 | Flashback Extras 1.3.3 | Broken with Flashback 0.50.0 | Remove it until it updates. |
 | Xaero's World Map 1.5.4 (copied from Prism) | Outdated | Update Xaero's World Map. |
 | Detail Armor Bar 5.3.2 | Wrong armor bar texture | Update to 5.3.3-beta.1. |

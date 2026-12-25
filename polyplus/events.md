@@ -48,9 +48,9 @@ The task "have 1 friend use your referral code" is for inviting new players. You
 
 If it says `No player found with that username`, the code was typed in the username box. Enter it in the separate **Referral code** box below. That box is hidden when the account already used a code or joined too long ago.
 
-The Marketplace's **Redeem code** box is for gift codes. Store discount codes go in at checkout.
+The Marketplace's **Redeem code** box takes gift codes and, since PolyPlus 2.7.13, a friend's referral code. Store discount codes go in at checkout.
 
-In the next PolyPlus update, **Add friend** shows new players where to enter a friend's code and how long they have left, says why a code can't be used, and the Marketplace's **Redeem code** box also takes a friend's referral code.
+Since PolyPlus 2.7.13, **Add friend** shows new players where to enter a friend's code and how long they have left, and says why a code can't be used.
 
 ## "Link your Discord account" task shows unchecked
 

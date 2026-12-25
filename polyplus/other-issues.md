@@ -24,11 +24,11 @@ Open Edit HUD from inside a world to see and move every element. A later OneConf
 
 ## Settings or resource packs reset after switching game versions
 
-Instances that share one `options.txt` and config can clash. A newer mod version writes settings an older one can't read, and OneConfig 1.10.4 then reset the whole file. Vanilla 26.2 also drops packs that are too new from a shared `options.txt`.
+Instances that share one `options.txt` and config can clash. A newer mod version writes settings an older one can't read, and OneConfig then reset the whole file. Vanilla 26.2 also drops packs that are too new from a shared `options.txt`.
 
 ### Solution
 
-The full reset is a known bug. Fixed in the next OneConfig update. Restart the launcher once it is out. Vanilla dropping too-new packs is vanilla behaviour: give each version its own settings.
+The full reset is fixed in OneConfig 1.13.0: only the option it can't read uses its default. Update (OneClient: restart the launcher). Vanilla dropping too-new packs is vanilla behaviour: give each version its own settings.
 
 ## Closing Customize opens the PolyPlus pause menu instead of the vanilla one
 
@@ -40,7 +40,7 @@ Pandora Launcher's instance **Security > Sandbox** setting blocks the game from 
 
 ### Solution
 
-Turn off **Sandbox** for that instance in Pandora Launcher, or play through OneClient. The next PolyPlus update shows a clear error for this.
+Turn off **Sandbox** for that instance in Pandora Launcher, or play through OneClient. A clearer error for this is being added.
 
 ## Tab list columns wider or shifted by the OneClient badge
 
@@ -78,7 +78,7 @@ XWayland ignores cursor moves while the cursor is visible. Seen on 1.21.11.
 
 Known bug, being fixed. Open a support ticket with your latest.log.
 
-## No Flashback button on the V1 main menu
+## No replay button on the V1 main menu (Keyframe, Flashback)
 
 The V1 menu does not show the buttons of replay mods. The lobby has a **Replays** tab.
 
@@ -104,7 +104,7 @@ On servers that turn off the miss penalty, the attack cooldown did not reset aft
 
 Stream Hider hid your coordinates in F3, the HUD and minimaps, also in singleplayer. Since PolyPlus 2.7.10 it no longer hides the server, your location or chat by default, including on existing installs. Update (OneClient: restart the launcher).
 
-OneConfig profiles still hid them by default. Fixed in the next PolyPlus update. Profiles where you changed Stream Hider's settings stay as they are. Restart the launcher once it is out.
+OneConfig profiles still hid them by default. Fixed in PolyPlus 2.7.13. Update (OneClient: restart the launcher). Profiles where you changed Stream Hider's settings stay as they are.
 
 If you still see `[hidden]` after that, open Stream Hider's settings and turn off its coordinate hiding options.
 
@@ -128,9 +128,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## Main menu or lobby buttons cannot be clicked where the media card is
 
-EvergreenHUD's media buttons can take the clicks while the media card is hidden behind the menu.
+EvergreenHUD's media buttons took the clicks while the media card was hidden behind the menu.
 
-Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
+Fixed in PolyPlus 2.7.13. Update (OneClient: restart the launcher).
 
 ## Main menu breaks after clicking your avatar in the lobby (Debugify)
 
@@ -141,3 +141,25 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## A server warns about Debugify
 
 Some servers, such as Minemen, warn about Debugify's gameplay fixes. PolyPlus turns off the MC-231097 and MC-136249 fixes unless you enable gameplay fixes in multiplayer yourself.
+
+## The game window jumps to the front while you are AFK
+
+After about 3 minutes in a world without input, PolyPlus starts a quiet profile and brings the game window to the front.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Settings menu freezes when opening the Resource Packs section
+
+Opening the section scans every resource pack at once. With many packs or a slow CPU the game freezes for a few seconds.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Wrong items, or walking through blocks, after cancelling a server join (1.8.9)
+
+If you cancel a slow join and then join another server, 1.8.9 can finish both. You end up in the second world with the first server's inventory. Joining a second server while the first is still connecting does the same.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it. To get out of it, disconnect and join again.
+
+## Dynamic FOV setting moved (1.8.9)
+
+Since PolyPlus 2.7.13 it is in Argentum Extras' **Camera Effects** settings.

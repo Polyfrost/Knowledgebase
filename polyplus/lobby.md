@@ -77,7 +77,7 @@ The lobby copied Essential's own Back and Refresh buttons. Back re-opened the lo
 
 ### Solution
 
-Known bug. Fixed in the next PolyPlus and PolyCompose updates. Restart the launcher once they are out.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Discover button greyed out in the lobby (Essential)
 

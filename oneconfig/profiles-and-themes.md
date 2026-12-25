@@ -22,7 +22,9 @@ Open the Profiles page, open the header menu, choose **Import profile...** and p
 
 ## Keybinds reset when switching profiles (1.8.9)
 
-Switching profiles did not refresh the Minecraft binding of OneConfig keybinds. A fix is coming in the next OneConfig release.
+Switching profiles does not refresh the Minecraft binding of OneConfig keybinds.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## A custom theme in custom-themes.json disappears or edits are lost
 

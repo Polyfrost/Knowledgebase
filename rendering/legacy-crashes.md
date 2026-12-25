@@ -37,3 +37,9 @@ Known bug, being fixed. Open a support ticket with the `hs_err_pid` file from th
 ### Solution
 
 Known bug, being fixed. Open a support ticket with the `hs_err_pid` file from the game folder.
+
+## Crash with Bliss shaders on macOS
+
+The game closes with a `SIGSEGV` in `AppleMetalOpenGLRenderer` (`setTexturesAndSamplersInternal`) when a world loads. Bliss uses more texture slots than the Mac's OpenGL driver handles in old-style shaders. Other packs that use as many can crash the same way.
+
+Known bug, being fixed. Open a support ticket with your latest.log and the `hs_err_pid` file from the game folder.

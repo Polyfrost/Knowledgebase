@@ -11,6 +11,7 @@ The menu key is **Right Shift**.
 ### Solution
 
 * Press Right Shift in game.
+* On the title screen the key works since OneConfig 1.13.0. Before that, open a world first.
 * If nothing opens, make sure all bundled mods are turned on in the launcher's mods tab, then restart.
 * Custom instances without OneConfig have no menu. Install OneConfig there, or create a new OneClient instance. The main menu lobby comes from PolyPlus, so install that too if you want the lobby.
 * A fresh install made while bundles were down can be missing these mods. Create a new instance.
@@ -53,15 +54,21 @@ Fixed in OneConfig 1.11.3 with VanillaHUD 3.5.25: hearts and armor now draw unde
 
 ## HUD drawn over the tab list or chat with Gnetum
 
-Gnetum's cached HUD and the OneConfig HUD layer draw in the wrong order. A fix is coming in the next OneConfig, VanillaHUD and Gnetum releases. Update when they are out.
+Gnetum's cached HUD and the OneConfig HUD layer drew in the wrong order. Fixed in OneConfig 1.10.0. Update (OneClient: restart the launcher).
+
+If it still happens, for example on 1.21.1, open a support ticket with your latest.log.
 
 ## HUD drawn behind the Mods button
 
-OneConfig draw order bug. A fix is coming in the next OneConfig release.
+OneConfig draw order bug.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Text HUD background misaligned or HUD position drifts
 
-OneConfig text HUD alignment bug, seen on 26.3. A fix is coming in the next OneConfig release.
+OneConfig text HUD alignment bug, seen on 26.3.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## HUD editor shortcuts use the wrong key on AZERTY
 
@@ -85,7 +92,9 @@ To get the smaller size with Poppins, lower **Themes > GUI > UI Scale** to about
 
 ## Emote wheel glass looks square
 
-The wheel used the theme's corner shape, so it turned square with Square or Soft corners. Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
+The wheel uses the theme's corner shape, so it turns square with Square or Soft corners.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## F3 debug screen draws over the OneConfig menu
 
@@ -125,9 +134,9 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 
 ## Old key still works after clearing or changing a keybind
 
-After clearing or changing a OneConfig keybind, the old key still triggers it.
+After clearing or changing a OneConfig keybind, the old key still triggered it.
 
-Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
+Fixed in OneConfig 1.13.0. Update (OneClient: restart the launcher).
 
 ## Reset a HUD's position
 
@@ -141,9 +150,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## OneConfig key reacts to only part of its combo
 
-In the menu and the HUD editor, G alone triggers the keybind when it is set to Ctrl + G.
+In the menu and the HUD editor, G alone triggered the keybind when it was set to Ctrl + G.
 
-Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
+Fixed in OneConfig 1.13.0. Update (OneClient: restart the launcher).
 
 ## HUD Scale shows 1x with Follow GUI Scale off
 
@@ -156,3 +165,15 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 It can also show raw text such as `oneconfig.notification.first_launch.title`. The popup opens before the config has loaded, so OneConfig does not remember that you have seen it.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Unbind a key
+
+Since OneConfig 1.13.0, hover the keybind field and click the ×, or press Escape while setting the key. Backspace and Delete can now be bound as keys.
+
+## Hide the OneConfig button in the pause menu
+
+Since OneConfig 1.13.0 there is a switch for it in OneConfig's **Preferences**.
+
+## Hide HUDs behind the OneConfig menu
+
+Turn on **Hide HUD in Menu** in OneConfig's settings (OneConfig 1.13.0 and newer).
