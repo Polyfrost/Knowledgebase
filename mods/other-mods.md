@@ -189,3 +189,25 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## PolyBlur: motion blur does not show on some Intel GPUs
 
 Known bug. Fixed in the next PolyBlur update. Restart the launcher once it is out.
+
+## ChatTweaks: game freezes for a moment when chat opens (1.8.9)
+
+With a long chat history, opening chat, changing chat settings or switching Chatting's tabs can freeze the game for up to about a second.
+
+Known bug. Fixed in the next ChatTweaks update. Restart the launcher once it is out.
+
+## OverflowParticles: no-clip option does nothing (1.8.9)
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+
+## ItemPhysic Lite: memory use grows with dropped items (1.8.9)
+
+Every dropped item leaves a little memory behind, so long sessions use more and more.
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+
+## wWaypoints: "Disabled on this server: non-vanilla sneak features"
+
+Updating from an older wWaypoints can turn its Extras on by itself. The popup then shows on servers that do not allow them.
+
+Known bug. Fixed in the next wWaypoints update. Restart the launcher once it is out.

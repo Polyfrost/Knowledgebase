@@ -23,6 +23,12 @@ Errors: a 404 during login, or `MinecraftProfile ... 404`.
 
 The page is `account.live.com/Consent/Update`. This is a problem on Microsoft's side and it hits other launchers too. Try again in a few hours.
 
+### Child account cannot sign in
+
+Xbox error `2148916238`. Child accounts cannot sign in to OneClient at the moment.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ### Discord linking says "you must verify your account"
 
 This is Discord's own check, not OneClient. Verify your Discord account (email or phone), then try the link again, or in another browser.

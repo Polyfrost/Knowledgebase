@@ -34,6 +34,8 @@ gla needs macOS 15.4 or newer.
 
 ColorSaturation's full-screen pass at Retina resolution with uncapped FPS makes the fanless M1 Air GPU-bound, so frames come unevenly.
 
+ColorSaturation 1.3.7 costs less FPS on 1.8.9. Update (OneClient: restart the launcher). The stutter can also happen with the effect off.
+
 Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ### Low FPS on macOS with OpenGL and gla

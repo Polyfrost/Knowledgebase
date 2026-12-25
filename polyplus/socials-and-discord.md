@@ -56,7 +56,7 @@ Known bug, being fixed. The rest of the fix is on the server, so no mod update i
 
 ## Party voice silent and friends cannot join your world (macOS)
 
-Seen with very large mod lists (500+ mods). Voice and world hosting stop working on macOS when the game has more than about 1000 files open.
+Seen with very large mod lists (500+ mods). Voice and world hosting stop working on macOS when the game has more than about 1000 files open. Joining a friend times out, then a screen says "the EOS SDK is shutting down".
 
 ### Solution
 

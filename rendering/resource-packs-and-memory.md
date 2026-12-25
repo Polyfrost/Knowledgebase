@@ -77,3 +77,11 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 The pack has core shaders made for an older Minecraft version, for example an old `rendertype_text_see_through`. They load without an error but draw nothing. Seen on 1.21.11, 26.1 and 26.2.
 
 Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+
+## All packs turn off: `Could not resolve explicit texture` (Polytone)
+
+`Could not resolve explicit texture at location ...`, then `Caught error loading resourcepacks, removing all selected resourcepacks`. One pack has a Polytone colormap that points to a texture it does not contain. A reload in a world then turns off every pack. Seen on 1.21.11.
+
+### Solution
+
+Remove the pack that names the missing texture in the log, then turn the others back on. A Polydium fix that keeps the other packs on is being worked on.

@@ -128,6 +128,12 @@ Event Viewer shows NVIDIA "unable to recover from a kernel exception". The cause
 
 Make a brand new 1.8.9 instance with nothing copied from the old one.
 
+## Forge 1.7.10 does not start: `commons-lang3` fails to download
+
+The download link for `commons-lang3` 3.3.2 in our Forge 1.7.10 files is broken (404).
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Game will not launch, nothing obvious in the log
 
 Update your GPU driver and launch again.

@@ -151,3 +151,15 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Detail Armor Bar draws its row even when the server's resource pack makes the armor icons empty.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Black screen on 26.3 (AMD, Vulkan)
+
+The game runs, but the picture is black. Seen on an RX 6700 XT with Polydium 1.5.0.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Terrain flashes wrong textures after a pack reload
+
+With **Hide Reload Overlay** on, blocks show the wrong textures for a moment when a resource pack loads in a world, for example a server pack.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -31,3 +31,7 @@ Since PolyCompose 3.1.2 the Inventory HUD draws every slot separately. That is a
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your `latest.log` and a spark profile so we can track it.
+
+## Menu blur is missing with Blur+
+
+Known bug. Fixed in the next PolyCompose update. Restart the launcher once it is out.

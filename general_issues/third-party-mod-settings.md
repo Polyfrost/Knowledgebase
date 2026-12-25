@@ -121,3 +121,7 @@ Dynamic FPS **Run garbage collector** (off by default) forces a full garbage col
 The AutoReconnect mod (arrf) skips timeouts by default, with or without PolyPlus. You only get its manual Reconnect button.
 
 In Mod Menu, open AutoReconnect > Conditions and remove `disconnect.timeout` from **Condition Keys**.
+
+## Show player stats in chat when a Bed Wars game starts
+
+The Mellow mod (1.8.9, on Modrinth) can do this. Turn on Stats > **Print Stats to Chat**. **Minimum BedWars FKDR** limits it to strong players.

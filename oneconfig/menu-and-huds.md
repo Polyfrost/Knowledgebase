@@ -138,3 +138,9 @@ Open the HUD editor, right-click the HUD and choose **Reset position**.
 With a fractional GUI scale from Precise GUI Scale, HUDs draw too big and the hotbar can go off screen.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## OneConfig key reacts to only part of its combo
+
+In the menu and the HUD editor, G alone triggers the keybind when it is set to Ctrl + G.
+
+Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.

@@ -125,3 +125,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 A world made with the default settings on the Create World screen can have structures off, even though the switch shows on. Seen on 26.4.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it. Until then, type a world name before you create the world, which sets structures correctly.
+
+## Main menu or lobby buttons cannot be clicked where the media card is
+
+EvergreenHUD's media buttons can take the clicks while the media card is hidden behind the menu.
+
+Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.

@@ -62,3 +62,7 @@ Fixed in PolyCrosshair 2.1.1. Update (OneClient: restart the launcher).
 ## Ready-made crosshairs
 
 PolyCrosshair 2.1.1 adds 56 presets, including see-through ones. Update (OneClient: restart the launcher).
+
+## Stuck on the loading screen and packs turned off with VulkanMod (1.21.1)
+
+Known bug. Fixed in the next PolyCrosshair update. Restart the launcher once it is out.

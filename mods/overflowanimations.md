@@ -14,7 +14,7 @@ OverflowAnimations > Other > **Hit Color Style**.
 
 ## Where are the "viewmodel" settings?
 
-The options do not use the word "viewmodel", so search finds nothing. Open OverflowAnimations > **Custom Item Size and Position**: Item Offset, Rotation and Scale X/Y/Z, Scale Hand With Item, First Person Item Positions.
+The options do not use the word "viewmodel", so search finds nothing. From the next OverflowAnimations update, searching for it works. Open OverflowAnimations > **Custom Item Size and Position**: Item Offset, Rotation and Scale X/Y/Z, Scale Hand With Item, First Person Item Positions.
 
 ## Screen shake and swing style on 1.21+
 
@@ -108,5 +108,9 @@ Known bug. Fixed in the next OverflowAnimations update. Restart the launcher onc
 ## Server armor textures look wrong while a player is hurt
 
 The hurt tint replaced the special armor shaders some server packs use.
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## 2D dropped items vanish for half of every spin
 
 Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.

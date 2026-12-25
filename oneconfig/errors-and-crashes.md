@@ -47,3 +47,9 @@ Known bug. Fixed in the next OneConfig update. Restart the launcher once it is o
 On Controlify 4.0.0 and newer the on/off switch on its mod card does nothing. On older versions the controller does not come back after switching it on again.
 
 Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
+
+## A mod's settings reset after removing another mod
+
+A saved option that needs the removed mod made the whole config go back to defaults.
+
+Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out. Only that option then uses its default, and its saved value comes back with the mod.

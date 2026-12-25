@@ -38,6 +38,8 @@ Known incompatibility, being looked at. Open a support ticket with your latest.l
 
 PolyBlur motion blur (Hybrid mode) and ColorSaturation each add full-screen GPU passes every frame, even when idle. One NVIDIA laptop went from 318 to 464 FPS with both off.
 
+ColorSaturation 1.3.7 needs one pass less on 1.8.9. Update (OneClient: restart the launcher).
+
 Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## FPS slowly drops in a world (Vulkan)
