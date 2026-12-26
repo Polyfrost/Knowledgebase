@@ -49,3 +49,7 @@ Known bug. Fixed in the next Simple Voice Chat update (2.7.0). Restart the launc
 ## Slow server join
 
 See [Windows issues](windows.md#slow-server-join-from-dns).
+
+## Disconnected from PVPHQ with `Failed to decode packet 'clientbound/minecraft:key'`
+
+PVPHQ is using an older snapshot version of Velocity that lets players on Minecraft 26.4 join but sends invalid packets, therefore players get kicked with `Failed to decode packet 'clientbound/minecraft:key'` whenever they are transferred to a different lobby. This is not OneClient's fault, it happens on a vanilla 26.4 client too. PolyPlus lets players on 26.4.1 join 26.4 servers, including PVPHQ, but does not fix server bugs.
