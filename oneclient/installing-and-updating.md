@@ -43,12 +43,11 @@ It can update itself from there.
 
 ## Downloads are very slow or stuck
 
-Some network routes to the download servers are slow.
+Some network routes to the download servers are slow. Try Cloudflare 1.1.1.1 / WARP, then download again.
 
-1. Update to OneClient 2.11.0 or newer and restart the launcher. It downloads in parallel and is much faster.
-2. If downloads still stall, try Cloudflare 1.1.1.1 / WARP, then download again.
+If small files work but libraries and art fail on every try, the network may freeze each connection after about 16 KB. Known bug, being fixed: the launcher will continue such downloads in small pieces. Open a support ticket with the launcher log.
 
-For download errors and "No internet connection", see [Sign-in and network problems](sign-in-and-network.md).
+For other download errors, see [Sign-in and network problems](sign-in-and-network.md).
 
 ## Library download count stops short (for example 43/47)
 
@@ -91,3 +90,7 @@ If the newest log there is old, check the legacy folder:
 * Linux: `~/.local/share/oneclient/logs`
 
 **Game log** (`latest.log`): `%appdata%\Polyfrost\OneClient\.minecraft\logs` on Windows. This is the shared game folder. Instances with their own folder have a `logs` folder in the instance directory.
+
+## OneForAll is not OneClient
+
+OneForAll is a fork made by other people, not by Polyfrost. We can't help with it. Download OneClient from [polyfrost.org/projects/oneclient](https://polyfrost.org/projects/oneclient).

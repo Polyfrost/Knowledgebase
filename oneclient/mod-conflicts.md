@@ -17,15 +17,28 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Legacy OptiFabric | 1.8.9 JVM crash (`hs_err_pid` file) | Remove it. The launcher warns about it; do not pick "Install anyway". |
 | HitColorX | Game will not load | Remove HitColorX. |
 | SimpleNicknames | Crash on startup | Remove SimpleNicknames. |
+| a mod that just makes the game more annoying (Ragebait Edition) 1.57 (26.4.1) | Crash at startup, with `a_mod_that_just_makes_the_game_more_annoying` in the first error | Remove it. It clashes with Entity Texture Features while that loads its settings. |
+| ChunkDebug 2.9.1 | Crash in the PolyPlus lobby when the window is resized, `"dimensions" is null` in `ChunkDebugMap.loadDimensions` | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | Glowing Emissive Ores (`geo_mod`) | Crash | Remove it. |
 | QuickDraw (macOS) | `NoSuchMethodError` for names like `...$polydium_$md$...` or `...$fabric-particles-v1_$md$...`, or `Ticking Particle` | Remove QuickDraw and relaunch. |
 | HitColorX with CookeyMod | Stuck on the loading screen, `Duplicate bind name Sampler1` | Remove HitColorX (or CookeyMod). Both add the same sampler to the armor shader. |
 | SimpleNicknames with Noxesium | `IncompatibleClassChangeError: ... GameProfile ... not permitted subclass of ... Identity` | Remove SimpleNicknames. It bundles its own Adventure API. |
-| Krypton with e4mc | `MixinTransformerError` / `Critical injection failure` on `ServerLoginPacketListenerImpl`, or `@Redirect conflict. Skipping krypton` | Remove Krypton (or e4mc). Both redirect the same login code. |
+| Geyser-Fabric with LibJF | `NoClassDefFoundError` for a `cloud` `minecraft-extras` class, game closes at startup (26.2, 26.3) | Known incompatibility, being fixed. Open a support ticket with your latest.log. |
+| Krypton with e4mc | `MixinTransformerError` / `Critical injection failure` on `ServerLoginPacketListenerImpl`, or `@Redirect conflict. Skipping krypton` | Both redirect the same login code. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
+| Custom Scoreboard 1.14.2 with SkyBlock Item List (26.2, 26.3) | Crash on startup with a crafting recipe in the item list favorites | Fixed: OneClient went back to Custom Scoreboard 1.14.1. Restart the launcher. |
+| A Good Place (26.4.1) | Game will not launch, it asks for Minecraft 26.4 | Fixed in OneClient. Restart the launcher. |
+| SpecSpoof 1.4.2 with rose_bush 2.0.0 (1.21.11) | `NoClassDefFoundError` for a `rose_bush` class, game does not start | Remove SpecSpoof until it updates. It needs classes that rose_bush 2.0.0 no longer has. |
+| VexBot 3.3.59 | Singleplayer worlds do not load | It clashes with Very Many Players. Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
+| TxFastLoad 1.0.0 | Black window at startup, after the loading bar | It clashes with PolyPlus's startup screen. Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
+| Sogar PvP Aqua resource pack | Name tags above other players are hidden, a little visible when sneaking | The pack has an outdated text shader. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
+| Natural Motion Blur with OBS game capture (Vulkan) | `VK_ERROR_DEVICE_LOST` crash mid-game while OBS is open | Remove Natural Motion Blur and use the bundled PolyBlur instead. |
+| Throwing Disc | Cannot join servers | Remove Throwing Disc. |
+| Carpet PVP | Sword blocking pose or right-click animation looks wrong | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Spatial GUI | Crash on startup (`spatialGUI$pokeHand` in `HandRendererMixin`), or crash when a server transfers you | The startup crash is fixed in Spatial GUI 1.13.2-hotfix (26.3). Update Spatial GUI. If it still crashes, remove it. |
 | totem_highlight 1.0.0 | `InvalidMixinException` (`HandledScreenMixin`) | Remove totem_highlight. |
 | HeroBot with SnapClip | Critical injection failure on `canSeeWorld` in WorldRenderer | Remove one of them. Removing SnapClip lets you keep HeroBot. |
 | Totem Party Popper with Totem Tweaks | `InjectionError ... tpp.mixins.json:TotemRenderMixin ... @ModifyConstant ... Scanned 0 targets` | Remove one of them. |
+| Totem Pop Chams 1.1.1 (26.3 and newer) | Crash when a totem pops, `Render pass color attachment count must match pipeline color target state count` | Its wireframe mode does not work on these versions. Known incompatibility, being fixed. Open a support ticket with your latest.log. |
 | polinex-loader | Game exits with `exit code 173` | Remove polinex-loader. |
 | Mods with `echoloader` | `UnsatisfiedLinkError: An Application Control policy has blocked this file` in preLaunch of mod `echoloader` | Remove that mod. It extracts an unsigned DLL that Windows blocks. |
 | Velaris.jar (mod id `clumps`) | JVM crash, `hs_err` log points at Velaris.jar | Remove Velaris.jar. |
@@ -51,7 +64,6 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Sodium or a Sodium add-on updated by hand | Fabric incompatible mods screen (for example "Sodium 0.9.4 incompatible with Iris 1.11.4", "Sodium Extra requires Sodium 0.9.2"), lobby breaks, crash on server join, `OcclusionCuller` mixin error | Keep the Sodium version the pack ships. Remove the hand-added Sodium or add-on and re-add it from Browse, or update Sodium, Iris and all add-ons together. |
 | Debugify or Client Commands (with ModernFix) | `MIXINEXTRAS:EXPRESSION is not a valid injection point specifier` | Known bug, being fixed. Open a support ticket with your latest.log. Remove Client Commands if it fails. Temporary, until the fix ships: put `mixinextras-fabric-0.5.5.jar` from Maven Central in the mods folder so the newer MixinExtras wins. |
 | Packed Packs | `NullPointerException` ... `Config.get()` in `packed_packs MinecraftMixin.addAdditionalFolders` | The config is empty. Delete `OneClient/.minecraft/config/packed_packs/config.json` (the shared `.minecraft`, not the instance folder). |
-| Packed Packs | Game freezes | Update Fabric API to 0.141.7 or newer. |
 | Gamma Utils | `ArithmeticException: / by zero` in `SodiumConfigBuilder` | Open `config/gammautils.json` and set `"gammaStep"` above 0 (for example 5 or 10). |
 | CIT Resewn Continuation | `NullPointerException: Components not bound yet` on the title screen | Known bug, being fixed. Open a support ticket with your latest.log. Triggered when another mod (for example HD Skins) draws an item on the title screen. |
 | Meteor Client | `NullPointerException: Components not bound yet` (AutoTool `ItemListSetting.load`) | Meteor is a cheat client. It is not supported. |
@@ -62,13 +74,11 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Immersive Portals 6.0.7 with Iris | Crash at start, `NoSuchFieldException: pipeline` in Immersive Portals' Iris support | Known incompatibility, being fixed. Open a support ticket with your latest.log. |
 | Shoulder Surfing 5.3.1 with Iris 1.12.3 | `Cannot assign shadow shader SHADOW_TRANSLUCENT to main pipeline shouldersurfing:pipeline/glint_translucent` | Fixed in Shoulder Surfing 5.4.0. Update it. |
 | Better Hitreg+ with Armor Damage Tint (1.21.11) | Black menu, or the lobby falls back to the vanilla title screen. The log shows `@Redirect conflict` and an `InjectionError` from `better-pvp.mixins.json` | Remove one of the two. Both tint armor on hit and change the same code. This is not the normal Better Hitreg mod. |
-| Distant Horizons 3.4.0 with Iris (26.3) | `Distant Horizons 3.4.0 breaks iris <1.11.99` | Downgrade Distant Horizons to 3.3.4 until a matching Iris release is out. |
 | Immersive Interfaces 0.8.3 (26.3) | Stretched streaks of GUI text and icons over the PolyPlus server list | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Voxy with Iris on Vulkan | `IllegalStateException` at `voxy.client.TimingStatistics$TimeSampler.reset` every frame | Known incompatibility, being looked at. Open a support ticket with your latest.log. Remove Voxy until then. |
 | Voxy 0.2.20-beta (26.3) | Lobby falls back to the vanilla menu, worlds fail to load, `MixinTransformerError` on Sodium `DefaultChunkRenderer` | Disable Voxy until a version for the new Sodium (0.2.21+) is out. |
 | Devonian 1.37.9 | Crash entering SkyBlock dungeons, `Cannot dereference handle with no underlying resource` | Disable Devonian until a fixed version is released. |
 | Time & Weather Changer with wWaypoints | `NullPointerException` in `wwaypoints$openSneakSettings` when opening Time & Weather Changer settings | Remove Time & Weather Changer and use PolyTime and PolyWeather instead. |
-| ItemPhysic with ItemPhysic Lite | `Pose stack not empty` | Remove the hand-added ItemPhysic. Update ItemPhysic Lite Config to 1.2.2 or newer. |
 | Cosmetica | `NoSuchElementException` in `onSubmitNametag` | Remove Cosmetica. |
 | Mine Frame Gen | `Cannot configure a surface while it is acquired` | Remove Mine Frame Gen. |
 | Frostbyte Improved Inventory | Crash on shulker tooltip (`NullPointerException`) | Remove it. |
@@ -103,14 +113,28 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Krypton | Hard freezes on servers | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Legacy Dynamic FPS (1.8.9) | FPS problems when the window is unfocused | Remove it. It clashes with the client's own background FPS handling. |
 | StableFPS | Uneven frames or lag spikes, `Method overwrite conflict for limitDisplayFPS` in the log | Remove StableFPS. Polydium and Ixeris already do frame pacing and off-thread input, and it replaces their frame limiter. |
+| ParaMax | FPS far lower than in other launchers with the same mods | ParaMax's frame pacer holds frames back. Remove ParaMax. Polydium and Ixeris already do frame pacing. |
 | Blur+ | Big FPS drop with inventory or chat open | Known bug, being fixed. Open a support ticket with a spark profile. |
+| BetterGrassify (26.4) | Low FPS | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Better Statistics Screen | Lag in the stats screen | Known bug, being fixed. Open a support ticket with a spark profile. |
+| Orbital+ 1.4 (1.21.11 and newer) | Low FPS with many players around | Known bug, being fixed. Open a support ticket with a spark profile. |
+| Litematica (1.21.11 to 26.3) | Small stutters while playing | It saves a debug file to disk when nothing changed. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
+| Litematica with a very large schematic | Freezes when you turn the camera | It builds every newly visible part of the schematic in one frame. Known bug, being fixed. Open a support ticket with a spark profile. |
+| Litematica with a very large schematic (Vulkan) | Very low FPS, garbage on screen, or `VK_ERROR_OUT_OF_DEVICE_MEMORY` | The schematic's block outlines can fill the GPU memory. Known bug, being fixed. Open a support ticket with your latest.log. |
 
 ## Other problems
 
 | Mod | Symptom | Fix |
 | --- | --- | --- |
-| Krypton together with e4mc | Cannot join or open singleplayer worlds | Remove Krypton. |
+| Raw Input Buffer with Ixeris | Camera locks and will not turn, menus still work | Remove Raw Input Buffer. Ixeris already does the same job, and OneClient now blocks the pair. |
+| Stella 1.0.8 (26.4) | Dragging items across slots gets stuck until you press the other mouse button | A bug in Stella on 26.4. Known incompatibility, being fixed. Open a support ticket with your latest.log. |
+| FastServerPings (1.21.11 and newer) | Every saved server shows Offline in the Servers page, even though you can join them | FastServerPings' own pinger fails on some networks. Run `/fastping togglefastping` to use the normal pinger. A Polydium fallback for this is being added. |
+| Krypton together with e4mc | Cannot join or open singleplayer worlds | Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
+| LibrGetter 4.0.1 | Vanilla title screen instead of the PolyPlus lobby, `Lobby scene tick failed` in the log | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
+| PvPInsight alpha.16.1 and alpha.17 (1.21.11) | On PvPHQ, "Loading terrain..." and "Reconfiguring..." repeat forever after a server switch | Remove PvPInsight. The loop stops without it. |
+| BetterNickname 1.2.0 (Forge, 1.8.9) | Missing from the mods list, `NoClassDefFoundError` for `ReceivePacketEvent` in the log | ForgeCompat does not support it yet. Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
+| Better Night Vision 1.0.4 (1.21.1, 1.21.11) | Crash when the camera has night vision and you do not, for example in a replay | Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
+| HyInfo 3.4.0 (1.8.9) | Tab list names, stats and heads do not line up | Fixed: OneClient went back to HyInfo 3.3.2. Restart the launcher. |
 | Nvidium | Low FPS | Remove Nvidium and use Polydium's Vulkan renderer instead. |
 | gla (macOS older than 15.4) | 1.8.9 menus and GUI are invisible | Update macOS to 15.4 or newer. On older macOS: Known bug, being fixed. Open a support ticket with your latest.log. |
 | BestSaturation resource pack | Armor trims look grey on 26.x | Disable the pack. It replaces the trim textures. |
@@ -121,9 +145,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Ixeris | Axiom editor panels cannot be resized, mouse jitter | Known bug, being fixed. Open a support ticket with your latest.log. |
 | Ixeris | Periodic black flashes while the game is unfocused | Known bug, being fixed. Open a support ticket with your latest.log. See [Windows issues](../general_issues/windows.md). |
 | Exordium | Hotbar, hearts and XP bar missing unless a menu is open | Fixed in VanillaHUD 3.5.24. Update (OneClient: restart the launcher). |
-| Mint (1.8.9) | HUDs freeze and menus close while typing, `NoClassDefFoundError` for `PolyItemIcon` | Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out. |
 | Keyyyyyyyy 3.2.0 (1.8.9) | Hotbar number keys stop working for a few seconds | Remove it. It turns on key repeat in game. |
-| Legacy GUI Blur with PolyBlur (1.8.9) | Inventory and screen go black | Remove Legacy GUI Blur and restart. If it still happens: Known bug, being fixed. Open a support ticket with your latest.log. |
+| Legacy GUI Blur with PolyBlur (1.8.9) | Inventory and screen go black | Known bug, being fixed. Open a support ticket with your latest.log. |
 | Better Screens (1.8.9) | Achievement lines draw outside the window, or content is clipped | Fixed in Better Screens 4.1.1. Update (OneClient: restart the launcher). |
 | Smooth Loading Screen with Screencapper | Screenshots on every world switch | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Impact Frames (older versions) | PolyPlus lobby GUI hidden | Update Impact Frames to 1.2.1.9-IMBLIND or newer. |
@@ -132,16 +155,17 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | OpSec Enhanced | Disconnect with `Rendersystem called from wrong thread` on server transfer | Remove OpSec Enhanced. |
 | tcdcommons 5.1.0 (Better Statistics Screen) | Disconnect on Minehut server switch | Known bug, being fixed. Open a support ticket with your latest.log. |
 | LabyVoice 0.15.0 | Empty panel on the title screen | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
-| NotSoEssential | Essential's buttons break | Remove NotSoEssential until a fixed release is out. |
+| NotSoEssential | Essential's buttons break, or the friends tab is gone | Remove NotSoEssential until a fixed release is out. It removes the friends tab on purpose. |
 | Essential | Magenta title screen with Vulkan on macOS | Known incompatibility, being looked at. Open a support ticket with your latest.log. See [macOS issues](../general_issues/macos.md). |
 | Voxygen with Very Many Players | Voxy / Voxygen issues | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Third-party motion blur mod | Choppy or ghosted menus | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
+| Blur+ on 26.4 | Not available | Blur+ has no 26.4 version yet. |
 | crosshairindicator | Crosshair 1 px off centre | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
-| ReplayMod | Any ReplayMod problem, for example replays playing back wrong on some servers (Minemen) | Not supported. Use Flashback instead. |
+| ReplayMod | Any ReplayMod problem, for example replays playing back wrong on some servers (Minemen) | Not supported. Use Keyframe instead. It ships with OneClient. |
 | Flashback Extras 1.3.3 | Broken with Flashback 0.50.0 | Remove it until it updates. |
 | Xaero's World Map 1.5.4 (copied from Prism) | Outdated | Update Xaero's World Map. |
 | Detail Armor Bar 5.3.2 | Wrong armor bar texture | Update to 5.3.3-beta.1. |
-| No Miss 1.0 and SpearSwapper (1.21.11) | The spear swap key does nothing when you are not aiming at a mob | No Miss cancels attack clicks at air, which also cancels the spear lunge. Press **N** to turn No Miss off, or remove it. Its fixed version 1.1 is only for 26.2 and newer. |
+| No Miss 1.0 and SpearSwapper (1.21.11) | The spear swap key does nothing when you are not aiming at a mob | No Miss cancels attack clicks at air, which also cancels the spear lunge. Press **N** to turn No Miss off until it is fixed. No Miss 1.1 fixes it, but only for 26.2 and newer. A fix for older versions is being added to Polydium. |
 
 ## Unofficial mod builds
 
@@ -151,4 +175,4 @@ An old, unofficial Meteor Client build was found on an account that got hacked. 
 
 If the launcher says **Fabric incompatible mods** after an update, check for jars you added by hand, such as a test build a developer sent you. Old versions of PolyCompose, OneConfig or PolyPlus in the mods folder block the newer bundled ones. Delete the hand-added jar and restart the launcher.
 
-Old test or debug jars also cause odd crashes, mixin errors, unmet dependencies (for example `OneConfig 1.11.2 needs polycompose >= 3.1.5`) and very low FPS, since debug builds are slower. Keep only one jar per mod (for example only one Polydium), turn the bundled copies back on and use the normal release. On 1.8.9, an old Argentum test jar next to the bundled Cera 1.3.1 crashes every launch (`NameTagBatchMixin`). Ask support for a rebuilt jar if you still need one.
+Old test or debug jars also cause odd crashes, mixin errors, unmet dependencies (for example `OneConfig 1.11.2 needs polycompose >= 3.1.5`) and very low FPS, since debug builds are slower. Keep only one jar per mod (for example only one Polydium), turn the bundled copies back on and use the normal release. On 1.8.9, an old Argentum test jar next to the bundled Cera 1.3.1 crashes every launch (`NameTagBatchMixin`). A Cera jar older than 1.3.1 does not start with the bundled Custom Block Highlight 2.98. Ask support for a rebuilt jar if you still need one.

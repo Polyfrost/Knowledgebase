@@ -48,16 +48,6 @@ OneClient's ForgeCompat aims to run every Forge 1.8.9 mod, cheat-like ones inclu
 
 Forge on modern Minecraft versions is not supported.
 
-## ForgeCompat: zoom does not work on 1.8.9
-
-### Solution
-
-Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
-
-## ForgeCompat: Ears does not work
-
-Fixed in ForgeCompat 1.1.7. Update (in Prism, reimport the pack).
-
 ## ForgeCompat: Xaero's World Map stuck on "Preparing World Map" (1.8.9)
 
 The Forge Xaero's World Map stays on "Preparing World Map...", or opening waypoints from the map crashes with `NullPointerException` in `GuiWaypoints` ("this.displayedWorld is null").
@@ -76,6 +66,12 @@ OneClient replaced both with BetterGamma in December 2026. It imports your old s
 
 Fixed in BetterGamma 2.3.3. Update (OneClient: restart the launcher).
 
+## BetterGamma: pink or lavender blocks during some games (1.8.9)
+
+A server boss bar that darkens the sky also tints the light while fullbright is on. Seen on Hypixel.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## BetterGamma: fullbright does not work with some resource packs (1.8.9)
 
 Packs with a custom lightmap overrode fullbright through Cera. Fixed in BetterGamma 2.3.5. Update (OneClient: restart the launcher).
@@ -92,7 +88,7 @@ Fixed in Freelook 3.0.0. Update (OneClient: restart the launcher).
 
 ## MountOpacity: hide the horse or camel head while riding
 
-Update to MountOpacity 1.2.8 or newer, then turn on **Hide Horse Head** or **Hide Camel Head**. First person only.
+Turn on **Hide Horse Head** or **Hide Camel Head**. First person only. The 1.8.9 version does not have these options yet.
 
 ## MountOpacity: armor preview missing in the smithing table
 
@@ -106,9 +102,17 @@ Fixed in PolyNametag 1.4.0. Update (OneClient: restart the launcher) and remove 
 
 Vanilla draws the flames closer to the camera than the name, so they hide it. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
-## BlockHighlight: outline edges wrong or delayed (1.8.9)
+## PolyNametag: name tags look dim with ImmediatelyFast
 
-Fixed in BlockHighlight 2.95. Update.
+Fixed in PolyNametag 1.5.1. Update (OneClient: restart the launcher).
+
+## PolyNametag: your own name tag shows when the server hides it
+
+Fixed in PolyNametag 1.5.1. Update (OneClient: restart the launcher).
+
+## PolyNametag: your own name tag is missing, or shows your real name while nicked
+
+PolyNametag 1.5.2 fixes your own name tag missing on servers that hide it without drawing their own, and shows your nickname when a server has you nicked. Update (OneClient: restart the launcher).
 
 ## DamageTint: small white or yellow dots on the floor (1.8.9)
 
@@ -118,17 +122,15 @@ Seen on Linux with NVIDIA. Cause unknown.
 
 Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
 
-## OverflowParticles: multiplied particles stack in one spot
-
-Fixed in the next OverflowParticles release. Update.
-
 ## ChatTweaks: chat cut off at 100 characters on Hypixel (1.8.9)
 
-1.8.9 limits chat to 100 characters. Hypixel accepts 256. **Extended Chat Length** in ChatTweaks (1.8.9, on by default) allows 256 on Hypixel. It is coming in the next ChatTweaks release.
+1.8.9 limits chat to 100 characters. Hypixel accepts 256. **Extended Chat Length** in ChatTweaks (1.8.9, on by default) allows 256 on Hypixel. Needs ChatTweaks 1.2.7 or newer. Update (OneClient: restart the launcher).
 
 ### Kicked when sending a long command (1.8.9)
 
-ChatTweaks 1.2.5 allows commands over 100 characters on every server, but most servers only accept 100 from 1.8.9 and kick you. Known bug, being fixed. Until then, keep commands such as `/r` under 100 characters.
+ChatTweaks 1.2.5 allows commands over 100 characters on every server, but most servers only accept 100 from 1.8.9 and kick you.
+
+Fixed in ChatTweaks 1.2.7. Update (OneClient: restart the launcher).
 
 ## Better Screens: no fractional or custom GUI scale (1.8.9)
 
@@ -136,8 +138,105 @@ Better Screens **Container GUI Scale** only takes whole numbers, and vanilla 1.8
 
 ## AutoText: macros with Ctrl, Alt or Shift do not fire (1.8.9)
 
-AutoText 0.1.2 checks the wrong key codes for modifier keys on 1.8.9. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+AutoText 0.1.2 checks the wrong key codes for modifier keys. It also happens on 26.3 and newer. Fixed in AutoText 0.1.3. Update (OneClient: restart the launcher).
 
 ## Very Many Players (VMP): slowed for one extra tick after a teleport out of a cobweb
 
 VMP skips the move that clears the cobweb slowdown. Some server anticheats flag this. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## ChatTweaks: FPS drops while dragging chat sliders
+
+Every step of sliders such as Chat Text Size re-wraps the whole saved chat history. FPS is normal again after you let go. Seen on 1.21.11.
+
+Fixed in ChatTweaks 1.2.7. Update (OneClient: restart the launcher).
+
+## PolyZoom: zoom does nothing (1.8.9)
+
+With PolyZoom 1.0.5, the mod can be off while its card in the OneConfig mods list still looks on. The zoom key then does nothing, whatever you bind it to.
+
+Fixed in PolyZoom 1.0.6. Update (OneClient: restart the launcher).
+
+## BetterHurtCam: camera always tilts the same way (1.8.9)
+
+1.8.9 servers do not send the direction of a hit, so the direction-based tilt looks the same as the old one.
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## TierTagger: game stuck while launching
+
+TierTagger downloads its tier lists during startup and waits with no time limit. If its server does not answer, the game never gets to the menu.
+
+Fixed in Polydium 1.5.0: the game no longer waits for TierTagger's server. Update (OneClient: restart the launcher).
+
+## ChatTweaks: play a sound when someone says your name
+
+Turn on **Mention Ping**. Needs ChatTweaks 1.2.8 or newer.
+
+## PolyNametag: bars at the edges of name tags with Essential
+
+Seen with the name tag background turned off. Fixed in PolyNametag 1.5.3. Update (OneClient: restart the launcher).
+
+## Quickplay: `/qp` says "Unknown command" (1.8.9)
+
+Quickplay 2.0.8 fails to start on the Java version OneClient uses, so its commands are never added.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## SoundFix: block sounds play almost only in one ear (1.8.9)
+
+SoundFix uses a newer sound library that moves sounds to the left or right much harder than vanilla 1.8.9. It happens even with **Directional Audio** off.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## PolyNametag: your own name tag shows while you are invisible
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## PolyBlur: motion blur does not show on some Intel GPUs
+
+Known bug. Fixed in the next PolyBlur update. Restart the launcher once it is out.
+
+## ChatTweaks: game freezes for a moment when chat opens (1.8.9)
+
+With a long chat history, opening chat, changing chat settings or switching Chatting's tabs could freeze the game for up to about a second.
+
+Fixed in ChatTweaks 1.2.9 and Chatting 3.2.11. Update both (OneClient: restart the launcher).
+
+## OverflowParticles: no-clip option does nothing (1.8.9)
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+
+## ItemPhysic Lite: memory use grows with dropped items (1.8.9)
+
+Every dropped item leaves a little memory behind, so long sessions use more and more.
+
+Fixed in O-ItemPhysicLite 1.1.3. Update (OneClient: restart the launcher).
+
+## wWaypoints: "Disabled on this server: non-vanilla sneak features"
+
+Updating from an older wWaypoints can turn its Extras on by itself. The popup then shows on servers that do not allow them.
+
+Known bug. Fixed in the next wWaypoints update. Restart the launcher once it is out.
+
+## ChatTweaks: Shift+Enter and timestamp fixes
+
+Fixed in ChatTweaks 1.2.9. Update (OneClient: restart the launcher).
+
+* **Only Show New Timestamps** sometimes hid a timestamp completely.
+* The Up key skipped messages sent with Shift+Enter or by clicking a command in chat.
+* Shift+Enter in Chatting's search box sent the half-typed message.
+* Shift+Enter ignored Chatting's command shortcuts and tab prefixes (1.8.9).
+
+## PolyNametag: your own name tag shows twice with Essential
+
+Happens on servers that draw their own name tags, with Essential's option to show your own name tag on.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Detail Armor Bar: vertical armor list with percentages
+
+This is Detail Armor Bar's own **Durability HUD**. It is not in the OneConfig HUD editor. Move it or turn it off in Detail Armor Bar's settings.
+
+## Detail Armor Bar: durability alerts are gone
+
+PolyPlus 2.7.13 turned them off by default, once for existing players too. To get them back, turn on **Durability Alerts** in Detail Armor Bar's settings.

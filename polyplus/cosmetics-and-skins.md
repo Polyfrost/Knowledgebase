@@ -10,27 +10,17 @@ Emotes stay in the idle pose in the preview and in the world. **Cosmetics > Cosm
 
 ### Solution
 
-Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Legs show through boots while walking or sneaking
 
-Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
-
-## Grey patch inside boot cosmetics
-
-The pants layer of the skin (2D, or 3D skin layers) sits outside the boot and covers its sides.
-
-### Solution
-
-Fixed in PolyPlus 2.5.4. Boots now fit over the pants layer. Update (OneClient: restart the launcher).
+Fixed in PolyPlus 2.7.7. Update (OneClient: restart the launcher).
 
 ## Capes look stretched with WaveyCapes
 
-An unknown conflict with WaveyCapes on some setups.
+OneClient replaced Wavey Capes with Better Cloaks, which animates capes itself. Restart the launcher to get it.
 
-### Solution
-
-Known bug, being fixed. Open a support ticket with your `latest.log` so we can track it.
+If you added Wavey Capes yourself, remove it, since Better Cloaks already does the same job.
 
 ## Essential sweater shows skin layers over it
 
@@ -52,32 +42,26 @@ Use a skin with a hat layer.
 
 This is intended. Hold the key for 350 ms and the wheel opens.
 
-## Ping wheel invisible on 1.8.9
-
-A PolyCompose drawing bug.
-
-### Solution
-
-Update PolyCompose to a version newer than 3.0.10.
-
 ## Emote or ping wheel glass looks square
 
-The wheel used the theme's corner shape, so it turned square with a square-corner theme.
+The wheel uses the theme's corner shape, so it turns square with a square-corner theme.
 
 ### Solution
 
-Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Head icons show the default or old skin
 
 The small 2D heads in the PolyPlus menus show the default skin, or keep the old skin after you change it. The 3D model is right. Seen on 26.4.
 
-* **Default or old skin on 26.4:** known bug, being fixed. Open a support ticket with your latest.log.
-* **Your own head shows the previous account after switching accounts:** known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
+* **Default skin on 26.4:** fixed in PolyPlus 2.7.7 with PolyCompose 3.2.2. Update (OneClient: restart the launcher).
+* **Old skin after you change it:** known bug, being fixed. Open a support ticket with your latest.log.
+* **Your own head shows the previous account after switching accounts:** fixed in OneConfig 1.13.0. Update (OneClient: restart the launcher).
+* **Default skin, or a skin the server gave you, stays after leaving a server:** fixed in PolyCompose 3.3.0. Update (OneClient: restart the launcher).
 
 ## Alt account skin does not change
 
-The mods `skinchanger` and `secureskins` keep the old skin.
+The mods `skinchanger` and `secureskins` keep the old skin. Stream Hider also keeps the skin of the first account you played on during that game session.
 
 ### Solution
 
@@ -103,4 +87,18 @@ Turn off "hide skin" in Simple Nick Hider.
 
 ## Unequipping a glove pair only removes one glove
 
-Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
+Fixed in PolyPlus 2.7.7. Update (OneClient: restart the launcher).
+
+## Classic (wide arm) skin turns slim
+
+The bundled Black Bar Concealer changes a classic skin to slim when the outer pixels of its arms are empty.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## OptiFine, MinecraftCapes or Cosmetica capes missing from the Capes page
+
+PolyPlus 2.8.0 removed those sections. Better Cloaks now shows capes from outside cape services. It ships with OneClient, and its section on the Capes page has a button that opens its settings.
+
+## Minecraft cape shows instead of a cape from another cape mod
+
+Fixed in PolyPlus 2.8.0. Update (OneClient: restart the launcher).

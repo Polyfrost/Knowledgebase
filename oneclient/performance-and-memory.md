@@ -41,14 +41,6 @@ More RAM does not add FPS. Setting it close to your total system RAM makes the P
 * **8 GB Macs (M1/M2):** set RAM to 3072 MB and keep JVM arguments empty. 4 GB leaves too little for the GPU and system. Older installs may still have a 4096 MB default saved.
 * **4 GB PCs:** set the instance max memory to about 1500 MB and close the browser and other apps. The full 26.3 pack needs about 3 GB on its own. Do not set a very low custom max heap.
 
-## Very high RAM use or freezes everywhere
-
-Older launchers used the ZGC garbage collector, which took the whole heap, and froze PCs that had little free RAM.
-
-### Solution
-
-Fixed in OneClient 2.12.1. Update (OneClient: restart the launcher). The launcher now caps the heap and picks G1 on PCs with little free RAM. Do not add custom JVM flags. Close other heavy apps to free RAM.
-
 ## Launcher memory keeps growing, huge `cluster-output.log`
 
 Flashback Extras 1.3.3 is broken on Flashback 0.50 and spams an `EditorStateMixin` error every tick. The log grows to gigabytes and the launcher keeps it in memory.
@@ -56,6 +48,10 @@ Flashback Extras 1.3.3 is broken on Flashback 0.50 and spams an `EditorStateMixi
 ### Workaround
 
 Remove Flashback Extras until it is updated. Delete the huge `cluster-output.log` in the instance folder.
+
+## Launcher uses all memory on startup
+
+Fixed in OneClient launcher 2.16.1. Restart the launcher to update it.
 
 ## Keyboard and mouse freeze together for a moment (1.21.11)
 
@@ -83,3 +79,15 @@ Spark comes with OneClient. Do not add a second spark jar. If `/sparkc` says `No
 3. Run `/sparkc profiler stop` and send the link from chat.
 
 If the link does not load, stop with `/sparkc profiler stop --save-to-file` and send the `.sparkprofile` file from `config/spark`. See also [Spark logs](../diagnosing_issues/spark.md).
+
+## Slow start on weak CPUs (1.21.1 and 1.21.11)
+
+StackDeobfuscator, which makes crash reports readable, builds its name cache while mods load. On a 2-core CPU this can add about 20 seconds to startup.
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Regular lag spikes when Mojang's servers are slow or blocked
+
+The game fetches Mojang's server block list. When that fails, it retries on the render thread, so every retry freezes the game for a moment. Common on networks that block or slow Mojang's hosts.
+
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).

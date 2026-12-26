@@ -1,16 +1,28 @@
 ---
-description: How to turn off Keyframe's clip popups and recording, and where its keys are.
+description: How to record, edit and export replays with Keyframe, turn off its clip popups and recording, and known issues.
 ---
 
 # Keyframe
 
-Keyframe is Polyfrost's own recording and replay mod. It ships with OneClient. It isn't part of PolyPlus, and it isn't Flashback or ReplayMod. Its settings are in OneConfig: press Right Shift and open Keyframe.
+Keyframe is Polyfrost's own recording and replay mod. It isn't part of PolyPlus, and it isn't Flashback or ReplayMod. Its settings are in OneConfig: press Right Shift and open Keyframe.
+
+Keyframe records your game so you can edit it and export videos without leaving Minecraft. It ships in OneClient's Utility bundle on every supported version since December 25, 2026. If you don't have it, restart the launcher and check that the mod is on.
+
+It replaces Flashback in OneClient's bundles. You can still add Flashback yourself.
+
+## Record
+
+* Press **F9** to start or stop, or use the buttons in the pause menu.
+* The recording keeps going when you switch servers.
+* Press **F8** to save the last few seconds as a clip, even when you are not recording (Shadow Replay). Press it twice to save twice as much.
+
+You can change the keys in the settings.
 
 ## Turn off the "Save the combo?" popup
 
 Keyframe watches for highlights and offers a clip of them. Press Y to save it or N to skip it.
 
-To stop the popups, open Keyframe's settings, go to **Shadow Replay > Highlights** and turn off **Clip combos** and **Clip kills**. **Clip bed breaks** is off by default.
+To stop the popups, open Keyframe's settings, go to **Shadow Replay > Highlights** and turn off **Clip combos** and **Clip kills** (this also covers final kills). **Clip bed breaks** is off by default. Since Keyframe 1.0.2 the popup also has a **Don't show again** button for that kind of clip. Update (OneClient: restart the launcher).
 
 To get fewer combo popups instead, raise **Combo hits** in the same place. The default is 5 hits in a row.
 
@@ -18,6 +30,98 @@ To get fewer combo popups instead, raise **Combo hits** in the same place. The d
 
 Shadow Replay keeps the last few seconds of gameplay so they can be saved as a clip with F8. Turn off **Shadow Replay** in Keyframe's settings to stop it. This also stops the highlight popups.
 
-## Start or stop a recording
+## It records, but no "Recording" shows on screen
 
-Press F9, or use the buttons next to the pause menu. Recordings and clips open from "Edit" on the title screen.
+The Recording HUD is probably turned off. Open OneConfig and turn on the **Recording HUD** card in the mods list. The recording itself still works without it.
+
+## Pressing the record key does nothing
+
+If you turned Keyframe on while already in a world, leave and join again. It can only start recording in a world you joined with the mod on.
+
+## Open, edit and export a recording
+
+1. On the main menu, open the **Replays** tab next to Singleplayer and Multiplayer (or **Edit** on the vanilla title screen). No **Replays** tab? Restart the launcher to update PolyPlus.
+2. Open the recording.
+3. Go to the **Export** tab and export. You get a normal video file, MP4 by default.
+
+Press `?` in the editor to see every shortcut.
+
+## A recording or clip does not open on my PC (`.pbrm`)
+
+`.pbrm` files are Keyframe recordings, not videos, so Windows and macOS can't play them. Open them in the game and export them as shown above.
+
+## No Edit button on the V1 main menu
+
+Keyframe's **Edit** button only shows on the vanilla title screen, and the V1 menu does not show replay buttons yet. Use the **Replays** tab in the lobby.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## "Save the kill" or "Save the combo" prompts show with Keyframe turned off
+
+Turning Keyframe off in OneConfig's mods list does not stop its clip prompts. Turn off the prompts themselves as shown in [Turn off the "Save the combo?" popup](#turn-off-the-save-the-combo-popup).
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Crash when a replay shows the Controls search (Controlling)
+
+`StackOverflowError` in `AutoCompletingEditBox$DelegatingConsumers` while playing a recording in which you searched in the Key Binds screen. Seen with the bundled Controlling and Searchables.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Opening a clip ends with "The server sent an invalid packet"
+
+The log shows `referenced unrecognized signature id`, sometimes followed by `Could not replay frame at tick ...` with `ClosedChannelException`. A clip that starts in the middle of a session does not have the older signed chat messages it refers to. Seen on 1.21.11.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+Leaving the server when you open a recording or clip is normal.
+
+## A server's resource pack stays on after closing a replay
+
+Closing a replay at a point where no player is loaded, such as its main menu part, can leave the recorded server's pack on, also in singleplayer. Joining and leaving a world clears it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The picture is cropped while exporting (1.8.9)
+
+While exporting on 1.8.9, the preview is drawn at the export size, so it looks zoomed in and cut off in a smaller window. The exported video is normal.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Keyframe settings go back after closing a replay
+
+If the recording contains changes to Keyframe's own settings, closing the replay undoes what you changed while it was open, such as the export size or frame rate.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Editor shortcuts do not match my keyboard (AZERTY)
+
+The recording keys can be changed in Keyframe's settings. The editor's own shortcuts are fixed and follow the US layout, so on AZERTY they are on other keys than the ones shown.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Where are my recordings and clips?
+
+Recordings are in `keyframe/recordings` and clips are in `keyframe/clips` in the instance folder. The **Open folder** button on the Replays page opens the recordings folder only. A recording is finished when you leave the world, so its file is incomplete until then.
+
+## Where are my exported videos?
+
+In `keyframe/exports` in the instance folder. The folder button in the editor's top bar opens it. You can pick another output folder in the Export tab under **More settings**.
+
+## F9 opens a profiler overlay instead of recording
+
+PolyCompose's profiler overlay used F9 in older versions. Fixed in PolyCompose 3.3.0. Update (OneClient: restart the launcher).
+
+## Freeze every 5 minutes while recording
+
+Much shorter since Keyframe 1.0.1. Update (OneClient: restart the launcher).
+
+Still seeing lag spikes with Keyframe? Open a support ticket with your latest.log and a spark profile taken while it lags.
+
+## Fixed in Keyframe 1.0.2
+
+Update (OneClient: restart the launcher).
+
+* **Mobs are slightly out of place after skipping around a long recording (1.21.11 and newer).**
+* **A clip is lost when the game lags while Shadow Replay saves it.**
+* **The game sometimes freezes for up to 30 seconds when leaving a world.**

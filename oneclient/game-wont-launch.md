@@ -6,7 +6,9 @@ description: Fixes for OneClient games that crash on startup, hang, or fail with
 
 ## Find the mod that crashes the game
 
-Open the instance (version) settings and run **Mod Diagnostics** (OneClient 2.14.1+). It tests your mods and names the one causing the crash. Also check [Known mod conflicts](mod-conflicts.md).
+Open the instance (version) settings and run **Mod Diagnostics**. It tests your mods and names the one causing the crash. Also check [Known mod conflicts](mod-conflicts.md).
+
+After a Mod Diagnostics run, some mod keybinds can be back on their defaults. Known bug, being fixed. Set them again in Controls.
 
 ## Fabric "Incompatible mods" after adding jars by hand
 
@@ -62,16 +64,6 @@ Remove the Sodium you added. OneClient already ships a working one.
 
 The game will not launch after a pack update on 1.21.11. Re-add Sodium Extra to the instance, then launch.
 
-## `Pose stack not empty` crash when items drop
-
-Error: `IllegalStateException: Pose stack not empty` when you die or drop an item.
-
-The bundled ItemPhysic Lite clashes with other item-render mods you added, such as Item Scale, or full ItemPhysic with CreativeCore.
-
-### Solution
-
-Known bug. Fixed in the next ItemPhysic Lite update. Restart the launcher once it is out. Until then, remove the hand-added Item Scale / ItemPhysic / CreativeCore jars.
-
 ## Damaged or corrupt files
 
 Errors such as:
@@ -85,8 +77,8 @@ A file was damaged on disk, often after a crash, forced shutdown, or bad downloa
 ### Solution
 
 1. Open the instance settings and run **Verify Files**. It downloads damaged files again.
-2. On OneClient 2.14.0 or newer, **Verify and Repair** also clears the Fabric cache. On older versions, delete the `.fabric` folder in the instance folder.
-3. OneClient 2.14.1 also repairs corrupt Minecraft assets. OneClient 2.16.0 offers Verify Files when the game reads a damaged class, and Verify Files then also clears the cached game jar. Update the launcher.
+2. Run **Verify and Repair**. It also clears the Fabric cache.
+3. OneClient 2.16.0 offers Verify Files when the game reads a damaged class, and Verify Files then also clears the cached game jar. Update the launcher.
 4. On a flaky network, use another connection (for example a phone hotspot) for the download.
 
 If one mod keeps crashing (for example on window focus), delete it and reinstall it from the launcher.
@@ -114,6 +106,8 @@ A third-party antivirus (for example Bitdefender) locked or quarantined mod file
 
 On Windows 11, the game fails to start because Smart App Control blocks a native library, for example `lwjgl_vma.dll` on 26.2 or LWJGL files on 1.8.9.
 
+The crash on 1.21.11 and 26.1 when it blocks `spirv-cross.dll` is fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
+
 ### Workaround
 
 Turn off Smart App Control (Windows Security > App & browser control > Smart App Control). It cannot be turned back on without reinstalling Windows.
@@ -133,6 +127,12 @@ Event Viewer shows NVIDIA "unable to recover from a kernel exception". The cause
 ### Workaround
 
 Make a brand new 1.8.9 instance with nothing copied from the old one.
+
+## Forge 1.7.10 does not start: `commons-lang3` fails to download
+
+The download link for `commons-lang3` 3.3.2 in our Forge 1.7.10 files is broken (404).
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Game will not launch, nothing obvious in the log
 

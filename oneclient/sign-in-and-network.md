@@ -1,5 +1,5 @@
 ---
-description: Microsoft sign-in, Discord linking, "No internet connection" and download errors in OneClient.
+description: Microsoft sign-in, Discord linking, connection and download errors in OneClient.
 ---
 
 # Sign-in and network problems
@@ -23,15 +23,27 @@ Errors: a 404 during login, or `MinecraftProfile ... 404`.
 
 The page is `account.live.com/Consent/Update`. This is a problem on Microsoft's side and it hits other launchers too. Try again in a few hours.
 
+### Child account cannot sign in
+
+Xbox error `2148916238`. Child accounts cannot sign in to OneClient at the moment.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+### Servers reject you after you changed your Minecraft username
+
+The launcher can keep your old name for up to a day after the change.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ### Discord linking says "you must verify your account"
 
 This is Discord's own check, not OneClient. Verify your Discord account (email or phone), then try the link again, or in another browser.
 
-## "No internet connection" or social features do not load
+## Social features or the marketplace do not load
 
-Error: `No internet connection`, and socials or the marketplace do not load while normal internet works.
+Socials or the marketplace do not load while normal internet works.
 
-Your ISP blocks or cannot reach Cloudflare. The launcher's connection check and Polyfrost online services are behind Cloudflare.
+Your ISP blocks or cannot reach Cloudflare. Polyfrost online services are behind Cloudflare.
 
 ### Workaround
 

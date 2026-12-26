@@ -7,7 +7,7 @@ description: Fullscreen FPS drops, alt-tab problems, and Discord, OBS or Medal c
 Fullscreen modes are set in **Video Settings > Fullscreen Mode** (Cubes Without Borders). The options that matter here:
 
 * **Borderless:** fast. On Windows the GPU driver may send the game straight to the screen, which skips the Windows compositor.
-* **Capture-Friendly Borderless:** a Polydium option in Video Settings (Polydium 1.4.28 and newer, off by default). Use it with Borderless so capture apps see the live game.
+* **Capture-Friendly Borderless:** a Polydium option in Video Settings (off by default). Use it with Borderless so capture apps see the live game.
 * **Compatibility Borderless:** Windows composes the window. Capture always works but FPS is lower.
 * **Exclusive:** minimizes the game when you alt-tab.
 
@@ -21,7 +21,7 @@ In borderless fullscreen the NVIDIA driver can flip the game straight to the scr
 
 ### Solution
 
-1. Update Polydium to 1.4.28 or newer (OneClient: restart the launcher). Remove any Polydium test jar you added by hand.
+1. Remove any Polydium test jar you added by hand.
 2. Set **Fullscreen Mode** to **Borderless**.
 3. Turn on **Capture-Friendly Borderless** in Video Settings (also in OneConfig).
 4. Restart the game.
@@ -68,7 +68,7 @@ The NVIDIA Control Panel forces vsync on the fullscreen path, so frames are pace
 ### Solution
 
 1. NVIDIA Control Panel > **Manage 3D settings**: set **Vertical sync** to **Off**, both in Global and in any javaw or Minecraft program profile. Check **Max Frame Rate** is off too. Driver updates can reset these.
-2. If it still drops, set Fullscreen Mode to **Borderless** and turn on **Capture-Friendly Borderless** (Polydium 1.4.28 and newer).
+2. If it still drops, set Fullscreen Mode to **Borderless** and turn on **Capture-Friendly Borderless**.
 3. On Optimus laptops where that still drops, open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## Low FPS in borderless fullscreen
@@ -101,10 +101,20 @@ Seen on an AMD Radeon iGPU. The log ends right after "Saving and pausing game". 
 
 Temporary, until the fix ships: switch the Graphics API to OpenGL. Open a support ticket with your latest.log so we can track it.
 
-## Game process keeps running after quitting (Vulkan)
+## Freeze on F11 or alt-tab (Vulkan, 26.3)
 
-A GPU crash or a leftover game process after quitting on Vulkan. A Polydium shutdown bug.
+The game freezes when you press F11 or alt-tab out while on Vulkan.
 
-### Solution
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
-Fixed in a Polydium update after 1.4.23. Update (OneClient: restart the launcher).
+## Recording is scrambled (OpenGL)
+
+Some game capture software records a scrambled picture on OpenGL while the game itself looks fine. Seen on 1.21.11 and newer.
+
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
+
+## Fullscreen Resolution goes back to an old value after a restart
+
+The bundled Remember My Txt writes the old resolution and refresh rate back to `options.txt` after you pick **Current**.
+
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). Then set Fullscreen Resolution to **Current** once more and restart the game.

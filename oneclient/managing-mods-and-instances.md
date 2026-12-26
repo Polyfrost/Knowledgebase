@@ -48,7 +48,11 @@ Use the launcher, not the file explorer. The launcher keeps its own list of inst
 
 Use the mod's **Delete** / **Remove** action in the launcher, then launch once. If your jar replaced a bundled one (for example a custom PolyPlus jar) and you deleted or turned off the bundled jar for it, the bundled mod stays off. Turn it back on in the Mods tab.
 
-To clear greyed-out "Local file" cards left after deleting jars by hand, delete them from the mod card menu. To bring back a switched-off bundled mod, use the card toggle or the Enable button in the browser.
+To clear greyed-out "Local file" cards left after deleting jars by hand, delete them from the mod card menu. To bring back a switched-off bundled mod, use the card toggle or the Enable button in the browser. If you deleted a bundled mod in the launcher, open the instance's Mods page > **Deleted** tab and click **Restore**. Verify Files does not bring it back.
+
+### A restored mod says a library is missing
+
+Restoring a bundled mod does not bring back the hidden libraries it needs, such as LibJF, Resourceful Config or ZConfig. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Hand-added copies of bundled mods
 
@@ -56,6 +60,7 @@ A hand-added jar of a mod the pack already ships (for example a test build from 
 
 * If you deleted the bundled jar to add yours, the bundled mod is switched off. It still updates, but stays off, so your old jar keeps loading and old bugs stay.
 * A hand-added VanillaHUD can show an update popup every launch.
+* The launcher does not update jars you added by hand.
 
 ### Solution
 
@@ -88,7 +93,13 @@ Wait for the sync to finish. Launch turns back on by itself. If it does not, res
 * **Old resource packs show up after importing from Minecraft:** the import copies every pack in the vanilla launcher's `resourcepacks` folder, including ones you no longer use. Delete them from the instance's resource packs.
 * **Share an instance:** open the instance page > Share > save as file. Tick **Include settings** to export settings too. Import that file in the launcher.
   * Share codes only work up to 50 MB. For a bigger instance, use **Save as file**.
-  * An export has mods, resource packs, shaders and settings, but no worlds. Copy the instance's `saves` folder by hand to move worlds.
+  * An export has mods, resource packs, shaders and settings, but no worlds. Copy the instance's `saves` folder by hand to move worlds, and the `xaero` folder to move Xaero's waypoints and maps.
+
+### Imported pack keeps old versions of performance mods
+
+If the imported pack has its own copy of a mod that OneClient also ships (for example an old Sodium or ImmediatelyFast), OneClient does not replace it with its newer one. This can cause low FPS or missing fixes.
+
+Known bug, being fixed. Open a support ticket with your latest.log.
 
 ### "Invalid URL: relative URL without a base"
 
@@ -130,22 +141,17 @@ Switching an instance from Shared to Dedicated makes your configs, servers and w
 
 After switching an instance from Shared to Dedicated, or importing from another launcher, Litematica keeps the old folder path. In the load browser, go to the root and open the instance's `schematics` folder, or delete `last_directories` from `config/litematica/litematica_*.json`. A launcher fix is in progress.
 
-## Resource packs deleted
+## Resource packs show up switched off, under their Modrinth names
 
-* **Deleting an instance also deleted shared resource packs:** fixed in OneClient 2.11.0.
-* **Hand-added packs removed on launch:** fixed in OneClient 2.13.0.
-* **Packs with different names removed as duplicates:** fixed in OneClient 2.14.1.
-* **Packs you had show up switched off, under their Modrinth names:** known bug, being fixed. Turn them back on in the instance's resource packs.
+Known bug, being fixed. Turn them back on in the instance's resource packs.
 
-Update (OneClient: restart the launcher).
+## Local resource packs show a "?" icon and raw `§` codes in the name
 
-## Other fixed launcher bugs
+Fixed in OneClient 2.15.0. Update (OneClient: restart the launcher). A few packs can still show "?" on 2.15.0. Known bug, being fixed. Open a support ticket with the pack zip.
 
-* **Local resource packs show a "?" icon and raw `§` codes in the name:** fixed in OneClient 2.15.0. A few packs can still show "?" on 2.15.0. Known bug, being fixed. Open a support ticket with the pack zip.
-* **"Migrate to a new instance" crashes the launcher:** fixed in OneClient 2.14.1.
-* **Game window opens at the wrong size on 1.8.9 and other old versions:** fixed in OneClient 2.13.0.
+## Server playtime in the stats is far too low
 
-Update (OneClient: restart the launcher).
+Only the first few seconds of each join are counted. Known bug, being fixed. Playtime that was already missed will not be added back.
 
 ## Mods show the wrong version after downloading
 
@@ -154,6 +160,13 @@ Mods were left over from an older install or added to the wrong instance.
 ### Solution
 
 Run the OneClient migration for the instance. If it still happens, this is a known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Bundled mods stay old or go missing after an update
+
+* **Optional mods you turned on stop updating** after the instance moves to a new Minecraft version.
+* **Your own copy of a mod is turned off** before the newer bundled one has finished downloading, so neither is on.
+
+Fixed in OneClient launcher 2.16.1. Restart the launcher to update it.
 
 ## Using the OneClient pack in Prism or other launchers
 

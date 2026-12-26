@@ -10,16 +10,6 @@ description: Help with PolyPlus socials, friends, party voice, Discord linking a
 
 Click your profile icon in the PolyPlus menu, or open the Accounts panel. Press **Link** next to Discord.
 
-## Discord link says "Finish in your browser" but no browser opens
-
-Opening the browser failed silently on Linux (`xdg-open`), and the waiting screen had no link to copy.
-
-### Solution
-
-Fixed in PolyPlus 2.5.1. Update (OneClient: restart the launcher). The Discord link row now has **Copy link** and **Open again**. Paste the link into your browser.
-
-A OneConfig fix for opening links on Linux is also confirmed and ships in a OneConfig update.
-
 ## "Couldn't unlink Discord. Check your connection."
 
 Error: `Couldn't unlink Discord. Check your connection.`
@@ -37,16 +27,6 @@ The socials menu and its keybind come from Poly+. The instance does not have it.
 ### Solution
 
 Add Poly+ to the instance from the launcher's mod browser, then relaunch.
-
-## Game minimizes in fullscreen when the Discord overlay pops up
-
-Log spam while minimized: `Couldn't configure surface` / `Couldn't acquire next surface texture`
-
-Shift + \` is Discord's "Toggle Overlay Lock" hotkey. It was also the default PolyPlus Socials key. Discord takes focus and Windows minimizes the game when it is in exclusive fullscreen.
-
-### Solution
-
-Fixed in PolyPlus 2.6.3, which changes the default Socials key to Shift + K. Update (OneClient: restart the launcher).
 
 ## Friends list empty in game
 
@@ -72,7 +52,15 @@ Party voice drops about every 5 minutes, then comes back or stays silent.
 
 ### Solution
 
-Fixed in PolyPlus 2.6.2. Update (OneClient: restart the launcher). A server-side part of the fix is still in progress, so short drops may still happen until it is live.
+Known bug, being fixed. The rest of the fix is on the server, so no mod update is needed. Short drops may still happen until it is live.
+
+## Party voice silent and friends cannot join your world (macOS)
+
+Seen with very large mod lists (500+ mods). Voice and world hosting stop working on macOS when the game has more than about 1000 files open. Joining a friend times out, then a screen says "the EOS SDK is shutting down".
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
 
 ## Change a party member's voice volume
 

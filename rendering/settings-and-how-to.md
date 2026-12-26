@@ -35,15 +35,15 @@ Notes:
 
 ## Shader packs
 
-* **Iris** shader packs do not work on Vulkan yet. Switch the Graphics API to **OpenGL** to use them.
-* **Beryl** shaders need VulkanMod and cannot run on Polydium's Vulkan renderer. Use Iris shaders on OpenGL instead.
-* **Voxy** does not render on Polydium's Vulkan backend yet. Support is in progress. Switch the Graphics API to **OpenGL** while using Voxy.
+* **Iris** shader packs work on Vulkan on 1.21.11 and newer, with Iris installed. On 1.21.11, 26.1 and 26.2 this needs Polydium 1.5.0. Update (OneClient: restart the launcher).
+* **Beryl** shaders need VulkanMod and cannot run on Polydium's Vulkan renderer. Use Iris shaders instead.
+* **Voxy** does not render on Polydium's Vulkan backend yet. Support is in progress.
 
 ## F3 shows "T0: Fallback" on NVIDIA (OpenGL)
 
 On 26.3, vanilla turns off persistent buffer mapping on all NVIDIA OpenGL drivers, so Sodium uses its fallback path. This is expected.
 
-To change it, turn on **NVIDIA Persistent Buffers** in the Polydium settings (Polydium 1.4.38 and newer) and restart. F3 then shows "Mapped". It is off by default because it causes lag spikes on some setups, and the FPS gain on Windows was small in testing.
+To change it, turn on **NVIDIA Persistent Buffers** in the Polydium settings and restart. F3 then shows "Mapped". It is off by default because it causes lag spikes on some setups, and the FPS gain on Windows was small in testing.
 
 ## `/polydium gpuprofile` command is missing
 
@@ -80,7 +80,7 @@ Your own cape only shows if your account owns an OptiFine cape.
 
 ## Can't find Shader Packs on 1.8.9
 
-Newer PolyPlus versions (after 2.5.4) add a **Shader Packs** page to the OneClient settings when Cera is installed. Restart the launcher to update.
+Go to **Options > Shader Packs**, or the **Shader Packs** tab in Video Settings. It only shows when Cera is installed.
 
 ## Armor is invisible on 1.8.9
 
@@ -102,8 +102,14 @@ The server spawns a lightning bolt as a kill effect, and lightning brightens the
 
 ## Hide a fishing bobber hooked onto you
 
-Update RenderTweaks to 2.3.0 or newer (1.21.11 and 26.1 to 26.3), then turn on **Render Tweaks > Fishing Bobber > Hide Bobbers Hooked On You**.
+On 1.21.11 and 26.1 to 26.3, turn on **Render Tweaks > Fishing Bobber > Hide Bobbers Hooked On You**.
 
 ## Keep Vulkan when you also play 1.8.9
 
 If 1.8.9 and a modern version share the same `.minecraft` folder, launching 1.8.9 rewrites `options.txt` and Polydium falls back to OpenGL. Use a separate game folder for 1.8.9 and for modern versions.
+
+## Tab as a hotbar key swaps the wrong slot (26.4)
+
+With a hotbar or offhand key bound to Tab, an arrow key, Enter or Space, pressing it over an item swaps the helmet or first slot instead.
+
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).

@@ -6,12 +6,11 @@ description: Help with PolyPlus events, the Christmas lobby and the advent calen
 
 ## Christmas lobby, advent board or other event content missing
 
-There are two common causes.
+Online services are off.
 
 ### Solution
 
-* **Online services are off.** Events need online services. Go to Settings > PolyPlus > Privacy and turn **Accept Terms of Service & Privacy Policy** back on. Then restart the game.
-* **PolyPlus is outdated.** Events were added after PolyPlus 2.3.0. Update PolyPlus (OneClient: restart the launcher so it pulls the current bundle).
+Events need online services. Go to Settings > PolyPlus > Privacy and turn **Accept Terms of Service & Privacy Policy** back on. Then restart the game.
 
 ## Advent calendar door numbers flicker (1.8.9)
 
@@ -25,7 +24,7 @@ The advent doors can only be clicked on the **Events** page. The board on the Ho
 
 Open the Events page in the lobby and click the door there.
 
-In the next PolyPlus update, clicking a door on the lobby's advent board opens the calendar on that day.
+Since PolyPlus 2.7.7, clicking a door on the lobby's advent board opens the calendar on that day.
 
 ## Advent door is locked or not open yet
 
@@ -46,6 +45,12 @@ Your PolyPlus is too old to know that kind of task, for example the referral cod
 ## Referral code task
 
 The task "have 1 friend use your referral code" is for inviting new players. Your friend enters your code in **Social > Add friend**. A code works only within 3 days of the friend's first login, and an existing player cannot redeem it.
+
+If it says `No player found with that username`, the code was typed in the username box. Enter it in the separate **Referral code** box below. That box is hidden when the account already used a code or joined too long ago.
+
+The Marketplace's **Redeem code** box takes gift codes and, since PolyPlus 2.7.13, a friend's referral code. Store discount codes go in at checkout.
+
+Since PolyPlus 2.7.13, **Add friend** shows new players where to enter a friend's code and how long they have left, and says why a code can't be used.
 
 ## "Link your Discord account" task shows unchecked
 

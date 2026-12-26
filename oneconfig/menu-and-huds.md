@@ -11,6 +11,7 @@ The menu key is **Right Shift**.
 ### Solution
 
 * Press Right Shift in game.
+* On the title screen the key works since OneConfig 1.13.0. Before that, open a world first.
 * If nothing opens, make sure all bundled mods are turned on in the launcher's mods tab, then restart.
 * Custom instances without OneConfig have no menu. Install OneConfig there, or create a new OneClient instance. The main menu lobby comes from PolyPlus, so install that too if you want the lobby.
 * A fresh install made while bundles were down can be missing these mods. Create a new instance.
@@ -53,35 +54,25 @@ Fixed in OneConfig 1.11.3 with VanillaHUD 3.5.25: hearts and armor now draw unde
 
 ## HUD drawn over the tab list or chat with Gnetum
 
-Gnetum's cached HUD and the OneConfig HUD layer draw in the wrong order. A fix is coming in the next OneConfig, VanillaHUD and Gnetum releases. Update when they are out.
+Gnetum's cached HUD and the OneConfig HUD layer drew in the wrong order. Fixed in OneConfig 1.10.0. Update (OneClient: restart the launcher).
+
+If it still happens, for example on 1.21.1, open a support ticket with your latest.log.
 
 ## HUD drawn behind the Mods button
 
-OneConfig draw order bug. A fix is coming in the next OneConfig release.
+OneConfig draw order bug.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Text HUD background misaligned or HUD position drifts
 
-OneConfig text HUD alignment bug, seen on 26.3. A fix is coming in the next OneConfig release.
+OneConfig text HUD alignment bug, seen on 26.3.
 
-## HUD editor quirks
-
-The island swaps on hover, new HUDs are placed under the launcher bar, or the launcher shows when the editor is opened from OneConfig.
-
-### Solution
-
-Fixed in OneConfig 1.10.4. Update.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## HUD editor shortcuts use the wrong key on AZERTY
 
 Undo and the other HUD editor shortcuts follow the QWERTY key position, not the letter on your keyboard. Known bug, being fixed.
-
-## HUD positions reset after closing the game from the launcher
-
-Closing through the launcher skipped the save on shutdown.
-
-### Solution
-
-Fixed in OneConfig 1.10.1. Update.
 
 ## The same HUD layout shows on 1.8.9 and 26.x
 
@@ -99,13 +90,11 @@ This is intended. The Minecraft font snaps the UI to pixel-crisp sizes, which ro
 
 To get the smaller size with Poppins, lower **Themes > GUI > UI Scale** to about 85.
 
-## Glass theme text looks wrong with the Minecraft font
-
-Fixed in OneConfig 1.10.3. Update.
-
 ## Emote wheel glass looks square
 
-The wheel used the theme's corner shape, so it turned square with Square or Soft corners. Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
+The wheel uses the theme's corner shape, so it turns square with Square or Soft corners.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## F3 debug screen draws over the OneConfig menu
 
@@ -126,3 +115,65 @@ The record button closes the menu and nothing happens. Flashback is turned off i
 ### Solution
 
 Open the OneConfig mods menu and turn Flashback back on.
+
+## Search does not find a mod's options
+
+Search only covers mods that have a page in OneConfig. Options that live in a mod's own Mod Menu screen, for example BactroMod, are not found. Support for more of these screens is being added.
+
+## Mod switch on the card and on its page do not match
+
+Seen with Simple Nick Hider. If you turn the mod on or off from its card, its settings page can still show the old state.
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Hotbar, hearts and hunger at the top left with a OneConfig profile
+
+The profile lost its HUD positions. Reset each HUD in the HUD editor: hover it and press `Ctrl+R`.
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Old key still works after clearing or changing a keybind
+
+After clearing or changing a OneConfig keybind, the old key still triggered it.
+
+Fixed in OneConfig 1.13.0. Update (OneClient: restart the launcher).
+
+## Reset a HUD's position
+
+Open the HUD editor, right-click the HUD and choose **Reset position**.
+
+## HUDs too big or hotbar off screen with Precise GUI Scale
+
+With a fractional GUI scale from Precise GUI Scale, HUDs draw too big and the hotbar can go off screen.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## OneConfig key reacts to only part of its combo
+
+In the menu and the HUD editor, G alone triggered the keybind when it was set to Ctrl + G.
+
+Fixed in OneConfig 1.13.0. Update (OneClient: restart the launcher).
+
+## HUD Scale shows 1x with Follow GUI Scale off
+
+The number is relative to the GUI scale you had when you turned **Follow GUI Scale** off, so it does not show the real scale. The HUD's size is right.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The OneConfig welcome popup shows on every launch
+
+It can also show raw text such as `oneconfig.notification.first_launch.title`. The popup opens before the config has loaded, so OneConfig does not remember that you have seen it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Unbind a key
+
+Since OneConfig 1.13.0, hover the keybind field and click the ×, or press Escape while setting the key. Backspace and Delete can now be bound as keys.
+
+## Hide the OneConfig button in the pause menu
+
+Since OneConfig 1.13.0 there is a switch for it in OneConfig's **Preferences**.
+
+## Hide HUDs behind the OneConfig menu
+
+Turn on **Hide HUD in Menu** in OneConfig's settings (OneConfig 1.13.0 and newer).

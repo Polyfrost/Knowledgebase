@@ -77,7 +77,7 @@ The lobby copied Essential's own Back and Refresh buttons. Back re-opened the lo
 
 ### Solution
 
-Known bug. Fixed in the next PolyPlus and PolyCompose updates. Restart the launcher once they are out.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Discover button greyed out in the lobby (Essential)
 
@@ -87,22 +87,6 @@ The lobby copied the inactive state of Essential's Discover tab. That tab stays 
 
 Fixed in an upcoming PolyPlus release. Until then, open the vanilla multiplayer list and pick Favorites or Friends. That turns the button back on.
 
-## "More" (three dots) button flickers the screen, no menu opens
-
-Opening the menu focused the game window. On Windows, raising a window in exclusive fullscreen flickers and drops the popup.
-
-### Solution
-
-Fixed in PolyCompose 3.1.1. Update (OneClient: restart the launcher).
-
-## Main menu washed out with Gamma Utils or fullbright
-
-The lobby is a real world lit like any other, so very high gamma (for example Gamma Utils at 1500%) brightens it too. Seen on 1.21.11 and 26.x.
-
-### Solution
-
-Fixed in the PolyPlus release after 2.5.4. The lobby now ignores gamma and night vision. Fullbright still works in worlds. Update (OneClient: restart the launcher).
-
 ## Lobby "Real time" mode still bright after sunset
 
 Real time mode assumed sunrise at 6:00 and sunset at 18:00 all year.
@@ -110,28 +94,6 @@ Real time mode assumed sunrise at 6:00 and sunset at 18:00 all year.
 ### Solution
 
 A fix that uses the real sun times is confirmed and ships in a PolyPlus update.
-
-## Lobby freezes
-
-### Solution
-
-Fixed in PolyPlus 2.5.4. Update (OneClient: restart the launcher).
-
-## Lobby error with a creaking heart
-
-A lobby error shows up in the log.
-
-### Solution
-
-Fixed in PolyPlus 2.5.1. Update (OneClient: restart the launcher).
-
-## Flashback "Save Replay" or recovery prompt does not show
-
-Flashback only opens its prompts over vanilla menus. The OneClient lobby replaces those menus. Affects 1.21.x and 26.x.
-
-### Solution
-
-Fixed in PolyPlus 2.6.1. The prompt now opens over the lobby. Update (OneClient: restart the launcher).
 
 ## 1.8.9 main menu missing after switching from a newer version
 

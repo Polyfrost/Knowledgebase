@@ -18,20 +18,6 @@ Seen on Intel and AMD integrated GPUs and older NVIDIA cards (for example GT 730
 
 Fixed in PolyReflex 0.2.4. Update (OneClient: restart the launcher). Remove any PolyReflex jar you added by hand so the bundled one loads.
 
-## Crash on startup with Polydium (Vulkan)
-
-`Mixin transformation of org.polyfrost.polydium.vulkan.VulkanQueue$Submission failed`
-
-or
-
-`VulkanQueueSubmissionMixin ... (0/1) succeeded. Scanned 0 target(s)`
-
-Polydium 1.4.24 changed how it submits Vulkan work. PolyReflex 0.2.1 still hooks the old method.
-
-### Solution
-
-Update PolyReflex to 0.2.3 or newer and Polydium to 1.4.33 or newer (OneClient: restart the launcher). Also remove the third-party "Reflex AntiLag" mod if installed.
-
 ## PolyReflex says it needs a newer Polydium
 
 `polyreflex 0.2.3 requires polydium >=1.4.33`, or PolyReflex will not load.

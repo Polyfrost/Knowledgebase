@@ -68,12 +68,6 @@ PVP Optimizer adds these on purpose. Turn them off in its settings, or remove it
 
 HQ Tiers rebuilds the whole chat history each time it fetches tier data (about 300 ms stutters). Turn off its "chat stats" setting.
 
-## Hypixel text colours switch back to vanilla colours (Tekst)
-
-Tekst's **String Quads** option bakes text colour into a texture, so the Hypixel pack's text shader cannot recolour it.
-
-Fixed in Tekst 2.2.0. Update (OneClient: restart the launcher).
-
 ## SkyBlock: left click acts like middle click in chests
 
 LegacySkyblock's **Middle Click GUI Items** exclude list only matches English chest titles. In other languages, island chests are not excluded. Turn the option off, or switch the game language to English.
@@ -104,7 +98,9 @@ Their shutdown threads are slow. Harmless. Wait or close the window.
 
 ## Game freezes when leaving a Flashback replay
 
-Flashback finishes work on exit. Wait, it recovers after a short time.
+Flashback finishes work on exit. A short freeze is normal, so wait first.
+
+If it never recovers and stays on "Saving worlds": Fixed in Polydium 1.5.0. Update (OneClient: restart the launcher).
 
 ## Skyblocker or SkyHanni features missing on 26.3
 
@@ -125,3 +121,11 @@ Dynamic FPS **Run garbage collector** (off by default) forces a full garbage col
 The AutoReconnect mod (arrf) skips timeouts by default, with or without PolyPlus. You only get its manual Reconnect button.
 
 In Mod Menu, open AutoReconnect > Conditions and remove `disconnect.timeout` from **Condition Keys**.
+
+## Show player stats in chat when a Bed Wars game starts
+
+The Mellow mod (1.8.9, on Modrinth) can do this. Turn on Stats > **Print Stats to Chat**. **Minimum BedWars FKDR** limits it to strong players.
+
+## Clear water does not work on servers (Sodium Extra)
+
+Sodium Extra only changes water fog in singleplayer and on servers that allow it. This is intended.

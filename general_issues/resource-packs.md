@@ -55,6 +55,8 @@ A "clear inventory" PvP pack. Disable it or use another inventory texture.
 
 An OptiGUI bug with Recolourful Containers DARK. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+Server chests that show the villager trade texture after you right-click a villager NPC are a different OptiGUI bug. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
+
 ## Text garbled after a server resource pack loads
 
 ### Workaround
@@ -80,3 +82,19 @@ Hypixel's resource pack server is down. Wait for Hypixel to recover.
 ## Custom GUI textures missing on one server
 
 Caused by the server's packetevents version. The server needs to update it.
+
+## All resource packs get turned off on Vulkan
+
+A pack's shader uses a word that GLSL reserves, such as `active`, `filter` or `input`, as a name. OpenGL drivers often accept it, Vulkan does not. The reload fails and the game removes every pack.
+
+### Solution
+
+Fixed in Polydium 1.4.47. Update (OneClient: restart the launcher), then turn your packs back on.
+
+## A resource pack will not delete ("Folder In Use")
+
+Windows says the file is open in **OpenJDK Platform binary**. That is Minecraft: the running game can keep pack files open, even for packs that are turned off.
+
+### Solution
+
+Close Minecraft fully, then delete the pack.

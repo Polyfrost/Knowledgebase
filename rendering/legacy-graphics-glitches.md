@@ -6,14 +6,6 @@ description: 1.8.9 visual glitches with Argentum, Polydium, PolyBlur and other r
 
 Update first. In OneClient, restart the launcher so the pack picks up the latest Argentum and Polydium.
 
-## Lobby shows no terrain, or is empty
-
-The PolyPlus lobby shows only players, the tree and presents, or nothing. Argentum 1.1.0 and 1.1.1 broke the lobby terrain shader.
-
-### Solution
-
-Fixed in Argentum 1.1.2. Update (OneClient: restart the launcher).
-
 ## Black or flickering background behind inventory and pause menu (NVIDIA laptops)
 
 Seen on NVIDIA Optimus laptops. NVIDIA "Threaded optimization" breaks some of the draws Argentum uses. Argentum turns it off on its own for NVIDIA, but missed Optimus laptops.
@@ -90,7 +82,7 @@ Known bug. Fixed in the next Argentum update. Restart the launcher once it is ou
 
 ## F3 text flickers or vanishes with the pause menu open
 
-A Polydium 1.8.9 bug. Polydium 1.4.30 fixed one F3 flicker. A fix for the remaining F3 and pause menu flicker is coming in the next Polydium 1.8.9 release. Update (OneClient: restart the launcher).
+A Polydium 1.8.9 bug. A fix is coming in the next Polydium 1.8.9 release. Update (OneClient: restart the launcher).
 
 ## One-frame flash with missing terrain when pressing F5
 
@@ -114,12 +106,6 @@ This is a problem with the pack and won't be fixed in Cera. Remove the broken im
 
 Legacy Starlight computes light a tick late, so Argentum rebuilds the chunk with no light. A fix is coming in a Legacy Starlight update.
 
-## Fishing rod bobber and line appear late
-
-Sarcio's "delay close projectiles" render fix also hides the fishing bobber for its first 2 ticks.
-
-Fixed in Sarcio 1.2.1. Update (OneClient: restart the launcher).
-
 ## Wrapped chat line loses its first part (Chatting)
 
 With the Poppins chat font in Chatting 3.2.7 and Argentum, wrapped chat drops the first chunk, and copying the message is broken too. Without Argentum the wrap works.
@@ -128,8 +114,58 @@ With the Poppins chat font in Chatting 3.2.7 and Argentum, wrapped chat drops th
 
 A fix is coming in the Chatting release after 3.2.8. Update when it is out.
 
-## Ping menu missing with Direct Rendering
+## Black dots on snow and other bright blocks with Complementary (1.8.9)
+
+Dark speckles in corners and creases with the shader pack's anti-aliasing (FXAA) on. The shader loader in Argentum and Cera 1.3.0 and 1.3.1 reads an outdated image.
 
 ### Solution
 
-Update to PolyCompose 3.1.0 and Argentum 1.1.0, turn Direct Rendering back on and restart.
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Wispy shaders do not compile (1.8.9)
+
+Errors about `uint` or `mediump`. Seen with Wispy 1.4.6 on Intel graphics. The pack uses words that strict drivers do not accept in old shaders, and Cera does not translate them.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Enchant glint on potions looks weaker than vanilla
+
+Argentum draws one glint for the whole item icon, vanilla draws one per layer. It also affects leather armor and spawn eggs.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Hitbox lines hidden behind the mob (F3+B)
+
+Argentum draws the hitbox before the mob, so lines in front of the model are covered.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## No terrain with Rescale (1.8.9)
+
+The world draws no terrain when Rescale is installed. Rescale sets the camera projection itself, which Polydium and ForgeCompat did not expect.
+
+Polydium-Legacy 1.4.47 has Polydium's part of the fix. The rest is fixed in ForgeCompat 1.1.12. Update (OneClient: restart the launcher).
+
+## Colours look oversaturated after changing resource packs (1.8.9)
+
+Any resource pack makes colours look oversaturated until you press F5. The vanilla "Super Secret Settings" shader comes back on every pack reload.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Inventory shows your player from behind (1.8.9)
+
+The bundled Legacy GUI Blur leaves a render setting off after it blurs the screen. It shows only sometimes, mostly with Fast graphics.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Jacket under the chin disappears with 3D skin layers (1.8.9)
+
+Argentum draws the 3D skin layers in the wrong order, so the hat layer can hide the jacket.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
