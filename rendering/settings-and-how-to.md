@@ -112,4 +112,4 @@ If 1.8.9 and a modern version share the same `.minecraft` folder, launching 1.8.
 
 With a hotbar or offhand key bound to Tab, an arrow key, Enter or Space, pressing it over an item swaps the helmet or first slot instead.
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).

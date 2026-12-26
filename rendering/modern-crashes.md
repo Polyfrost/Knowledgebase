@@ -85,11 +85,21 @@ Play through the OneClient launcher so the mods stay up to date.
 
 `IllegalStateException: Cannot acquire a surface while it is already acquired` at `GpuSurface.acquireNextTexture`, or `The screen image acquired early was not used by its frame`
 
-Essential skips a frame swap when you press F2 while its screenshot toast is still showing. Polydium's Vulkan present was tied to that swap.
+Essential skips a frame swap when you press F2 while its screenshot toast is still showing. Polydium's Vulkan present was tied to that swap. Flashback could cause the same crash while exporting.
 
 ### Solution
 
-Known bug, being fixed. Open a support ticket with your latest.log.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). If you added a test jar for this, delete it and turn the bundled Polydium back on in the Mods tab.
+
+## Crash right after startup or when the window changes (Vulkan)
+
+`IllegalStateException: Only an acquired image that nothing was copied to can be discarded`
+
+Seen with Polydium 1.5.0 on 26.2 and newer, often a second after the game starts, or when the window size or fullscreen mode changes.
+
+### Solution
+
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). If you turned Polydium off or removed it to get in, turn it back on. If you added a test jar for this, delete it.
 
 ## Crash with Melinoe (Vulkan)
 
@@ -97,7 +107,7 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 
 Melinoe's NanoVG renderer makes OpenGL calls while Polydium runs on Vulkan.
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
 ## Game won't launch with VulkanMod installed
 
@@ -204,7 +214,7 @@ Fixed in Polydium 1.4.47. Update (OneClient: restart the launcher).
 
 ### Solution
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
 ## Crash when breaking path blocks (Sodium Shadowy Path Blocks)
 
@@ -212,7 +222,7 @@ Known bug. Fixed in the next Polydium update. Restart the launcher once it is ou
 
 ### Solution
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
 ## Crash with Horizon water reflections (26.4.1, OpenGL)
 
@@ -220,13 +230,13 @@ Known bug. Fixed in the next Polydium update. Restart the launcher once it is ou
 
 ### Solution
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
 ## Crash after minimizing the game (Vulkan, 26.2)
 
 `Attempt to use out of date swapchain` in the crash report after the game was minimized, for example when tabbing back into exclusive fullscreen.
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
 ## Crash on the first world frame with Bloop and Iris shaders (Vulkan)
 
@@ -250,23 +260,23 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Fabric API's Indigo config file is damaged, so the game crashes while starting.
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. It resets the file and keeps a copy of the broken one next to it.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). It resets the file and keeps a copy of the broken one next to it.
 
 ## Crash when joining a world with Immersive Portals and Sodium (OpenGL)
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. On Vulkan, Immersive Portals still crashes when you join a world. Known incompatibility, being looked at. Open a support ticket with your latest.log.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). On Vulkan, Immersive Portals still crashes when you join a world. Known incompatibility, being looked at. Open a support ticket with your latest.log.
 
 ## Crash when a mod adds a chat message (Vulkan)
 
 Some mods add chat messages from a background thread, for example Simple Voice Chat when it can't open your microphone. On Vulkan this can crash the game. Seen on 1.21.11 and newer.
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
 ## Crash with shader packs and PvPInsight (Vulkan)
 
 Mods that read the terrain draw list, such as PvPInsight, crash the game with a shader pack on. Seen on 1.21.11, 26.1 and 26.2.
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
 ## Crash when pasting a schematic with Litematica
 

@@ -90,4 +90,4 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 
 The game fetches Mojang's server block list. When that fails, it retries on the render thread, so every retry freezes the game for a moment. Common on networks that block or slow Mojang's hosts.
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).

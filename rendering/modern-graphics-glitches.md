@@ -56,7 +56,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Chunks that should be visible are hidden (for example while spectating duels), or terrain shows up late behind blocks. A Polydium occlusion culling bug.
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Versefall sky covers the ground
 
@@ -64,7 +64,7 @@ Polydium draws the sky after terrain, and Versefall's sky effect has no depth te
 
 ### Solution
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
 Versefall can also crash the game on Vulkan. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
@@ -134,11 +134,11 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 After a resource reload in game, the OneConfig menu can go blank and tooltips can show under the inventory until you restart.
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
 ## Crystal Glow effects do not show on end crystals
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
 ## Name tags with a server's custom font look dark (ImmediatelyFast)
 

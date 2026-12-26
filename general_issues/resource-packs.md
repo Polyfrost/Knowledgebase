@@ -55,7 +55,7 @@ A "clear inventory" PvP pack. Disable it or use another inventory texture.
 
 An OptiGUI bug with Recolourful Containers DARK. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
-Server chests that show the villager trade texture after you right-click a villager NPC are a different OptiGUI bug. Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Server chests that show the villager trade texture after you right-click a villager NPC are a different OptiGUI bug. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
 ## Text garbled after a server resource pack loads
 

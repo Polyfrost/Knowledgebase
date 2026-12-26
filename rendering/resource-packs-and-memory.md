@@ -38,7 +38,7 @@ Packs with many custom items make vanilla model baking very slow, worst on low-e
 
 ## No loading screen during a pack reload, game looks frozen
 
-Polydium hides the reload screen and keeps drawing the game, with no sign of progress. On a slow PC a long reload looks like a freeze. Wait for it to finish. The next Polydium update shows a progress bar.
+Polydium hides the reload screen and keeps drawing the game, with no sign of progress. On a slow PC a long reload looks like a freeze. Wait for it to finish. Since Polydium 1.5.1 a progress bar shows. Update (OneClient: restart the launcher).
 
 ## Crash: "Could not load image: Out of memory"
 
@@ -82,7 +82,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 The pack has core shaders made for an older Minecraft version, for example an old `rendertype_text_see_through`. They load without an error but draw nothing. Seen on 1.21.11, 26.1 and 26.2.
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
 ## All packs turn off: `Could not resolve explicit texture` (Polytone)
 

@@ -42,7 +42,7 @@ Known bug, being fixed. Open a support ticket with your latest.log and a spark p
 
 With gla installed, Polydium's indirect terrain drawing is slow on macOS OpenGL.
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
 ## Linux
 

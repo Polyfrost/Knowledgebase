@@ -17,18 +17,19 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Legacy OptiFabric | 1.8.9 JVM crash (`hs_err_pid` file) | Remove it. The launcher warns about it; do not pick "Install anyway". |
 | HitColorX | Game will not load | Remove HitColorX. |
 | SimpleNicknames | Crash on startup | Remove SimpleNicknames. |
+| a mod that just makes the game more annoying 1.57 (26.4.1) | Crash at startup, with `a_mod_that_just_makes_the_game_more_annoying` in the first error | Remove it. It fails while the game is still loading its registries. |
 | Glowing Emissive Ores (`geo_mod`) | Crash | Remove it. |
 | QuickDraw (macOS) | `NoSuchMethodError` for names like `...$polydium_$md$...` or `...$fabric-particles-v1_$md$...`, or `Ticking Particle` | Remove QuickDraw and relaunch. |
 | HitColorX with CookeyMod | Stuck on the loading screen, `Duplicate bind name Sampler1` | Remove HitColorX (or CookeyMod). Both add the same sampler to the armor shader. |
 | SimpleNicknames with Noxesium | `IncompatibleClassChangeError: ... GameProfile ... not permitted subclass of ... Identity` | Remove SimpleNicknames. It bundles its own Adventure API. |
 | Geyser-Fabric with LibJF | `NoClassDefFoundError` for a `cloud` `minecraft-extras` class, game closes at startup (26.2, 26.3) | Known incompatibility, being fixed. Open a support ticket with your latest.log. |
-| Krypton with e4mc | `MixinTransformerError` / `Critical injection failure` on `ServerLoginPacketListenerImpl`, or `@Redirect conflict. Skipping krypton` | Both redirect the same login code. Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
+| Krypton with e4mc | `MixinTransformerError` / `Critical injection failure` on `ServerLoginPacketListenerImpl`, or `@Redirect conflict. Skipping krypton` | Both redirect the same login code. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | Custom Scoreboard 1.14.2 with SkyBlock Item List (26.2, 26.3) | Crash on startup with a crafting recipe in the item list favorites | Fixed: OneClient went back to Custom Scoreboard 1.14.1. Restart the launcher. |
 | A Good Place (26.4.1) | Game will not launch, it asks for Minecraft 26.4 | Fixed in OneClient. Restart the launcher. |
 | SpecSpoof 1.4.2 with rose_bush 2.0.0 (1.21.11) | `NoClassDefFoundError` for a `rose_bush` class, game does not start | Remove SpecSpoof until it updates. It needs classes that rose_bush 2.0.0 no longer has. |
 | VexBot 3.3.59 | Singleplayer worlds do not load | It clashes with Very Many Players. Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | TxFastLoad 1.0.0 | Black window at startup, after the loading bar | It clashes with PolyPlus's startup screen. Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
-| Sogar PvP Aqua resource pack | Name tags above other players are hidden, a little visible when sneaking | The pack has an outdated text shader. Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
+| Sogar PvP Aqua resource pack | Name tags above other players are hidden, a little visible when sneaking | The pack has an outdated text shader. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | Natural Motion Blur with OBS game capture (Vulkan) | `VK_ERROR_DEVICE_LOST` crash mid-game while OBS is open | Remove Natural Motion Blur and use the bundled PolyBlur instead. |
 | Throwing Disc | Cannot join servers | Remove Throwing Disc. |
 | Carpet PVP | Sword blocking pose or right-click animation looks wrong | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
@@ -116,7 +117,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | BetterGrassify (26.4) | Low FPS | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Better Statistics Screen | Lag in the stats screen | Known bug, being fixed. Open a support ticket with a spark profile. |
 | Orbital+ 1.4 (1.21.11 and newer) | Low FPS with many players around | Known bug, being fixed. Open a support ticket with a spark profile. |
-| Litematica (1.21.11 to 26.3) | Small stutters while playing | It saves a debug file to disk when nothing changed. Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
+| Litematica (1.21.11 to 26.3) | Small stutters while playing | It saves a debug file to disk when nothing changed. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | Litematica with a very large schematic | Freezes when you turn the camera | It builds every newly visible part of the schematic in one frame. Known bug, being fixed. Open a support ticket with a spark profile. |
 | Litematica with a very large schematic (Vulkan) | Very low FPS, garbage on screen, or `VK_ERROR_OUT_OF_DEVICE_MEMORY` | The schematic's block outlines can fill the GPU memory. Known bug, being fixed. Open a support ticket with your latest.log. |
 
@@ -127,9 +128,9 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Raw Input Buffer with Ixeris | Camera locks and will not turn, menus still work | Remove Raw Input Buffer. Ixeris already does the same job, and OneClient now blocks the pair. |
 | Stella 1.0.8 (26.4) | Dragging items across slots gets stuck until you press the other mouse button | A bug in Stella on 26.4. Known incompatibility, being fixed. Open a support ticket with your latest.log. |
 | FastServerPings (1.21.11 and newer) | Every saved server shows Offline in the Servers page, even though you can join them | FastServerPings' own pinger fails on some networks. Run `/fastping togglefastping` to use the normal pinger. A Polydium fallback for this is being added. |
-| Krypton together with e4mc | Cannot join or open singleplayer worlds | Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
+| Krypton together with e4mc | Cannot join or open singleplayer worlds | Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | LibrGetter 4.0.1 | Vanilla title screen instead of the PolyPlus lobby, `Lobby scene tick failed` in the log | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
-| Better Night Vision 1.0.4 (1.21.1, 1.21.11) | Crash when the camera has night vision and you do not, for example in a replay | Known bug. Fixed in the next Polydium update. Restart the launcher once it is out. |
+| Better Night Vision 1.0.4 (1.21.1, 1.21.11) | Crash when the camera has night vision and you do not, for example in a replay | Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | HyInfo 3.4.0 (1.8.9) | Tab list names, stats and heads do not line up | Fixed: OneClient went back to HyInfo 3.3.2. Restart the launcher. |
 | Nvidium | Low FPS | Remove Nvidium and use Polydium's Vulkan renderer instead. |
 | gla (macOS older than 15.4) | 1.8.9 menus and GUI are invisible | Update macOS to 15.4 or newer. On older macOS: Known bug, being fixed. Open a support ticket with your latest.log. |
