@@ -27,8 +27,8 @@
 * [PolyHitbox](mods/polyhitbox.md)
 * [PolyCrosshair](mods/polycrosshair.md)
 * [PolySprint](mods/polysprint.md)
-* [Chatting](mods/chatting.md)
 * [Keyframe](mods/keyframe.md)
+* [Chatting](mods/chatting.md)
 * [Other mods](mods/other-mods.md)
 
 ## OneClient
