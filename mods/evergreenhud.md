@@ -85,3 +85,11 @@ The shadow setting only worked with the Minecraft font. Fixed in EvergreenHUD 3.
 ## Potion Effects shows every frame of an animated icon at once
 
 Happens with resource packs that have animated effect icons. Fixed in EvergreenHUD 3.10.6. Update (OneClient: restart the launcher).
+
+## XP Bottles to Mend is gone from the Armor HUD
+
+It was removed on purpose in EvergreenHUD 3.10.7, because many competitive PvP servers count it as a cheat.
+
+## Item Counter shows a wrong durability percentage
+
+Happened with items that have more than about 21 million durability. Fixed in EvergreenHUD 3.10.7. Update (OneClient: restart the launcher).

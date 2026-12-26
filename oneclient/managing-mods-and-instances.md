@@ -173,3 +173,7 @@ Fixed in OneClient launcher 2.16.1. Restart the launcher to update it.
 * **1.21.1 and newer:** in your launcher, Add Instance > Modrinth > search "oneclient" and install the OneClient modpack. Instances made without the Modrinth pack link never update. Your old instance stays as it is. To move over, copy `saves`, `servers.dat` and any mods you added yourself into the new instance.
 * **Prism:** to update, reimport the pack from its link. Do not use Prism's own update-mods, it can crash the game.
 * **1.8.9 Prism/MultiMC zip:** it has no auto-update. Import the new zip as another instance, then copy `config`, `resourcepacks`, `options.txt` and `servers.dat` from the old one.
+
+## Copy settings and keybinds to a Forge instance
+
+Migrate only works between instances with the same loader. Close both games, then copy `options.txt` from your instance folder into the Forge instance's folder. Use the same Minecraft version for both.

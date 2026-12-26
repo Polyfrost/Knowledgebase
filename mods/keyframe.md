@@ -88,9 +88,39 @@ While exporting on 1.8.9, the preview is drawn at the export size, so it looks z
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## The export status text is very large
+
+With a resource pack that has a high-resolution font, the status box during an export is about twice as wide as normal. The exported video is not affected.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Zoom does not show in the replay (1.8.9)
+
+On 1.8.9 Keyframe does not record the zoom from PolyZoom, so the replay and the exported video show the normal view.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## An old title or item name shows at the start of a clip
+
+If a title, action bar message or held item name was on screen earlier in the recording, it can show again at the start of the clip and in the exported video.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The crosshair is off center in the editor preview (Redy Crosshair)
+
+Seen with Redy Crosshair's **True center** position. It uses the size of the whole window, not of the preview.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## `Could not install ffmpeg (request timed out)`
+
+Keyframe downloads ffmpeg to export videos. On a slow connection the download can run out of time.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it. Until then, you can install ffmpeg yourself and set its path in the Export tab under **More settings**.
+
 ## Keyframe settings go back after closing a replay
 
-If the recording contains changes to Keyframe's own settings, closing the replay undoes what you changed while it was open, such as the export size or frame rate.
+If the recording contains changes to Keyframe's own settings, closing the replay undoes what you changed while it was open, such as the export size, frame rate or ffmpeg path.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 

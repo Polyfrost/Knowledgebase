@@ -77,3 +77,15 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Iris shader packs on Vulkan on 1.21.11 run slower than they should.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Very low FPS on Vulkan without a supported GPU (1.21.11 to 26.3)
+
+If no GPU on the PC supports Polydium's Vulkan, the game could run Vulkan on the CPU instead.
+
+Fixed in Polydium 1.5.3: the game now uses OpenGL in that case. Update (OneClient: restart the launcher).
+
+## Lower FPS with Sodium 0.8.15 (1.21.1)
+
+Older Polydium versions turned off their Sodium optimizations, because they did not know this Sodium version.
+
+Fixed in Polydium 1.5.3. Update (OneClient: restart the launcher).

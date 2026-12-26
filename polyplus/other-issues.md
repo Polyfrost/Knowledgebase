@@ -175,3 +175,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 The cooldown HUD always uses the Minecraft font, also when you pick Poppins.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## A pack goes to the bottom when you add it during a search
+
+In the Resource Packs settings, a pack you drag to the selected list while a search is active lands under all packs the search hides. Clear the search first, then drag the pack to the right place.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

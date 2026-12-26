@@ -169,3 +169,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Blocks such as water, lava, fire and sea lanterns look normal, all others are black. The cause is not known yet.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Rain fog flickers at very low FPS (1.21.11 and newer)
+
+The fog jumps between full and none. This is a Minecraft bug (MC-298558).
+
+Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.

@@ -63,3 +63,9 @@ A separate CPS limiter program works in the inventory but not while playing. Pyl
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## The game does not close while it is loading (1.8.9)
+
+The X button and Alt+F4 do nothing until loading is done.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

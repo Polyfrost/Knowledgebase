@@ -129,3 +129,7 @@ The Mellow mod (1.8.9, on Modrinth) can do this. Turn on Stats > **Print Stats t
 ## Clear water does not work on servers (Sodium Extra)
 
 Sodium Extra only changes water fog in singleplayer and on servers that allow it. This is intended.
+
+## Walking turns a chest tracker on and off (MaLiLib)
+
+MaLiLib's `enableChestDataTracker` hotkey is bound to W. It has no key by default. Open MaLiLib's hotkey settings and clear it.

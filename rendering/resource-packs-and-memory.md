@@ -16,6 +16,12 @@ Polydium's Vulkan path mishandles pack shaders that contain more than one `main`
 
 Fixed in Polydium 1.5.0. Update (OneClient: restart the launcher).
 
+## CubeCraft's pack does not load on Vulkan
+
+`'gl_FragDepth' : identifiers starting with gl_ are reserved` in the log, then the game turns off all packs. Seen on 26.2.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Pack turns itself off: `Could not find any texture` for `packed_packs.folderpack`
 
 `Could not find any texture .png for slot 'default' of minecraft:packed_packs.folderpack`. Packed Packs leaves `packed_packs.folderpack.json` files inside a pack, and Polytone then reads them as its own files.

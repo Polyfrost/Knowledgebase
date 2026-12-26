@@ -13,6 +13,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Mod | Symptom | Fix |
 | --- | --- | --- |
 | QuickDraw | Crash on startup mentioning a mixin `@Invoker` in Polydium | Remove QuickDraw. It caches transformed classes across launches. |
+| AsyncParticles early alphas (26.1.0b-alpha.1 to 26.1.0c-alpha.3, 26.2.0c-alpha.1 to 26.2.0c-alpha.3) | Crash at startup on 26.1 and 26.2 | Update AsyncParticles. |
 | Legacy LWJGL3 (`legacy-lwjgl3`) | 1.8.9 crash on startup (`NoSuchMethodError` in `org.lwjgl.opengl.Display`) | Remove it. |
 | Legacy OptiFabric | 1.8.9 JVM crash (`hs_err_pid` file) | Remove it. The launcher warns about it; do not pick "Install anyway". |
 | HitColorX | Game will not load | Remove HitColorX. |
@@ -28,7 +29,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Custom Scoreboard 1.14.2 with SkyBlock Item List (26.2, 26.3) | Crash on startup with a crafting recipe in the item list favorites | Fixed: OneClient went back to Custom Scoreboard 1.14.1. Restart the launcher. |
 | A Good Place (26.4.1) | Game will not launch, it asks for Minecraft 26.4 | Fixed in OneClient. Restart the launcher. |
 | SpecSpoof 1.4.2 with rose_bush 2.0.0 (1.21.11) | `NoClassDefFoundError` for a `rose_bush` class, game does not start | Remove SpecSpoof until it updates. It needs classes that rose_bush 2.0.0 no longer has. |
-| VexBot 3.3.59 | Singleplayer worlds do not load | It clashes with Very Many Players. Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
+| VexBot 3.3.59 | Singleplayer worlds do not load | It clashes with Very Many Players. Update VexBot to 3.4.0 or newer. |
 | TxFastLoad 1.0.0 | Black window at startup, after the loading bar | It clashes with PolyPlus's startup screen. Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | Sogar PvP Aqua resource pack | Name tags above other players are hidden, a little visible when sneaking | The pack has an outdated text shader. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | Natural Motion Blur with OBS game capture (Vulkan) | `VK_ERROR_DEVICE_LOST` crash mid-game while OBS is open | Remove Natural Motion Blur and use the bundled PolyBlur instead. |
@@ -118,6 +119,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | BetterGrassify (26.4) | Low FPS | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Better Statistics Screen | Lag in the stats screen | Known bug, being fixed. Open a support ticket with a spark profile. |
 | Orbital+ 1.4 (1.21.11 and newer) | Low FPS with many players around | Known bug, being fixed. Open a support ticket with a spark profile. |
+| Fireball Fight Utils 1.0.0 (1.8.9) | Lag spikes while placing blocks | It checks the server address again on every block lookup. The problem is in that mod, so report it to its developer. |
 | Litematica (1.21.11 to 26.3) | Small stutters while playing | It saves a debug file to disk when nothing changed. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | Litematica with a very large schematic | Freezes when you turn the camera | It builds every newly visible part of the schematic in one frame. Known bug, being fixed. Open a support ticket with a spark profile. |
 | Litematica with a very large schematic (Vulkan) | Very low FPS, garbage on screen, or `VK_ERROR_OUT_OF_DEVICE_MEMORY` | The schematic's block outlines can fill the GPU memory. Known bug, being fixed. Open a support ticket with your latest.log. |
@@ -131,6 +133,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | FastServerPings (1.21.11 and newer) | Every saved server shows Offline in the Servers page, even though you can join them | FastServerPings' own pinger fails on some networks. Run `/fastping togglefastping` to use the normal pinger. A Polydium fallback for this is being added. |
 | Krypton together with e4mc | Cannot join or open singleplayer worlds | Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | LibrGetter 4.0.1 | Vanilla title screen instead of the PolyPlus lobby, `Lobby scene tick failed` in the log | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
+| Spyglass Astronomy 1.0.20 (1.21.11) | Vanilla title screen instead of the PolyPlus lobby, `Lobby scene tick failed` in the log | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
+| Serene Seasons | Lobby closes back to the vanilla menu, `Lobby scene extract failed` in the log | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | PvPInsight alpha.16.1 and alpha.17 (1.21.11) | On PvPHQ, "Loading terrain..." and "Reconfiguring..." repeat forever after a server switch | Remove PvPInsight. The loop stops without it. |
 | BetterNickname 1.2.0 (Forge, 1.8.9) | Missing from the mods list, `NoClassDefFoundError` for `ReceivePacketEvent` in the log | ForgeCompat does not support it yet. Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | Better Night Vision 1.0.4 (1.21.1, 1.21.11) | Crash when the camera has night vision and you do not, for example in a replay | Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |

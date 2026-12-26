@@ -17,3 +17,19 @@ Since PolySprint 1.3.9, the HUD shows Toggle Sneak as off while a screen is open
 ## Show icons instead of text in the HUD
 
 Set **Display Mode** to **Icons**. Needs PolySprint 1.3.9 or newer.
+
+## The HUD says "Riding" when you are not riding (1.8.9)
+
+If you leave a world while riding, the HUD can keep showing "Riding". It can also show for a whole Keyframe export.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The HUD never says "Riding" (1.21.1 and newer)
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## `/polysprint` closes right away
+
+Chat closes itself after the command and takes the settings with it. Open PolySprint from the OneConfig menu (Right Shift) instead.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -41,3 +41,7 @@ Fixed in PolyCompose 3.3.0. Update (OneClient: restart the launcher).
 Older versions put PolyCompose's profiler overlay on F9, which is also Keyframe's record key.
 
 Fixed in PolyCompose 3.3.0. Update (OneClient: restart the launcher). The overlay key is now unbound. If you use the overlay, bind **Toggle profiler overlay** in Controls again.
+
+## Controller buttons show while playing with keyboard and mouse
+
+Known bug. Fixed in the next PolyCompose update. Restart the launcher once it is out.
