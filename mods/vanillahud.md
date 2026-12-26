@@ -142,3 +142,9 @@ Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is 
 * **The held item name moves after every restart, even when locked.**
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Tab list background is one pixel short on the right
+
+It happens when the rows are an odd number of pixels wide.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

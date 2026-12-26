@@ -22,7 +22,7 @@ You can change the keys in the settings.
 
 Keyframe watches for highlights and offers a clip of them. Press Y to save it or N to skip it.
 
-To stop the popups, open Keyframe's settings, go to **Shadow Replay > Highlights** and turn off **Clip combos** and **Clip kills**. **Clip bed breaks** is off by default.
+To stop the popups, open Keyframe's settings, go to **Shadow Replay > Highlights** and turn off **Clip combos** and **Clip kills** (this also covers final kills). **Clip bed breaks** is off by default. Since Keyframe 1.0.2 the popup also has a **Don't show again** button for that kind of clip. Update (OneClient: restart the launcher).
 
 To get fewer combo popups instead, raise **Combo hits** in the same place. The default is 5 hits in a row.
 
@@ -70,7 +70,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## Opening a clip ends with "The server sent an invalid packet"
 
-The log shows `referenced unrecognized signature id`. A clip that starts in the middle of a session does not have the older signed chat messages it refers to. Seen on 1.21.11.
+The log shows `referenced unrecognized signature id`, sometimes followed by `Could not replay frame at tick ...` with `ClosedChannelException`. A clip that starts in the middle of a session does not have the older signed chat messages it refers to. Seen on 1.21.11.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
@@ -84,7 +84,13 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## The picture is cropped while exporting (1.8.9)
 
-While exporting on 1.8.9, the preview is drawn at the export size, so it looks zoomed in and cut off in a smaller window.
+While exporting on 1.8.9, the preview is drawn at the export size, so it looks zoomed in and cut off in a smaller window. The exported video is normal.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Keyframe settings go back after closing a replay
+
+If the recording contains changes to Keyframe's own settings, closing the replay undoes what you changed while it was open, such as the export size or frame rate.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
@@ -111,3 +117,11 @@ PolyCompose's profiler overlay used F9 in older versions. Fixed in PolyCompose 3
 Much shorter since Keyframe 1.0.1. Update (OneClient: restart the launcher).
 
 Still seeing lag spikes with Keyframe? Open a support ticket with your latest.log and a spark profile taken while it lags.
+
+## Fixed in Keyframe 1.0.2
+
+Update (OneClient: restart the launcher).
+
+* **Mobs are slightly out of place after skipping around a long recording (1.21.11 and newer).**
+* **A clip is lost when the game lags while Shadow Replay saves it.**
+* **The game sometimes freezes for up to 30 seconds when leaving a world.**

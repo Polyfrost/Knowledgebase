@@ -17,7 +17,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Legacy OptiFabric | 1.8.9 JVM crash (`hs_err_pid` file) | Remove it. The launcher warns about it; do not pick "Install anyway". |
 | HitColorX | Game will not load | Remove HitColorX. |
 | SimpleNicknames | Crash on startup | Remove SimpleNicknames. |
-| a mod that just makes the game more annoying 1.57 (26.4.1) | Crash at startup, with `a_mod_that_just_makes_the_game_more_annoying` in the first error | Remove it. It fails while the game is still loading its registries. |
+| a mod that just makes the game more annoying (Ragebait Edition) 1.57 (26.4.1) | Crash at startup, with `a_mod_that_just_makes_the_game_more_annoying` in the first error | Remove it. It clashes with Entity Texture Features while that loads its settings. |
+| ChunkDebug 2.9.1 | Crash in the PolyPlus lobby when the window is resized, `"dimensions" is null` in `ChunkDebugMap.loadDimensions` | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | Glowing Emissive Ores (`geo_mod`) | Crash | Remove it. |
 | QuickDraw (macOS) | `NoSuchMethodError` for names like `...$polydium_$md$...` or `...$fabric-particles-v1_$md$...`, or `Ticking Particle` | Remove QuickDraw and relaunch. |
 | HitColorX with CookeyMod | Stuck on the loading screen, `Duplicate bind name Sampler1` | Remove HitColorX (or CookeyMod). Both add the same sampler to the armor shader. |
@@ -130,6 +131,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | FastServerPings (1.21.11 and newer) | Every saved server shows Offline in the Servers page, even though you can join them | FastServerPings' own pinger fails on some networks. Run `/fastping togglefastping` to use the normal pinger. A Polydium fallback for this is being added. |
 | Krypton together with e4mc | Cannot join or open singleplayer worlds | Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | LibrGetter 4.0.1 | Vanilla title screen instead of the PolyPlus lobby, `Lobby scene tick failed` in the log | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
+| PvPInsight alpha.16.1 and alpha.17 (1.21.11) | On PvPHQ, "Loading terrain..." and "Reconfiguring..." repeat forever after a server switch | Remove PvPInsight. The loop stops without it. |
+| BetterNickname 1.2.0 (Forge, 1.8.9) | Missing from the mods list, `NoClassDefFoundError` for `ReceivePacketEvent` in the log | ForgeCompat does not support it yet. Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | Better Night Vision 1.0.4 (1.21.1, 1.21.11) | Crash when the camera has night vision and you do not, for example in a replay | Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | HyInfo 3.4.0 (1.8.9) | Tab list names, stats and heads do not line up | Fixed: OneClient went back to HyInfo 3.3.2. Restart the launcher. |
 | Nvidium | Low FPS | Remove Nvidium and use Polydium's Vulkan renderer instead. |

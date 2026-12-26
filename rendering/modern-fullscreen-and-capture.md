@@ -117,4 +117,4 @@ Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
 The bundled Remember My Txt writes the old resolution and refresh rate back to `options.txt` after you pick **Current**.
 
-Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). Then set Fullscreen Resolution to **Current** once more and restart the game.

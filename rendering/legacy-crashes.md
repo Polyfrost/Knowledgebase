@@ -49,3 +49,9 @@ Known bug, being fixed. Open a support ticket with your latest.log and the `hs_e
 The game hangs for good during the switch. Windows can show exit code `0xcfffffff`. Legacy Skin Layers and the chunk loading wait for each other.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Crash when joining a singleplayer world (1.8.9)
+
+`NullPointerException` at `Channel.flush()` because the network channel is still null. It happens rarely, when the game ticks before the connection is ready. A Sarcio bug.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

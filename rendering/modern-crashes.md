@@ -283,3 +283,17 @@ Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 `IndexOutOfBoundsException` in malilib `ListData.getFloatAt`. The schematic has an entity, such as an armor stand, with no saved rotation. This can happen with builds converted from Bedrock.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Crash with Essential's cosmetics (Vulkan, 1.21.11 and 26.1)
+
+`NoSuchMethodError` for `UniversalCraftVulkan.fenceCreate`. Only Polydium 1.5.1 has this bug.
+
+### Solution
+
+Fixed in Polydium 1.5.2. Update (OneClient: restart the launcher).
+
+## Crash with Essential particles and Improved Transparency (1.21.11)
+
+`NullPointerException: Resource is not currently available` at `LevelRenderer.getParticlesTarget`, with Essential in the stack trace.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

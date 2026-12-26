@@ -210,7 +210,7 @@ Known bug. Fixed in the next Polydium update. Restart the launcher once it is ou
 
 Every dropped item leaves a little memory behind, so long sessions use more and more.
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in O-ItemPhysicLite 1.1.3. Update (OneClient: restart the launcher).
 
 ## wWaypoints: "Disabled on this server: non-vanilla sneak features"
 

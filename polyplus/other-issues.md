@@ -169,3 +169,9 @@ Since PolyPlus 2.7.13 it is in Argentum Extras' **Camera Effects** settings.
 With some Kolify name styles, the OneClient badge moves onto the player head instead of next to the name.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Server cooldown HUD ignores its font setting
+
+The cooldown HUD always uses the Minecraft font, also when you pick Poppins.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
