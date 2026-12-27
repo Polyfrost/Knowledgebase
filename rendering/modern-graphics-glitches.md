@@ -175,3 +175,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 The fog jumps between full and none. This is a Minecraft bug (MC-298558).
 
 Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+
+## No rain in a square right above you
+
+You see it when you look up in the rain. This is a Minecraft bug.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

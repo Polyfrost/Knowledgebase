@@ -76,6 +76,12 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Leaving the server when you open a recording or clip is normal.
 
+## The editor is very slow with a long recording
+
+With long recordings, such as an hour, the editor can freeze when you open them or click on the timeline. Keyframe reads the whole file several times while the game waits.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## A server's resource pack stays on after closing a replay
 
 Closing a replay at a point where no player is loaded, such as its main menu part, can leave the recorded server's pack on, also in singleplayer. Joining and leaving a world clears it.

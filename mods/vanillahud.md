@@ -148,3 +148,21 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 It happens when the rows are an odd number of pixels wide.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Item counts in the hotbar are missing
+
+The stack numbers are gone, but durability bars still show. This happens when the hotbar's text shadow is off. Seen on 1.21.11 and 26.3 with VanillaHUD 3.5.27. The numbers can come back after F3+T and then go away again.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Tab list looks wrong for a moment when it opens (1.8.9)
+
+The first frames can show a box without names, or names that stick out on the left.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Dark band and squashed HUD on Hypixel Ravengard
+
+A dark band crosses the screen, and the hearts or hotbar look squashed. The server draws its HUD with shaders in its resource pack, and VanillaHUD draws around them.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

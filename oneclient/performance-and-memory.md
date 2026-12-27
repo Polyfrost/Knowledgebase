@@ -86,6 +86,8 @@ StackDeobfuscator, which makes crash reports readable, builds its name cache whi
 
 Known bug, being fixed. Open a support ticket with your latest.log.
 
+SmartSearch also loads its search model during startup, which can add a minute or more on a slow PC. Known bug. Fixed in the next SmartSearch update. Restart the launcher once it is out.
+
 ## Regular lag spikes when Mojang's servers are slow or blocked
 
 The game fetches Mojang's server block list. When that fails, it retries on the render thread, so every retry freezes the game for a moment. Common on networks that block or slow Mojang's hosts.

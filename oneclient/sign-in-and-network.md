@@ -35,6 +35,10 @@ The launcher can keep your old name for up to a day after the change.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+### OneClient shows a different name than my Xbox name
+
+OneClient shows your Minecraft Java name. The Xbox gamertag is separate, so changing it does not change your Java name. Change the Java name on minecraft.net.
+
 ### Discord linking says "you must verify your account"
 
 This is Discord's own check, not OneClient. Verify your Discord account (email or phone), then try the link again, or in another browser.
@@ -63,6 +67,12 @@ The network or DNS drops the connections. A VPN is a common cause.
 
 1. Turn off the VPN, or restart the PC and router.
 2. Launch again.
+
+## Downloads freeze after a few KB on every try
+
+Small files download, but libraries and images fail each time, also after a restart. Some networks cut every connection after about 16 KB.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Mods do not download, `UnknownIssuer` in the launcher log (Windows)
 

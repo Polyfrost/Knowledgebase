@@ -278,6 +278,12 @@ Mods that read the terrain draw list, such as PvPInsight, crash the game with a 
 
 Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
+## Crash when joining a world with Esperium Unbound 1.3 and Sodium Extra
+
+`Failed to find or load pipeline sodium:pipeline/terrain_solid`, with `overlapping use of location 4` earlier in the log. The pack and Sodium Extra use the same shader slot for fog. Seen on 26.4.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Crash when pasting a schematic with Litematica
 
 `IndexOutOfBoundsException` in malilib `ListData.getFloatAt`. The schematic has an entity, such as an armor stand, with no saved rotation. This can happen with builds converted from Bedrock.

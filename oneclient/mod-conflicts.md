@@ -122,6 +122,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Fireball Fight Utils 1.0.0 (1.8.9) | Lag spikes while placing blocks | It checks the server address again on every block lookup. The problem is in that mod, so report it to its developer. |
 | Litematica (1.21.11 to 26.3) | Small stutters while playing | It saves a debug file to disk when nothing changed. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | Litematica with a very large schematic | Freezes when you turn the camera | It builds every newly visible part of the schematic in one frame. Known bug, being fixed. Open a support ticket with a spark profile. |
+| Litematica | FPS drops when you move the render layer, even far away from the schematic | It rebuilds the whole schematic on every layer change. Known bug, being fixed. Open a support ticket with a spark profile. |
 | Litematica with a very large schematic (Vulkan) | Very low FPS, garbage on screen, or `VK_ERROR_OUT_OF_DEVICE_MEMORY` | The schematic's block outlines can fill the GPU memory. Known bug, being fixed. Open a support ticket with your latest.log. |
 
 ## Other problems
@@ -133,6 +134,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | FastServerPings (1.21.11 and newer) | Every saved server shows Offline in the Servers page, even though you can join them | FastServerPings' own pinger fails on some networks. Run `/fastping togglefastping` to use the normal pinger. A Polydium fallback for this is being added. |
 | Krypton together with e4mc | Cannot join or open singleplayer worlds | Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | LibrGetter 4.0.1 | Vanilla title screen instead of the PolyPlus lobby, `Lobby scene tick failed` in the log | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
+| HitDelayFix 1.1.6 (1.8.9) | Render distance keeps dropping to 2 | This build lowers the render distance itself. Remove it. |
+| SGVK | Terrain beyond the render distance flickers | It also flickers without any Polyfrost mod. Report it to SGVK's developer. |
 | Spyglass Astronomy 1.0.20 (1.21.11) | Vanilla title screen instead of the PolyPlus lobby, `Lobby scene tick failed` in the log | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | Serene Seasons | Lobby closes back to the vanilla menu, `Lobby scene extract failed` in the log | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | PvPInsight alpha.16.1 and alpha.17 (1.21.11) | On PvPHQ, "Loading terrain..." and "Reconfiguring..." repeat forever after a server switch | Remove PvPInsight. The loop stops without it. |

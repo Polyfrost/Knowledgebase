@@ -44,7 +44,9 @@ Gnetum HUD draw order bug. A fix is coming in the next Gnetum release (after 4.6
 
 ## Forge mods
 
-OneClient's ForgeCompat aims to run every Forge 1.8.9 mod, cheat-like ones included (for example HitDelayFix). If a 1.8.9 Forge mod doesn't load or breaks, open a support ticket with the mod's name and where you downloaded it, or send the jar, and we'll add support.
+OneClient's ForgeCompat aims to run every Forge 1.8.9 mod, cheat-like ones included. If a 1.8.9 Forge mod doesn't load or breaks, open a support ticket with the mod's name and where you downloaded it, or send the jar, and we'll add support.
+
+ForgeCompat skips ChatTriggers for now, so `/ct` says "Unknown command". The log shows `Skipping blacklisted Forge mod`.
 
 Forge on modern Minecraft versions is not supported.
 
@@ -240,3 +242,23 @@ This is Detail Armor Bar's own **Durability HUD**. It is not in the OneConfig HU
 ## Detail Armor Bar: durability alerts are gone
 
 PolyPlus 2.7.13 turned them off by default, once for existing players too. To get them back, turn on **Durability Alerts** in Detail Armor Bar's settings.
+
+## Out of memory because of Particle Core's particle limit
+
+The game says it has run out of memory, whatever amount of RAM you give it. The log can show `Java heap space` at `EvictingQueue`. Particle Core reserves memory for its whole particle limit at startup, so a huge limit, such as 2 billion, fills the RAM. The default is 16384.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## "Gnetum may not render correctly" on Vulkan
+
+This is a false alarm. Gnetum works on Polydium's Vulkan. The message goes away in the next Gnetum update.
+
+## PolyBlur: frame blending
+
+Use the **Phosphor** mode. It blends frames together.
+
+## PolyBlur: Unity blur flickers at high FPS (1.8.9)
+
+Some frames are sharp and the next ones are very blurred. It is easiest to see when you circle around something.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

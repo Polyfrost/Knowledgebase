@@ -30,6 +30,12 @@ Instances that share one `options.txt` and config can clash. A newer mod version
 
 The full reset is fixed in OneConfig 1.13.0: only the option it can't read uses its default. Update (OneClient: restart the launcher). Vanilla dropping too-new packs is vanilla behaviour: give each version its own settings.
 
+## All settings are back to default after the PC froze or lost power
+
+If the PC stops while the game runs, Windows can leave settings files filled with zeros. The launcher then removes them (`removed zero-filled file left by an unclean shutdown` in its log), and the game starts with default settings.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Closing Customize opens the PolyPlus pause menu instead of the vanilla one
 
 Fixed in PolyPlus 2.6.9. Update (OneClient: restart the launcher).
@@ -148,9 +154,9 @@ After about 3 minutes in a world without input, PolyPlus starts a quiet profile 
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
-## Settings menu freezes when opening the Resource Packs section
+## Settings menu freezes when opening the Resource Packs or Controls section
 
-Opening the section scans every resource pack at once. With many packs or a slow CPU the game freezes for a few seconds.
+Opening Resource Packs scans every resource pack at once. With many packs or a slow CPU the game freezes for a few seconds. The Controls page can freeze too, because it checks every keybind for conflicts.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
@@ -179,5 +185,11 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## A pack goes to the bottom when you add it during a search
 
 In the Resource Packs settings, a pack you drag to the selected list while a search is active lands under all packs the search hides. Clear the search first, then drag the pack to the right place.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Pause menu buttons show boxes instead of text
+
+Seen on a server with its own resource pack.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

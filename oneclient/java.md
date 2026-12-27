@@ -40,3 +40,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Seen on 1.21.11 on a 2-core CPU with 8 GB RAM, only on Java 25.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## `Setting up Java 25 from Microsoft failed: Access is denied. (os error 5)`
+
+Something on the PC blocks a file while the launcher installs Java. Restart the launcher and try again.
+
+If it still fails, open a support ticket with your launcher log.
