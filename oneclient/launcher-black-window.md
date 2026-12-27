@@ -10,7 +10,7 @@ These problems are in the launcher's own window, not the game. They come from th
 
 The launcher opens, but the window stays black or blank, or no window shows. This mostly happens on Windows with an AMD Radeon integrated GPU (for example Radeon 780M), often on laptops that also have an NVIDIA GPU. It has also been seen on some AMD Radeon RX 6000 desktops. The launcher picks a bad display format on these drivers.
 
-A launcher fix is confirmed in a test build and comes in a later release. Open a support ticket with your launcher log.
+Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out.
 
 ### Temporary workaround
 
@@ -32,7 +32,7 @@ On a laptop with an NVIDIA GPU, you can also force the launcher onto the NVIDIA 
 
 The launcher shows flickering specks near the Launch button, or speckles and ghost cursors when maximized. Seen on laptops with an Intel UHD GPU plus an NVIDIA GPU.
 
-Known bug. Fixed in an upcoming OneClient update. Restart the launcher once it is out.
+Known bug, being fixed. Open a support ticket with your launcher log.
 
 ## No text in the launcher
 
@@ -44,15 +44,21 @@ Temporary, until the fix ships: run `setx FREYA_RENDERER software` in Command Pr
 
 ## Launcher shrinks to a tiny bar after a monitor is turned off (Windows)
 
-The launcher was minimized on a second monitor. When that monitor is turned off or unplugged, Windows moves the launcher to the other screen as a tiny bar about 200 by 35 pixels.
+The launcher was minimized, or open on a monitor that is then turned off or unplugged. It shows up on the other screen as a tiny bar about 200 by 35 pixels.
 
-Known bug, being fixed. Open a support ticket with your launcher log.
+Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out.
 
 ## Bottom of the launcher is hidden under the taskbar (Windows)
 
 The window opens larger than the free space on small or scaled screens.
 
-Known bug, being fixed. Open a support ticket with your launcher log.
+Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out.
+
+## Launcher flickers, or stutters when you change tabs or scroll (Windows)
+
+The flicker happens on Vulkan. The stutter happens on AMD GPUs with OpenGL.
+
+Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out.
 
 ## Undo
 

@@ -70,7 +70,7 @@ Versefall can also crash the game on Vulkan. Known bug, being fixed. Open a supp
 
 ## Polydium toast says Gnetum may not render correctly
 
-On Vulkan (1.21.11) Gnetum checks an OpenGL timer that Vulkan does not have. The toast is harmless and the HUD draws normally. Known bug. Fixed in the next Gnetum update. Restart the launcher once it is out.
+On Vulkan (1.21.11) Gnetum checked an OpenGL timer that Vulkan does not have. The toast was harmless. Fixed in Gnetum 4.8.0. Update (OneClient: restart the launcher).
 
 ## Shaderpack shadows missing (Iris, Vulkan)
 
@@ -187,3 +187,13 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 The colours can change every time you join. Mostly happens with packs that add their own fonts. Seen on an AMD RX 570 on 26.4.1. This is a Minecraft bug that also happens without Polydium.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Lobby holograms do not show (Vulkan, 1.21.11 to 26.2)
+
+The log says `lobby_hologram` failed to compile.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Dark box around the held item with iterationT shaders and Punchy
+
+Seen on 26.3 with Vulkan. Punchy draws the held item a second time. Report it to Punchy's developer.

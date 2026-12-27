@@ -93,3 +93,7 @@ SmartSearch also loads its search model during startup, which can add a minute o
 The game fetches Mojang's server block list. When that fails, it retries on the render thread, so every retry freezes the game for a moment. Common on networks that block or slow Mojang's hosts.
 
 Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
+
+## Launcher image cache uses gigabytes of disk space
+
+The launcher never deleted images you saw while browsing. Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out. It then keeps the cache under 512 MB.

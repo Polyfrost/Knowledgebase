@@ -89,3 +89,9 @@ Fixed in Polydium 1.5.3: the game now uses OpenGL in that case. Update (OneClien
 Older Polydium versions turned off their Sodium optimizations, because they did not know this Sodium version.
 
 Fixed in Polydium 1.5.3. Update (OneClient: restart the launcher).
+
+## Low FPS on OpenGL on 26.4.1
+
+Minecraft 26.4.1 always sends debug markers to the graphics driver, which can cost a lot of FPS. In one case a fix took FPS from 30 to over 100 on an RX 570.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

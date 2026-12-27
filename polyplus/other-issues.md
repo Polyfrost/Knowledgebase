@@ -193,3 +193,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Seen on a server with its own resource pack.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## FOV slider changes nothing until you close the pause menu
+
+Happens with the Spotlight pause menu, which uses its own FOV.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

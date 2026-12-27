@@ -51,7 +51,7 @@ For other download errors, see [Sign-in and network problems](sign-in-and-networ
 
 ## Library download count stops short (for example 43/47)
 
-A display bug. Some libraries only hold native files and are counted but never shown as done. Nothing is missing. Known bug, being fixed.
+A display bug. Some libraries only hold native files and are counted but never shown as done. Nothing is missing. Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out.
 
 ## Data folder in OneDrive
 

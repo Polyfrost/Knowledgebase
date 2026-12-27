@@ -177,3 +177,11 @@ Fixed in OneClient launcher 2.16.1. Restart the launcher to update it.
 ## Copy settings and keybinds to a Forge instance
 
 Migrate only works between instances with the same loader. Close both games, then copy `options.txt` from your instance folder into the Forge instance's folder. Use the same Minecraft version for both.
+
+## A resource pack or shader shows up in the Mods tab
+
+It was added from the Mods tab, so the launcher stored it as a mod. From the next launcher update, adding the same file again moves it to the right tab.
+
+## Import a world from a zip
+
+The launcher cannot do this yet. The next launcher update adds **Import World** to the Worlds page. Until then, unzip the world into the instance's `saves` folder.

@@ -12,6 +12,10 @@ The lobby setting **Quit Without Asking** is on. With it on, the X button quits 
 
 The launcher sets the Discord status, so it has to stay open while you play. To keep it out of the way, set **While Playing** to **Hide while playing** in the launcher settings instead of closing it.
 
+## Discord status is gone after Discord restarts
+
+It can take up to an hour to come back while the launcher stays open. Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out.
+
 ## Discord status never shows (Windows)
 
 Discord is running as administrator, so Windows does not let the launcher connect to it.

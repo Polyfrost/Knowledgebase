@@ -24,11 +24,11 @@ Fixed in Controlify 4.1.0, which asks first. Update (OneClient: restart the laun
 
 ## Gnetum: low FPS on Intel integrated graphics
 
-Gnetum's HUD cache is expensive on low-end integrated GPUs.
+Gnetum drew its whole HUD cache every frame, which is expensive on low-end integrated GPUs.
 
 ### Solution
 
-Known bug, being fixed. Open a support ticket with your `latest.log` and a spark profile so we can track it.
+Fixed in Gnetum 4.8.0 for 1.21.11 and newer. Update (OneClient: restart the launcher). If FPS is still low, open a support ticket with your `latest.log` and a spark profile.
 
 ## Gnetum: a huge item texture covers the screen after resizing the hotbar
 
@@ -40,7 +40,9 @@ Known bug, being fixed. Open a support ticket with your `latest.log` so we can t
 
 ## Gnetum: first-person hand drawn over the hotbar (26.3)
 
-Gnetum HUD draw order bug. A fix is coming in the next Gnetum release (after 4.6.5).
+Gnetum and OneConfig draw the HUD in the wrong order.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Forge mods
 
@@ -264,3 +266,15 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## Simple Voice Chat asks you to set it up on every join
 
 The chat message comes back until you finish the setup once. Press the key it names and go through the steps.
+
+## Gnetum: chat is gone or cut off with Precise GUI Scale
+
+Since Gnetum 4.8.0, chat can be invisible while it is closed, and the Simple Voice Chat icon can be cut off. It happens with a fractional GUI scale. Seen on 1.21.11.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Dropped Item Tweaks: static items still move up and down in water
+
+Water moves the item itself, and **Static Dropped Items** only stops the bobbing animation.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

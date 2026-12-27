@@ -303,3 +303,15 @@ Fixed in Polydium 1.5.2. Update (OneClient: restart the launcher).
 `NullPointerException: Resource is not currently available` at `LevelRenderer.getParticlesTarget`, with Essential in the stack trace.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Hangs at startup, or black screen when quitting (AMD, OpenGL, 26.3 and newer)
+
+Seen with AMD driver versions 32.0.32029 to 32.0.32031 on Windows. It happens now and then, and in vanilla too.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Crash when a rainbow appears with Particular (Vulkan, 26.3)
+
+`Close the existing render pass before performing additional commands`, with Particular in the stack trace.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

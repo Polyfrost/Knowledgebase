@@ -142,3 +142,9 @@ Known performance gap, being fixed. Open a support ticket with your latest.log a
 ## Very low FPS that nothing fixes (Windows)
 
 In one case on an old GPU, FPS stayed very low until Windows was reinstalled. It then went to 100-250. A broken Windows install can be the cause when everything else checks out.
+
+## Lag while the sound device is gone
+
+The game stutters when your sound device disappears, for example when an HDMI monitor turns off. Minecraft then restarts its sound about 10 times a second until the device is back.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

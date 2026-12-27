@@ -47,8 +47,8 @@ Something on the PC blocks a file while the launcher installs Java. Restart the 
 
 If it still fails, open a support ticket with your launcher log.
 
-## `Unrecognized VM option 'UseBASE64Intrinsics'` right after accepting the Java download
+## `Unrecognized VM option 'UseBASE64Intrinsics'` (1.8.9)
 
-The instance was set to an older Java, such as Java 8, and the game started before the new Java was ready. Wait for the download to finish, then launch again.
+The instance is set to an older Java, such as Java 8, which does not know this option. OneClient's 1.8.9 bundles need Java 25, so set the instance's Java back to Automatic.
 
-Known bug, being fixed. Open a support ticket with your launcher log.
+It can also happen right after you accept the Java download, because the game starts before the new Java is ready. Wait for the download to finish, then launch again. Known bug, being fixed.

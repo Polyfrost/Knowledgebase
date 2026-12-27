@@ -31,6 +31,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | SpecSpoof 1.4.2 with rose_bush 2.0.0 (1.21.11) | `NoClassDefFoundError` for a `rose_bush` class, game does not start | Remove SpecSpoof until it updates. It needs classes that rose_bush 2.0.0 no longer has. |
 | VexBot 3.3.59 | Singleplayer worlds do not load | It clashes with Very Many Players. Update VexBot to 3.4.0 or newer. |
 | TxFastLoad 1.0.0 | Black window at startup, after the loading bar | It clashes with PolyPlus's startup screen. Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
+| Inventory Expanded 0.2.5 with Iris 1.12.3 (26.3) | Crash at launch or when a world opens, `matinventory$drawShadowCasters` in `MatIrisShadowMixin` | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
+| My Totem Doll 2.3.0 to 2.4.0 | One CPU core is busy all the time | Update it to 2.6.0 or newer. There is no fixed version for 1.21.11 yet. |
 | Sogar PvP Aqua resource pack | Name tags above other players are hidden, a little visible when sneaking | The pack has an outdated text shader. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | Natural Motion Blur with OBS game capture (Vulkan) | `VK_ERROR_DEVICE_LOST` crash mid-game while OBS is open | Remove Natural Motion Blur and use the bundled PolyBlur instead. |
 | Throwing Disc | Cannot join servers | Remove Throwing Disc. |

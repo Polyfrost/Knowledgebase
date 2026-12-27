@@ -114,7 +114,7 @@ Turn off Smart App Control (Windows Security > App & browser control > Smart App
 
 ## Hangs before the game window appears (26.3, AMD)
 
-The log stops after "Modifying process environment to apply workarounds for the AMD graphics driver...". Seen on an AMD RX 9070 XT. Likely stale or corrupt pack files.
+The log stops after "Modifying process environment to apply workarounds for the AMD graphics driver...". Seen on an AMD RX 9070 XT. Likely stale or corrupt pack files. On OpenGL with AMD driver 32.0.32029 to 32.0.32031 it can also be [a driver hang](../rendering/modern-crashes.md#hangs-at-startup-or-black-screen-when-quitting-amd-opengl-263-and-newer).
 
 ### Workaround
 
