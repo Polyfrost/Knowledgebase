@@ -48,6 +48,12 @@ The launcher was minimized on a second monitor. When that monitor is turned off 
 
 Known bug, being fixed. Open a support ticket with your launcher log.
 
+## Bottom of the launcher is hidden under the taskbar (Windows)
+
+The window opens larger than the free space on small or scaled screens.
+
+Known bug, being fixed. Open a support ticket with your launcher log.
+
 ## Undo
 
 Once a launcher update fixes the issue for your GPU, remove the override and restart the launcher:

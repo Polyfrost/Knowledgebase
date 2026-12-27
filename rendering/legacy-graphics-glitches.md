@@ -169,3 +169,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Argentum draws the 3D skin layers in the wrong order, so the hat layer can hide the jacket.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## See-through holes in stained glass while you break it (1.8.9)
+
+The cracks show what is behind the glass, without its colour. This is a Minecraft 1.8.9 bug.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -36,7 +36,7 @@ Seen on a GTX 1060 with an old driver. Update the NVIDIA driver.
 
 ## Garbled item icons, player preview or menu blur (NVIDIA Pascal, Vulkan)
 
-GUI item icons, the inventory player preview and the menu blur show tile noise. The world looks fine. Seen on a GTX 1050 laptop. Only happens on Vulkan.
+Item icons, the player preview, the menu blur or mobs and players show coloured noise. Seen on GTX 10xx and MX cards. It is an NVIDIA driver bug that only happens on Vulkan.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
@@ -70,7 +70,7 @@ Versefall can also crash the game on Vulkan. Known bug, being fixed. Open a supp
 
 ## Polydium toast says Gnetum may not render correctly
 
-On Vulkan (1.21.11) Gnetum checks an OpenGL timer that Vulkan does not have. The toast is harmless and the HUD draws normally. Known bug, being fixed.
+On Vulkan (1.21.11) Gnetum checks an OpenGL timer that Vulkan does not have. The toast is harmless and the HUD draws normally. Known bug. Fixed in the next Gnetum update. Restart the launcher once it is out.
 
 ## Shaderpack shadows missing (Iris, Vulkan)
 
@@ -179,5 +179,11 @@ Known bug. Fixed in the next Polydium update. Restart the launcher once it is ou
 ## No rain in a square right above you
 
 You see it when you look up in the rain. This is a Minecraft bug.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Armor has striped or wrong colours on a server with its own pack (Vulkan)
+
+The colours can change every time you join. Mostly happens with packs that add their own fonts. Seen on an AMD RX 570 on 26.4.1. This is a Minecraft bug that also happens without Polydium.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

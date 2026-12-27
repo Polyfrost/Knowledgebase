@@ -106,6 +106,22 @@ On 1.8.9 Keyframe does not record the zoom from PolyZoom, so the replay and the 
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## HUD stays in the video with Show HUD off, or the hotbar is off center in the preview
+
+Happens since OneConfig 1.13.0. With **Show HUD** off, OneConfig HUDs such as VanillaHUD's hearts and hotbar stay on screen in the preview and in the exported video. The free camera does not hide them either. In the preview, the hotbar, hearts and food can also sit too high and too far left. Their position in the exported video is right.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The last frames of an exported clip jump back and forth
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The exported video is fully green (old Intel graphics)
+
+Seen on an Intel HD 2500.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## An old title or item name shows at the start of a clip
 
 If a title, action bar message or held item name was on screen earlier in the recording, it can show again at the start of the clip and in the exported video.

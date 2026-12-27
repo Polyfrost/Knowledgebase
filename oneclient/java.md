@@ -46,3 +46,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Something on the PC blocks a file while the launcher installs Java. Restart the launcher and try again.
 
 If it still fails, open a support ticket with your launcher log.
+
+## `Unrecognized VM option 'UseBASE64Intrinsics'` right after accepting the Java download
+
+The instance was set to an older Java, such as Java 8, and the game started before the new Java was ready. Wait for the download to finish, then launch again.
+
+Known bug, being fixed. Open a support ticket with your launcher log.

@@ -138,6 +138,8 @@ Fixed in ChatTweaks 1.2.7. Update (OneClient: restart the launcher).
 
 Better Screens **Container GUI Scale** only takes whole numbers, and vanilla 1.8.9 has no custom GUI scale. Vanilla also caps the scale so the screen stays at least 320x240, so windowed mode can drop 4x to 3x. A **Custom GUI Scale** option (fractional, for example 3.5) is coming in the next Better Screens and OneConfig releases.
 
+On 26.x, **Container GUI Scale** also takes whole numbers only.
+
 ## AutoText: macros with Ctrl, Alt or Shift do not fire (1.8.9)
 
 AutoText 0.1.2 checks the wrong key codes for modifier keys. It also happens on 26.3 and newer. Fixed in AutoText 0.1.3. Update (OneClient: restart the launcher).
@@ -249,10 +251,6 @@ The game says it has run out of memory, whatever amount of RAM you give it. The 
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
-## "Gnetum may not render correctly" on Vulkan
-
-This is a false alarm. Gnetum works on Polydium's Vulkan. The message goes away in the next Gnetum update.
-
 ## PolyBlur: frame blending
 
 Use the **Phosphor** mode. It blends frames together.
@@ -262,3 +260,7 @@ Use the **Phosphor** mode. It blends frames together.
 Some frames are sharp and the next ones are very blurred. It is easiest to see when you circle around something.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Simple Voice Chat asks you to set it up on every join
+
+The chat message comes back until you finish the setup once. Press the key it names and go through the steps.
