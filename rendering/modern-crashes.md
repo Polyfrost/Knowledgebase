@@ -62,6 +62,12 @@ The old driver's shader compiler crashes on the translucent terrain pipeline.
 
 Update the NVIDIA driver to the newest one for your card. Older Kepler cards still have 47x.xx drivers. VulkanCompat is not needed.
 
+## Black or frozen screen, then a crash, with RenderScale and shaders (Vulkan)
+
+The log shows `missing or closed sampler texture: depth` or `Can't create texture view with closed texture`. RenderScale swaps the render target, and Polydium's Iris support can keep using the old one. Seen on 26.2.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Crash: `VK_ERROR_DEVICE_LOST`
 
 `GpuDeviceLossException: VK_ERROR_DEVICE_LOST`, `Failed to wait for semaphore`, or "Failed to present image".
@@ -70,6 +76,12 @@ There are a few causes:
 
 * **GPU overclock.** Laptop vendor apps like MSI Dragon Center ("Extreme Performance", core or VRAM offsets) can make the GPU unstable. Turn off the overclock or performance mode, or set core and memory offsets to 0.
 * **Linux AMD (RADV) after loading a resource pack.** Cause not pinned yet. Temporary, until the fix ships: switch the Graphics API to OpenGL. Open a support ticket with your latest.log so we can track it.
+
+## Crash while recording with ShadowPlay in Compatibility Borderless (Vulkan)
+
+`VK_ERROR_DEVICE_LOST`, `Failed to wait for semaphore`. Seen on NVIDIA with **Fullscreen Mode** set to **Compatibility Borderless** (called **Windowed** without Polydium). In this mode the window is slightly larger than the screen.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Crash: "5s timeout reached when waiting for VK semaphore"
 

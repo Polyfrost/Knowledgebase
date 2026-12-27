@@ -166,3 +166,15 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 A dark band crosses the screen, and the hearts or hotbar look squashed. The server draws its HUD with shaders in its resource pack, and VanillaHUD draws around them.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Hearts and armor sit 10 pixels too high after your max health changes
+
+When the number of heart rows changes, VanillaHUD can save a wrong position for the Health HUD.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it. The fix does not repair a position that was already saved wrong, so reset Health once in the HUD editor after that update.
+
+## Tab list names are cut off when the ping is hidden
+
+The name still leaves room for the ping bars that are not there.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

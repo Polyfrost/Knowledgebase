@@ -24,6 +24,14 @@ Dynamic FPS draws no frames while the game is minimized. If you minimize the gam
 
 Do not minimize the game while it starts, or restart the game. A PolyPlus fix is confirmed and ships in a PolyPlus update.
 
+## Vanilla menu instead of the lobby after watching a Keyframe replay
+
+Log line: `The lobby can't run because no scene could be loaded`
+
+A replay that shows the main menu can make the lobby load at the wrong moment. The lobby then stays off until you restart the game. Seen on 26.4.1.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Stuck on the blue PolyPlus startup screen, game freezes
 
 Dynamic FPS's "run garbage collector on state change" option, together with PolyPlus's Dynamic FPS support, runs a full garbage collection on every PolyPlus screen change. Large heaps make each one slow. Seen on 26.3.

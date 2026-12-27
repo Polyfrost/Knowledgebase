@@ -87,7 +87,7 @@ Windows hit its memory commit limit.
 
 ### Solution
 
-Increase the Windows page file size or close other apps.
+Increase the Windows page file size or close other apps. Windows refuses a larger page file if the drive does not have enough free space, so free up space first.
 
 ## Is my access token in the crash log?
 

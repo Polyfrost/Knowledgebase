@@ -20,7 +20,7 @@ You can change the keys in the settings.
 
 ## Turn off the "Save the combo?" popup
 
-Keyframe watches for highlights and offers a clip of them. Press Y to save it or N to skip it.
+Keyframe watches for highlights and offers a clip of them. Press Y to save it or N to skip it. If you do nothing, the popup closes and no clip is saved.
 
 To stop the popups, open Keyframe's settings, go to **Shadow Replay > Highlights** and turn off **Clip combos** and **Clip kills** (this also covers final kills). **Clip bed breaks** is off by default. Since Keyframe 1.0.2 the popup also has a **Don't show again** button for that kind of clip. Update (OneClient: restart the launcher).
 
@@ -70,7 +70,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## Opening a clip ends with "The server sent an invalid packet"
 
-The log shows `referenced unrecognized signature id`, sometimes followed by `Could not replay frame at tick ...` with `ClosedChannelException`. A clip that starts in the middle of a session does not have the older signed chat messages it refers to. Seen on 1.21.11.
+The log shows `referenced unrecognized signature id`, sometimes followed by `Could not replay frame at tick ...` with `ClosedChannelException`. A clip that starts in the middle of a session does not have the older signed chat messages it refers to. Seen on 1.21.11 and 26.4.1.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
@@ -92,7 +92,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 While exporting on 1.8.9, the preview is drawn at the export size, so it looks zoomed in and cut off in a smaller window. The exported video is normal.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
 
 ## The export status text is very large
 
@@ -108,9 +108,10 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## HUD stays in the video with Show HUD off, or the hotbar is off center in the preview
 
-Happens since OneConfig 1.13.0. With **Show HUD** off, OneConfig HUDs such as VanillaHUD's hearts and hotbar stay on screen in the preview and in the exported video. The free camera does not hide them either. In the preview, the hotbar, hearts and food can also sit too high and too far left. Their position in the exported video is right.
+Happens since OneConfig 1.13.0.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+* **With Show HUD off, OneConfig HUDs such as VanillaHUD's hearts and hotbar stay in the exported video:** fixed in the next Keyframe update. Restart the launcher once it is out.
+* **In the preview, the hotbar, hearts and food sit too high and too far left:** their position in the exported video is right. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## The last frames of an exported clip jump back and forth
 
@@ -169,6 +170,34 @@ PolyCompose's profiler overlay used F9 in older versions. Fixed in PolyCompose 3
 Much shorter since Keyframe 1.0.1. Update (OneClient: restart the launcher).
 
 Still seeing lag spikes with Keyframe? Open a support ticket with your latest.log and a spark profile taken while it lags.
+
+## Kills on some servers do not offer a clip
+
+Keyframe reads the kill message in chat. It misses messages written in small capital letters, and messages that only say a player died. Kills with end crystals or respawn anchors are not counted either.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## A very fast inventory swap does not show in the video
+
+If you open and close the inventory within one game tick, for example to move a totem to your offhand, the replay and the exported video never show the inventory. Seen on 1.21.11.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Another program reads the wrong frame rate from an exported video
+
+At some export frame rates, such as 144, 360 or 480 FPS, the file can report double the real rate or more. The frames themselves are right, but a program that trusts that number, such as a blur tool, can repeat frames.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Fixed in the next Keyframe update
+
+Restart the launcher once it is out.
+
+* **Exports of clips that start partway into a recording are out of sync.**
+* **A server resource pack that was removed during the recording stays on when you watch it back.**
+* **Editor shortcuts trigger while you type, for example when you rename a project.**
+* **Long descriptions and tooltips in the editor are cut off.**
+* **The world flickers behind the editor while thumbnails load (1.8.9).**
 
 ## Fixed in Keyframe 1.0.2
 

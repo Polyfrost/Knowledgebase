@@ -168,6 +168,10 @@ Fixed in PolyZoom 1.0.6. Update (OneClient: restart the launcher).
 
 Known bug, being fixed. Open a support ticket with your latest.log.
 
+## BetterHurtCam: the sword or hand jumps to the side when you are hit (1.8.9)
+
+The hurt camera multiplier is below 0. By default F6 lowers it and F7 raises it, so it is easy to change by accident. Set it back to 1.
+
 ## TierTagger: game stuck while launching
 
 TierTagger downloads its tier lists during startup and waits with no time limit. If its server does not answer, the game never gets to the menu.
@@ -267,9 +271,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 The chat message comes back until you finish the setup once. Press the key it names and go through the steps.
 
-## Gnetum: chat is gone or cut off with Precise GUI Scale
+## Gnetum: chat is gone or the HUD is cut off with a fractional GUI scale
 
-Since Gnetum 4.8.0, chat can be invisible while it is closed, and the Simple Voice Chat icon can be cut off. It happens with a fractional GUI scale. Seen on 1.21.11.
+Since Gnetum 4.8.0, HUD parts can be cut off or shifted, and chat can be invisible while it is closed. It happens with a fractional GUI scale such as 3.5, for example from Precise GUI Scale or GUI Slider. Whole numbers are fine. Seen on 1.21.11 to 26.4.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 

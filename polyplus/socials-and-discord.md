@@ -62,6 +62,12 @@ Seen with very large mod lists (500+ mods). Voice and world hosting stop working
 
 Known bug, being fixed. Open a support ticket with your latest.log.
 
+## Friends lag in a world you host
+
+**Private Relay** is on by default when you host. It hides your IP address from the players who join, but all traffic goes through a relay server, which can add lag.
+
+Known issue. Open a support ticket with the host's latest.log so we can track it.
+
 ## Change a party member's voice volume
 
 ### Solution
@@ -100,7 +106,7 @@ Wait for the outage to end, and keep PolyPlus updated.
 
 ## "Not signed in", skins missing and cannot join servers on 26.3
 
-Error: `Services are unavailable, unable to fetch uri for SESSION/join`
+Error: `Services are unavailable, unable to fetch uri for SESSION/join`, or "authentication servers are currently not reachable" when you join a server.
 
 Minecraft 26.3 could not reach Mojang's service discovery (`discovery.minecraftservices.com`) at launch. This is not a OneClient bug: the vanilla launcher fails the same way.
 
@@ -108,4 +114,5 @@ Minecraft 26.3 could not reach Mojang's service discovery (`discovery.minecrafts
 
 * Restart the game once your network works, or wait up to about an hour for the automatic retry.
 * Check your VPN, proxy, antivirus web filtering, DNS and hosts file for `discovery.minecraftservices.com`.
+* If it still times out, your router or internet provider may not reach that address. Cloudflare WARP fixed it for one user.
 * If vanilla also fails, Mojang is blocking the request on their side.

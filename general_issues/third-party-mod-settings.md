@@ -133,3 +133,17 @@ Sodium Extra only changes water fog in singleplayer and on servers that allow it
 ## Walking turns a chest tracker on and off (MaLiLib)
 
 MaLiLib's `enableChestDataTracker` hotkey is bound to W. It has no key by default. Open MaLiLib's hotkey settings and clear it.
+
+## Sword stays low while using riptide with a trident in the offhand
+
+Vanilla also raises the sword. Debugify's MC-127970 fix only moves the hand that holds the trident. To get the vanilla look, turn off MC-127970 in Mod Menu > **Debugify** > **Basic Fixes** and restart the game.
+
+## Hide Foliage leaves flowers (Render Tweaks)
+
+**Hide Foliage** only covers grass-like plants, such as grass and ferns. This is how the option works.
+
+## SkyBlock: the amount you type on a sign is not used
+
+Clicking **Done** fails about half the time, for example when withdrawing from the bank. Seen on 26.3. The cause is not known yet. Pressing Escape also submits the sign, and that worked every time for the user who reported it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -156,7 +156,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## Settings menu freezes when opening the Resource Packs or Controls section
 
-Opening Resource Packs scans every resource pack at once. With many packs or a slow CPU the game freezes for a few seconds. The Controls page can freeze too, because it checks every keybind for conflicts.
+Opening Resource Packs scans every resource pack at once. With many packs or a slow CPU the game freezes for a few seconds. The Controls page can freeze too, because it checks every keybind for conflicts. Leaving Resource Packs can also freeze for a moment on Windows.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
@@ -197,5 +197,11 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## FOV slider changes nothing until you close the pause menu
 
 Happens with the Spotlight pause menu, which uses its own FOV.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Server cooldown HUD does not show in the HUD editor (26.x)
+
+Happens when you open the HUD editor from the title screen before you joined any world.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

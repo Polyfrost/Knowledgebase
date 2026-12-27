@@ -43,3 +43,9 @@ Seen on servers whose pack has many CIT lore rules (for example Hyleria). The ga
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Game freezes near a firework (1.8.9)
+
+A spark profile or thread dump shows `FireworksEntity.tick` and `Level.getCollisions`. In 1.8.9 a firework speeds up every tick until the server removes it. If it is never removed, the game checks more and more blocks until it hangs.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
