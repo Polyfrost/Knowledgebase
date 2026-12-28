@@ -100,3 +100,7 @@ The log shows no NVIDIA GPU in the Vulkan device list, so the game runs on the i
 ### Solution
 
 Do a clean reinstall of the NVIDIA driver from NVIDIA's site.
+
+## Random crashes after adding or changing RAM
+
+Bad RAM crashes the game in different places, such as `jvm.dll`, and often not in the same spot twice. Test it with MemTest86. If it finds errors, test one stick at a time and stop using the bad one.

@@ -49,3 +49,9 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 A spark profile or thread dump shows `FireworksEntity.tick` and `Level.getCollisions`. In 1.8.9 a firework speeds up every tick until the server removes it. If it is never removed, the game checks more and more blocks until it hangs.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Much lower FPS with High DPI on (macOS, 1.8.9)
+
+High DPI draws many more pixels, and the Vulkan renderer also copies every frame once more than needed.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

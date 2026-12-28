@@ -237,11 +237,33 @@ Menus in a replay have no blur behind them in the preview.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## A clip you just saved cannot be opened
+
+It can happen right after you leave a world. Keyframe lists the full recording while it is still being cut into clips. The clip itself is not lost: close the editor and open it again.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The game crashed when an export ended while minimized
+
+Fixed in Keyframe 1.0.2. Update (OneClient: restart the launcher).
+
+## Save every clip as its own video
+
+The export joins all clips on the timeline into one video. An option to export them separately is being added.
+
+## Record Discord audio
+
+Keyframe records the game's sound, and your microphone if you turn that on in its settings. It does not record Discord. Use OBS to record both.
+
 ## Things that look wrong in a replay
 
 * **The Shift preview of a shulker box does not show.**
 * **Potion effect timers stay at 0.**
 * **A sound still plays after you pause.**
+* **Simple Voice Chat's disconnected icon shows the whole time, also in the exported video.**
+* **BetterF3's debug screen does not show in the preview.**
+* **Shield Status colors do not show.**
+* **One hit sounds like two with Better Hitreg.**
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 

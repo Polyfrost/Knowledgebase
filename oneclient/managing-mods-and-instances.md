@@ -185,3 +185,19 @@ It was added from the Mods tab, so the launcher stored it as a mod. From the nex
 ## Import a world from a zip
 
 The launcher cannot do this yet. The next launcher update adds **Import World** to the Worlds page. Until then, unzip the world into the instance's `saves` folder.
+
+## A mod I turned off still loads in game
+
+You probably have two copies: the one from the bundle and one you added yourself. Turning off one leaves the other on. Search for the mod in the instance's Mods tab, delete your own copy and turn off the bundled one.
+
+The launcher does not show this clearly yet. Known bug, being fixed.
+
+## Keybinds are not copied to a new instance
+
+A new modded instance, such as Forge, starts with default settings. Until the launcher can copy them, see [Copy settings and keybinds to a Forge instance](#copy-settings-and-keybinds-to-a-forge-instance).
+
+## The launcher freezes when you open the Screenshots tab
+
+It happens with a lot of screenshots, such as 3000, because the launcher loads all of them at once.
+
+Known bug, being fixed. Open a support ticket with your launcher log.

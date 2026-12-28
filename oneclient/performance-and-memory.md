@@ -94,6 +94,12 @@ The game fetches Mojang's server block list. When that fails, it retries on the 
 
 Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
+## The launcher uses more and more RAM
+
+The launcher keeps every image it has shown in memory for an hour, for example while you browse mods.
+
+Known bug, being fixed. Open a support ticket with your launcher log.
+
 ## Launcher image cache uses gigabytes of disk space
 
 The launcher never deleted images you saw while browsing. Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out. It then keeps the cache under 512 MB.

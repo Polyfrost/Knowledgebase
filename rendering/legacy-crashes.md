@@ -55,3 +55,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 `NullPointerException` at `Channel.flush()` because the network channel is still null. It happens rarely, when the game ticks before the connection is ready. A Sarcio bug.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The game stops at startup on Lunar Client with Polydium (1.8.9)
+
+Polydium 1.5.0 does not support Lunar Client and says so in a message. Use OneClient instead.

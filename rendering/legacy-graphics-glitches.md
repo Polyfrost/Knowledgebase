@@ -179,3 +179,15 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## See-through hole for one frame when you place or break a block (1.8.9)
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The loading screen logo is blurry and too big (Vulkan, 1.8.9)
+
+It happens on high-DPI screens with Polydium 1.5.0.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Block outlines are thin with a shader pack (macOS, Vulkan, 1.8.9)
+
+The outline is always 1 pixel wide while a shader pack is on.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -8,7 +8,7 @@ Answers to common questions about Polydium, Argentum and the other rendering mod
 
 ## Switch between Vulkan and OpenGL
 
-Polydium has its own Vulkan renderer on 1.21.11 and newer.
+Polydium has its own Vulkan renderer on 1.21.11 and newer. For 1.8.9, see "Vulkan on 1.8.9" below.
 
 1. Open **Video Settings > General > Graphics API**.
 2. Pick **Vulkan** or **OpenGL**.
@@ -18,9 +18,23 @@ F3 shows which backend is in use.
 
 Notes:
 
-* Vulkan is only available on 1.21.11 and newer. On older versions, stay on OpenGL.
+* Vulkan is available on 1.8.9 and on 1.21.11 and newer. 1.21.1 only has OpenGL.
 * Polydium switches NVIDIA GPUs to Vulkan on its own. If Vulkan gives you problems, open a support ticket with your latest.log.
 * Do not install VulkanMod to get Vulkan. See [Crashes](modern-crashes.md#game-wont-launch-with-vulkanmod-installed).
+
+## Vulkan on 1.8.9
+
+Polydium 1.5.0 for 1.8.9, released on December 28, 2026, adds an experimental Vulkan renderer. OneClient gets it with a bundle update, so restart the launcher to check for it.
+
+* It turns on by itself on Apple silicon and on computers with a dedicated graphics card.
+* The game goes back to OpenGL if Vulkan can't start.
+* To choose it yourself, use **Graphics API** on the Polydium page in Video Settings.
+
+If something looks wrong or crashes, open a support ticket with your latest.log.
+
+## Draw entities only up to a distance (1.8.9)
+
+Polydium 1.5.0 for 1.8.9 adds an **Entity Distance** slider on the Polydium page in Video Settings. It goes from 8 to 120 blocks and starts at the vanilla distance.
 
 ## Where are the Polydium settings?
 

@@ -211,3 +211,13 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 It counts the players in your tab list. On networks, and on servers that hide part of the list, that is less than the server's real player count.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Hide the server address
+
+Minecraft has an option for this, `hideServerAddress`, but no button. PolyPlus already follows it. Close the game, set `hideServerAddress:true` in the instance's `options.txt`, and start the game again. A switch in OneClient's settings is being added.
+
+## Settings pages feel slow on a weak PC
+
+The page is drawn again more often than needed, most of all in Video Settings.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

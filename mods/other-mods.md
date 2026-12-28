@@ -223,7 +223,7 @@ Fixed in ChatTweaks 1.2.9 and Chatting 3.2.11. Update both (OneClient: restart t
 
 ## OverflowParticles: no-clip option does nothing (1.8.9)
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.0 for 1.8.9. OneClient gets it with a bundle update, so restart the launcher to check for it.
 
 ## ItemPhysic Lite: memory use grows with dropped items (1.8.9)
 
