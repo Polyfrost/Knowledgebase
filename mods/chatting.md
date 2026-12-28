@@ -59,3 +59,13 @@ Fixed in Chatting 3.2.11. Update (OneClient: restart the launcher).
 ## Delete only one line of a message with Ctrl
 
 Chatting 3.2.11 removed this. The delete button now always deletes the whole message.
+
+## Chat tabs or chat shortcuts are gone
+
+If the game could not read `chattabs.json` or `chatshortcuts.json`, Chatting replaced the file with a new one. After the update it keeps the old file as a `.broken` copy and tells you.
+
+Known bug. Fixed in the next Chatting update. Restart the launcher once it is out.
+
+## Crash when a chat screenshot fails (1.21.1 and newer)
+
+Known bug. Fixed in the next Chatting update. Restart the launcher once it is out.

@@ -178,3 +178,11 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 The name still leaves room for the ping bars that are not there.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Fixed in the next VanillaHUD update
+
+Restart the launcher once it is out.
+
+* **Hearts, armor, hunger and other bars leave the screen when the hotbar is docked to the top, left or right.** They go back to their usual place at the bottom.
+* **The Side option of the experience and status bars puts them in the wrong place.**
+* **The log fills up while the F3 profiler is open (1.21.1).**

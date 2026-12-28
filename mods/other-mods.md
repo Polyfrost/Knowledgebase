@@ -52,6 +52,15 @@ ForgeCompat skips ChatTriggers for now, so `/ct` says "Unknown command". The log
 
 Forge on modern Minecraft versions is not supported.
 
+### Fixed in the next ForgeCompat update
+
+Restart the launcher once it is out.
+
+* **Antimations crashes when a world loads.**
+* **HitSpan loses its settings and HUDs.**
+* **Voxyl, ChromaticForge's Chat and Environmental are blocked.**
+* **The game crashes at startup when a mod names a mixin config that is not in its jar.**
+
 ## ForgeCompat: Xaero's World Map stuck on "Preparing World Map" (1.8.9)
 
 The Forge Xaero's World Map stays on "Preparing World Map...", or opening waypoints from the map crashes with `NullPointerException` in `GuiWaypoints` ("this.displayedWorld is null").
@@ -282,3 +291,27 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Water moves the item itself, and **Static Dropped Items** only stops the bobbing animation.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## PolyBlur: fixed in the next update (1.8.9 and 1.21.1)
+
+Restart the launcher once it is out.
+
+* **A resource pack's blur shaders only apply after you resize the window.**
+* **FPS drops and video memory fills up when a pack has a broken blur shader.**
+* **Motion blur stays off after a broken pack was fixed and reloaded.**
+
+## PolyNametag: your own name tag disappears next to text that contains your name
+
+For example, a hologram that says `Alex99` hid the name tag of `Alex`.
+
+Known bug. Fixed in the next PolyNametag update. Restart the launcher once it is out.
+
+## ChatTweaks: chat history is lost or from the wrong server or account
+
+Messages that arrive right after you join, such as a welcome message, could be cleared. After switching accounts, the same server could show the other account's chat.
+
+Known bug. Fixed in the next ChatTweaks update. Restart the launcher once it is out.
+
+## SoundTweaks: block sounds play twice on Hypixel (1.8.9)
+
+Known bug. Fixed in the next SoundTweaks update. Restart the launcher once it is out.

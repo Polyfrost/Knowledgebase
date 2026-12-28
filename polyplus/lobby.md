@@ -111,9 +111,19 @@ Cause unknown. Seen after switching between a 26.3 and a 1.8.9 instance.
 
 Reinstall the 1.8.9 instance.
 
+## An empty blurred box stays in the lobby
+
+It can stay after a menu had an error. Restart the game to clear it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Intended behaviour
 
 These are not bugs.
+
+### Dark gray main menu for some seconds at startup
+
+The lobby is still loading. On a slow PC this can take about 20 seconds.
 
 ### Ground looks curved like a dome
 

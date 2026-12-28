@@ -197,3 +197,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## Dark box around the held item with iterationT shaders and Punchy
 
 Seen on 26.3 with Vulkan. Punchy draws the held item a second time. Report it to Punchy's developer.
+
+## Screenshots are black (old Intel graphics, OpenGL)
+
+F2 screenshots are fully black. Seen on an Intel HD 2500 with 1.21.11 to 26.2.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

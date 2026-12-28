@@ -72,3 +72,9 @@ Known bug. Fixed in the next PolyCrosshair update. Restart the launcher once it 
 If the server moves you while your mouse is over the crosshair editor, OneConfig keybinds, including the menu key, stop working.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it. To get them back, open OneConfig with `/oneconfig` or its pause menu button.
+
+## Attack indicator disappears with Crosshair Addons
+
+It happens with **Customize Attack Indicator** on, as soon as Crosshair Addons shows an icon below the crosshair, such as its elytra icon.
+
+Known bug. Fixed in the next PolyCrosshair update. Restart the launcher once it is out.

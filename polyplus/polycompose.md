@@ -45,3 +45,13 @@ Fixed in PolyCompose 3.3.0. Update (OneClient: restart the launcher). The overla
 ## Controller buttons show while playing with keyboard and mouse
 
 Known bug. Fixed in the next PolyCompose update. Restart the launcher once it is out.
+
+## Fixed in the next PolyCompose update
+
+Restart the launcher once it is out.
+
+* **The crash screen or another screen is blank, or does not open, while the game starts.**
+* **Text keeps its old size after a font or resource pack change.**
+* **Player and entity previews stay blank at very low FPS.**
+* **Crash while loading a player head.**
+* **Wrong item icons (1.8.9 and 1.21.1).**

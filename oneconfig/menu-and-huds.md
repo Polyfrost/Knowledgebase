@@ -177,3 +177,19 @@ Since OneConfig 1.13.0 there is a switch for it in OneConfig's **Preferences**.
 ## Hide HUDs behind the OneConfig menu
 
 Turn on **Hide HUD in Menu** in OneConfig's settings (OneConfig 1.13.0 and newer).
+
+## Fixed in the next OneConfig update
+
+Restart the launcher once it is out.
+
+* **Changes made in a mod's own settings screen (YACL) do not show in OneConfig.**
+* **Short searches such as `fov` also find unrelated options.**
+* **Config previews stay blank at very low FPS, or are far too small with VulkanMod (1.21.11 and 26.1).**
+* **Clicks on HUD elements are lost or land on the wrong button.**
+* **A settings screen opened with a chat command, such as `/crashpatch`, closes right away.**
+
+## "The UI hit a rendering error and had to close" (`Key ... was already used`)
+
+The log says, for example, `Key "bobby" was already used`. The mods menu has the same mod card twice. Restart the game to clear it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

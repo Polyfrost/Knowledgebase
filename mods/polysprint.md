@@ -22,14 +22,18 @@ Set **Display Mode** to **Icons**. Needs PolySprint 1.3.9 or newer.
 
 If you leave a world while riding, the HUD can keep showing "Riding". It can also show for a whole Keyframe export.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next PolySprint update. Restart the launcher once it is out.
 
 ## The HUD never says "Riding" (1.21.1 and newer)
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next PolySprint update. Restart the launcher once it is out.
 
 ## `/polysprint` closes right away
 
 Chat closes itself after the command and takes the settings with it. Open PolySprint from the OneConfig menu (Right Shift) instead.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next PolySprint update. Restart the launcher once it is out.
+
+## The HUD shows Toggle Sprint as on while a screen is open
+
+Known bug. Fixed in the next PolySprint update. Restart the launcher once it is out.

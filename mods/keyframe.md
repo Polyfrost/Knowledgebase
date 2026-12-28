@@ -189,12 +189,50 @@ At some export frame rates, such as 144, 360 or 480 FPS, the file can report dou
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Several clips show up merged on one timeline
+
+**Watch** adds the clip to the project you had open last.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The preview plays in slow motion
+
+Below 20 FPS the preview cannot keep up, so 4x and 8x can look like 1x.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The boat jumps ahead and snaps back in the preview
+
+It happens at low FPS. The exported video is fine.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The editor opens by itself after a replay failed
+
+It can open when you join a server later.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Block breaking sounds are missing in the replay (1.21.1 to 26.2)
+
+The hit sounds while mining a block are not played.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Things that look wrong in a replay
+
+* **The Shift preview of a shulker box does not show.**
+* **Potion effect timers stay at 0.**
+* **A sound still plays after you pause.**
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Fixed in the next Keyframe update
 
 Restart the launcher once it is out.
 
 * **Exports of clips that start partway into a recording are out of sync.**
-* **A server resource pack that was removed during the recording stays on when you watch it back.**
+* **A server resource pack that was removed during the recording stays on when you watch it back.** Custom models from server plugins such as Nexo can also be missing.
 * **Editor shortcuts trigger while you type, for example when you rename a project.**
 * **Long descriptions and tooltips in the editor are cut off.**
 * **The world flickers behind the editor while thumbnails load (1.8.9).**

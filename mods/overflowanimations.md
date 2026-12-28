@@ -114,3 +114,13 @@ Known bug. Fixed in the next OverflowAnimations update. Restart the launcher onc
 ## 2D dropped items vanish for half of every spin
 
 Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## Stripes on hurt mobs with the 1.7 hit color (1.8.9)
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## Strikethrough text is too high with ViaFabricPlus
+
+The line moves up twice on 1.12.2 and older servers, and the option to turn the fix off is missing.
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.

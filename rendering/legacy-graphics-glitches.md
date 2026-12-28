@@ -175,3 +175,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 The cracks show what is behind the glass, without its colour. This is a Minecraft 1.8.9 bug.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## See-through hole for one frame when you place or break a block (1.8.9)
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

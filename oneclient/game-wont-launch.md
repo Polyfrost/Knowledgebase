@@ -83,6 +83,10 @@ A file was damaged on disk, often after a crash, forced shutdown, or bad downloa
 
 If one mod keeps crashing (for example on window focus), delete it and reinstall it from the launcher.
 
+## `ClassNotFoundException: kotlin.Result` at launch
+
+A file is damaged or missing. Open the instance settings and run **Verify Files**, then launch again.
+
 ## "A damaged file crashed the game" naming a resource pack
 
 Error: `Failed to open pack ...` / `java.util.zip.ZipException: invalid CEN header`

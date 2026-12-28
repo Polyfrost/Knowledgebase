@@ -62,3 +62,7 @@ The thinnest line PolyHitbox allowed was thicker than the thinnest vanilla one. 
 ## Draw Over Entity turns off next to nearby blocks
 
 Fixed in PolyHitbox 1.5.1. Update (OneClient: restart the launcher).
+
+## Hitboxes stay hidden because of a bad config value
+
+Known bug. Fixed in the next PolyHitbox update. Restart the launcher once it is out.
