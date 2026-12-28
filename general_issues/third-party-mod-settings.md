@@ -144,6 +144,7 @@ Vanilla also raises the sword. Debugify's MC-127970 fix only moves the hand that
 
 ## SkyBlock: the amount you type on a sign is not used
 
-Clicking **Done** fails about half the time, for example when withdrawing from the bank. Seen on 26.3. The cause is not known yet. Pressing Escape also submits the sign, and that worked every time for the user who reported it.
+Clicking **Done** sometimes does nothing, for example when withdrawing from the bank. Seen on 26.3. When the click closes the sign, Polydium can also count it as a use click in the world. It happens if your use key is the left mouse button. Pressing Escape also submits the sign and does not have this problem.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+

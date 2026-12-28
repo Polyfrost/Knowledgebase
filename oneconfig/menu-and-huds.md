@@ -193,3 +193,27 @@ Restart the launcher once it is out.
 The log says, for example, `Key "bobby" was already used`. The mods menu has the same mod card twice. Restart the game to clear it.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Closing a mod's screen goes to the title screen instead of OneConfig
+
+It happens with screens that open from a button in a mod's settings (YACL), also while you are in a world.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The Mods page goes back to All after you open a mod
+
+If you pick another tab, such as HUD, open a mod and go back, the page shows **All** again.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The HUD editor's shortcuts button covers a HUD
+
+The button can sit on top of a HUD and take its clicks.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## uku's Armor HUD does not turn off from its card
+
+Clicking the bottom of the card on the Mods page only opens the HUD editor.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

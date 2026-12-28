@@ -111,6 +111,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Bobby | Freeze of about 300 ms when the server teleports you or you change arena | Reduced in Polydium 1.4.44. Update (OneClient: restart the launcher). Still freezing? Open a support ticket with a spark profile. |
 | Bobby with BactroMod | 1-2 second freezes | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Bobby with Hold That Chunk | Lower FPS on big packs | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
+| Bobby with C2ME | Crash when you leave a world or open a Keyframe replay, `CancellationException` in Bobby `Worlds$CopyJob` | Happens while Bobby's Dynamic Multi World is merging worlds. Known bug, being fixed. Open a support ticket with your latest.log. |
+| Lomka 1.1.0 (1.8.9) | Crash on launch, `InjectionError` on `World` that names `sarcio` and `lomka` | Clashes with the bundled Sarcio 1.2.2. A Sarcio fix is being made. Remove Lomka until it is out. |
 | Xaero's World Map and Simple Voice Chat | Short freeze on every server join, switch or disconnect | Known bug, being fixed. Open a support ticket with a spark profile. |
 | Simple Voice Chat (1.21.11) | Input freezes for a few seconds on the first singleplayer world join | Fixed in Polydium 1.4.44. Update (OneClient: restart the launcher). |
 | Reflex AntiLag (OpenGL) | Game freezes about 20 seconds when switching shader packs | Known incompatibility, being looked at. Open a support ticket with your latest.log. |

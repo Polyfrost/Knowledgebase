@@ -87,6 +87,14 @@ If one mod keeps crashing (for example on window focus), delete it and reinstall
 
 A file is damaged or missing. Open the instance settings and run **Verify Files**, then launch again.
 
+## Crash window says a mod needs another mod, and **Enable** does not help
+
+For example, "Tekst needs polydium", and Polydium is listed as disabled. The disabled jar is an old version, so the game crashes again after you enable it.
+
+Delete the old disabled jar in the instance's Mods tab, make sure the bundled copy is turned on, and restart the launcher.
+
+Known bug, being fixed.
+
 ## "A damaged file crashed the game" naming a resource pack
 
 Error: `Failed to open pack ...` / `java.util.zip.ZipException: invalid CEN header`

@@ -78,7 +78,7 @@ Leaving the server when you open a recording or clip is normal.
 
 ## The editor is very slow with a long recording
 
-With long recordings, such as an hour, the editor can freeze when you open them or click on the timeline. Keyframe reads the whole file several times while the game waits.
+With long recordings, such as an hour, the editor can freeze when you open them, add a clip to the timeline or click on the timeline. Jumping a few minutes ahead can take up to a minute. Keyframe reads the whole file several times while the game waits.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
@@ -216,6 +216,24 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## Block breaking sounds are missing in the replay (1.21.1 to 26.2)
 
 The hit sounds while mining a block are not played.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Dragging on the timeline skips frames
+
+A fast drag jumps straight to the cursor instead of playing up to it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## An expired "Save the kill?" popup still shows
+
+Its **Save** button does nothing. If you accept an offer from the last world after you joined another one, the clip can show the wrong moment.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## No Blur+ blur in the editor preview
+
+Menus in a replay have no blur behind them in the preview.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 

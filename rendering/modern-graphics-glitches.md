@@ -203,3 +203,7 @@ Seen on 26.3 with Vulkan. Punchy draws the held item a second time. Report it to
 F2 screenshots are fully black. Seen on an Intel HD 2500 with 1.21.11 to 26.2.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Parts of the world are missing in and around portals (Immersive Portals with Sodium)
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

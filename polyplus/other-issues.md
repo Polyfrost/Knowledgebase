@@ -205,3 +205,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Happens when you open the HUD editor from the title screen before you joined any world.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The pause menu shows too few players on a server
+
+It counts the players in your tab list. On networks, and on servers that hide part of the list, that is less than the server's real player count.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

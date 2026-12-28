@@ -276,6 +276,12 @@ Some frames are sharp and the next ones are very blurred. It is easiest to see w
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## PolyBlur: your player and name tag look jagged in F5 (1.8.9)
+
+It happens in third person with Unity blur while you turn the camera.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Simple Voice Chat asks you to set it up on every join
 
 The chat message comes back until you finish the setup once. Press the key it names and go through the steps.
@@ -315,3 +321,9 @@ Known bug. Fixed in the next ChatTweaks update. Restart the launcher once it is 
 ## SoundTweaks: block sounds play twice on Hypixel (1.8.9)
 
 Known bug. Fixed in the next SoundTweaks update. Restart the launcher once it is out.
+
+## Shield Status 4.3.0: lower FPS with a shield in the hotbar or a menu
+
+The log says `Shield Status GUI shields will redraw every frame`. Shield Status 4.3.0 changed its code, so Polydium can no longer reuse the drawn shield icon.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -30,6 +30,7 @@ The same thing happens in other games, so it is the compositor or input setup, n
 
 ## Links and "Open Pack Folder" do nothing
 
-Clicking a link in game or **Open Pack Folder** does nothing. Seen on KDE.
+Clicking a link in game or **Open Pack Folder** does nothing. It happens on 1.21.1 to 26.2 with GameMode on, which is the launcher's default.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+

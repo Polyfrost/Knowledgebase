@@ -55,3 +55,9 @@ Restart the launcher once it is out.
 * **Player and entity previews stay blank at very low FPS.**
 * **Crash while loading a player head.**
 * **Wrong item icons (1.8.9 and 1.21.1).**
+
+## A player head keeps the default skin until you restart
+
+After several failed downloads, PolyCompose stops trying to load the skin.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

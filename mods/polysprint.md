@@ -37,3 +37,9 @@ Known bug. Fixed in the next PolySprint update. Restart the launcher once it is 
 ## The HUD shows Toggle Sprint as on while a screen is open
 
 Known bug. Fixed in the next PolySprint update. Restart the launcher once it is out.
+
+## Toggle Sprint and Toggle Sneak turn off after playing 1.8.9
+
+It happens when 1.8.9 and a newer version share one game folder. 1.8.9 does not save these two options, so they go back on the newer version.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
