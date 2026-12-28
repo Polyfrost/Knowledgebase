@@ -100,6 +100,8 @@ Some servers, such as PvPHQ, send their own cooldowns, timers, waypoints and hol
 
 Since PolyPlus 2.7.10, the cooldowns, timers and height limit are HUDs you can move in the HUD editor, and each Apollo feature has its own on/off setting.
 
+Options to hide the cooldown icon, the timer bar, chosen items or the height limit label are being added.
+
 With an Apollo feature turned off, its HUD can still show greyed out in the HUD editor and cannot be deleted (seen on 26.4). Known bug, being fixed. Open a support ticket with your latest.log.
 
 ## Hit animation wrong after a missed hit (Minemen, PvP Club)

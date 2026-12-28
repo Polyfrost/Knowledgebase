@@ -69,3 +69,9 @@ Known bug. Fixed in the next Chatting update. Restart the launcher once it is ou
 ## Crash when a chat screenshot fails (1.21.1 and newer)
 
 Known bug. Fixed in the next Chatting update. Restart the launcher once it is out.
+
+## Chat Window settings reset on every start
+
+It happens when the vanilla **Chat Text Size** is at 0% (OFF). Chatting then saves a position that OneConfig cannot read.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

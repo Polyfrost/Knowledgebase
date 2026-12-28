@@ -40,7 +40,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Carpet PVP | Sword blocking pose or right-click animation looks wrong | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Spatial GUI | Crash on startup (`spatialGUI$pokeHand` in `HandRendererMixin`), or crash when a server transfers you | The startup crash is fixed in Spatial GUI 1.13.2-hotfix (26.3). Update Spatial GUI. If it still crashes, remove it. |
 | totem_highlight 1.0.0 | `InvalidMixinException` (`HandledScreenMixin`) | Remove totem_highlight. |
-| Client Projectiles 1.1.2 (26.2) | Crash when a splash potion is thrown, `EventBuffer.addEntity` in the crash report | A bug in Client Projectiles that its developer knows about. A Polydium fix is being made. Remove the mod until then. |
+| Client Projectiles 1.1.2 (26.2 and newer) | Crash when a splash potion is thrown, `EventBuffer.addEntity` in the crash report | A bug in Client Projectiles that its developer knows about. A Polydium fix is being made. Remove the mod until then. |
 | HeroBot with SnapClip | Critical injection failure on `canSeeWorld` in WorldRenderer | Remove one of them. Removing SnapClip lets you keep HeroBot. |
 | Totem Party Popper with Totem Tweaks | `InjectionError ... tpp.mixins.json:TotemRenderMixin ... @ModifyConstant ... Scanned 0 targets` | Remove one of them. |
 | Totem Pop Chams 1.1.1 (26.3 and newer) | Crash when a totem pops, `Render pass color attachment count must match pipeline color target state count` | Its wireframe mode does not work on these versions. Known incompatibility, being fixed. Open a support ticket with your latest.log. |

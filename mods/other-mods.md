@@ -61,6 +61,12 @@ Restart the launcher once it is out.
 * **Voxyl, ChromaticForge's Chat and Environmental are blocked.**
 * **The game crashes at startup when a mod names a mixin config that is not in its jar.**
 
+## ForgeCompat: Gui Scale Mod does nothing (1.8.9)
+
+`/guiscale` is an unknown command. ForgeCompat does not load the main part of mods that are built only as a coremod.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## ForgeCompat: Xaero's World Map stuck on "Preparing World Map" (1.8.9)
 
 The Forge Xaero's World Map stays on "Preparing World Map...", or opening waypoints from the map crashes with `NullPointerException` in `GuiWaypoints` ("this.displayedWorld is null").

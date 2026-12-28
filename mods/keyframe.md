@@ -24,6 +24,8 @@ Keyframe watches for highlights and offers a clip of them. Press Y to save it or
 
 To stop the popups, open Keyframe's settings, go to **Shadow Replay > Highlights** and turn off **Clip combos** and **Clip kills** (this also covers final kills). **Clip bed breaks** is off by default. Since Keyframe 1.0.2 the popup also has a **Don't show again** button for that kind of clip. Update (OneClient: restart the launcher).
 
+An option to save highlights without asking is being added.
+
 To get fewer combo popups instead, raise **Combo hits** in the same place. The default is 5 hits in a row.
 
 ## Turn off background recording
@@ -111,7 +113,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Happens since OneConfig 1.13.0.
 
 * **With Show HUD off, OneConfig HUDs such as VanillaHUD's hearts and hotbar stay in the exported video:** fixed in the next Keyframe update. Restart the launcher once it is out.
-* **In the preview, the hotbar, hearts and food sit too high and too far left:** their position in the exported video is right. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+* **In the preview, the hotbar, hearts and food sit too high and too far left:** their position in the exported video is right. A server's sidebar can also be out of line with its background. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## The last frames of an exported clip jump back and forth
 
@@ -169,6 +171,8 @@ PolyCompose's profiler overlay used F9 in older versions. Fixed in PolyCompose 3
 
 Much shorter since Keyframe 1.0.1. Update (OneClient: restart the launcher).
 
+A smaller spike every 5 minutes can remain when your chat history is long, because Keyframe saves the whole chat again each time. Known bug, being fixed.
+
 Still seeing lag spikes with Keyframe? Open a support ticket with your latest.log and a spark profile taken while it lags.
 
 ## Kills on some servers do not offer a clip
@@ -195,6 +199,12 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Server resource packs reload every time you switch clips
+
+Keyframe unloads and loads the recorded server's packs for every clip, even when both clips use the same ones.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## The preview plays in slow motion
 
 Below 20 FPS the preview cannot keep up, so 4x and 8x can look like 1x.
@@ -210,6 +220,18 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## The editor opens by itself after a replay failed
 
 It can open when you join a server later.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Play does nothing after a replay failed
+
+Move the playhead on the timeline to load the replay again.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Closing the Mods page does not return to the editor
+
+If no replay is loaded, you end up in the lobby or on the main menu instead.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 

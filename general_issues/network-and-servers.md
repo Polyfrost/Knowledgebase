@@ -46,6 +46,12 @@ Your log is full of `[voicechat] Connection timeout`. Simple Voice Chat 2.6.x ke
 
 Known bug. Fixed in the next Simple Voice Chat update (2.7.0). Restart the launcher once it is out.
 
+## The screen freezes about 10 seconds when a round starts or you switch servers
+
+Your log shows `[Render thread] [voicechat] Connecting to voice chat server`, then nothing for about 11 seconds. Simple Voice Chat 2.6.x looks up the voice server's address while the game waits, so a slow DNS lookup freezes the screen. Seen on 1.21.11.
+
+Known bug. Fixed in the next Simple Voice Chat update (2.7.0). Restart the launcher once it is out. A faster DNS server can also help, see [Windows issues](windows.md#slow-server-join-from-dns).
+
 ## Slow server join
 
 See [Windows issues](windows.md#slow-server-join-from-dns).

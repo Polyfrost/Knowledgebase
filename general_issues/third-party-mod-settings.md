@@ -147,3 +147,7 @@ Vanilla also raises the sword. Debugify's MC-127970 fix only moves the hand that
 Clicking **Done** sometimes does nothing, for example when withdrawing from the bank. Seen on 26.3. When the click closes the sign, Polydium can also count it as a use click in the world. It happens if your use key is the left mouse button. Pressing Escape also submits the sign and does not have this problem.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Can I get banned for Favorita?
+
+We know of no bans for it. When a shift-click would hit a locked slot, Favorita replaces it with several normal clicks in the same tick, which a strict server could notice. The server's own rules decide what is allowed.

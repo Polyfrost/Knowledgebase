@@ -37,6 +37,12 @@ High resolution and high geometry packs cost far more than the client itself:
 
 Keep Sodium Video Settings > Performance > **Animate Only Visible Textures** on. When comparing against another client, use the same packs, spot and time of day. If FPS is still low, open a support ticket with your latest.log and a spark profile so we can track it.
 
+## Low FPS near trees with VanillaTweaks leaves (26.4)
+
+Some leaf textures in the pack have nearly invisible pixels where the holes should be. The game then draws those leaves as see-through blocks, which is much slower. One user had 306 FPS with the pack and 577 without it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Running out of video memory with a sky pack (Vulkan)
 
 Nuit loads every sky texture up front, so large sky packs use a lot of VRAM.

@@ -103,3 +103,9 @@ Known bug, being fixed. Open a support ticket with your launcher log.
 ## Launcher image cache uses gigabytes of disk space
 
 The launcher never deleted images you saw while browsing. Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out. It then keeps the cache under 512 MB.
+
+## The lobby stays in memory after you use an emote
+
+PolyPlus can keep an old world or the lobby in RAM after you join another world.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

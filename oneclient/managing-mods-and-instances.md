@@ -196,6 +196,12 @@ The launcher does not show this clearly yet. Known bug, being fixed.
 
 A new modded instance, such as Forge, starts with default settings. Until the launcher can copy them, see [Copy settings and keybinds to a Forge instance](#copy-settings-and-keybinds-to-a-forge-instance).
 
+## A resource pack you added shows in the Mods tab
+
+A pack zip that was once added as a mod keeps that type, also when you add it again under Textures. The game then does not list it as a resource pack.
+
+Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out.
+
 ## The launcher freezes when you open the Screenshots tab
 
 It happens with a lot of screenshots, such as 3000, because the launcher loads all of them at once.

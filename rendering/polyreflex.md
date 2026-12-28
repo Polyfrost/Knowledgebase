@@ -35,3 +35,9 @@ If it still fails, open a support ticket with the newest launcher log.
 ## Don't use a third-party "Reflex" mod with PolyReflex
 
 Third-party reflex mods (for example "Reflex AntiLag") hook the same frame timing as PolyReflex. Remove the third-party mod and keep PolyReflex.
+
+## Keyframe exports are slow with PolyReflex (NVIDIA)
+
+NVIDIA Reflex also paces and caps the frames of an export.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

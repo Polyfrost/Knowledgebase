@@ -93,3 +93,9 @@ It was removed on purpose in EvergreenHUD 3.10.7, because many competitive PvP s
 ## Item Counter shows a wrong durability percentage
 
 Happened with items that have more than about 21 million durability. Fixed in EvergreenHUD 3.10.7. Update (OneClient: restart the launcher).
+
+## A custom font does not change Keystrokes and other HUDs
+
+If you pick your own font, such as Nunito, in a HUD's Style tab, Keystrokes, Armor, Inventory, Clock, Direction, Media, Potion Effects and some other HUDs stay in the Minecraft font. The Minecraft and Poppins choices work. The bug is in OneConfig.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
