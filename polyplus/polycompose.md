@@ -75,4 +75,4 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Seen on 26.3 with OpenGL and a mod that adds chroma text. It can happen on 26.2 and newer when you open the OneConfig menu.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+The bug is in the mod that adds the chroma text: it moves to its next buffer several times per frame instead of once. Update that mod. If it has no fix yet, remove it and report the crash to its developer.

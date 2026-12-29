@@ -38,6 +38,17 @@ If something looks wrong or crashes, open a support ticket with your latest.log.
 
 Polydium 1.5.0 for 1.8.9 adds an **Entity Distance** slider on the Polydium page in Video Settings. It goes from 8 to 120 blocks and starts at the vanilla distance.
 
+## New performance options in Polydium 1.6.0 (1.8.9)
+
+They are in Video Settings and all off by default. OneClient gets the update with a bundle update, so restart the launcher to check for it.
+
+* **Display Decoupler**, with settings for shown frames and input polls.
+* **No Pause Between Frames**, **Read the Clock Once** and **Only Send Changes**.
+* How often lighting, the debug screen, the tab list and the sidebar update.
+* Toggles for sky, clouds, weather, particles and name tags, and an FPS counter.
+
+Polydium 1.6.0 also fixes a memory leak on Vulkan each time shaders load again, for example after you change resource packs.
+
 ## Where are the Polydium settings?
 
 **OneConfig > Performance > Polydium**. Some Polydium options, such as **Capture-Friendly Borderless**, are also in **Video Settings**.

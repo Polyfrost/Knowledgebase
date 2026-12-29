@@ -28,6 +28,10 @@ HyBedWars **Height Overlay** (on by default) darkens blocks at the map's height 
 
 Large dark see-through shapes in the empty sky at the height limit are a bug in the same overlay. Known bug, being fixed.
 
+## HyBedWars: bed colors are wrong on the Treenan map
+
+The bed list HyBedWars uses has no entry for this map yet. Known bug, being fixed. Once the map is added, restart the game. No mod update is needed.
+
 ## ChatBlock does not block a message
 
 Each ChatBlock list entry is a regex that must match the whole message, not just part of it. A bare name only blocks a message that is exactly that name. Wrap it like `.*Name.*` to block any message that contains it.

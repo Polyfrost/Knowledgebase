@@ -149,7 +149,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Spyglass Astronomy 1.0.20 (1.21.11) | Vanilla title screen instead of the PolyPlus lobby, `Lobby scene tick failed` in the log | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | Serene Seasons | Lobby closes back to the vanilla menu, `Lobby scene extract failed` in the log | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | PvPInsight alpha.16.1 and alpha.17 (1.21.11) | On PvPHQ, "Loading terrain..." and "Reconfiguring..." repeat forever after a server switch | Remove PvPInsight. The loop stops without it. |
-| BetterNickname 1.2.0 (Forge, 1.8.9) | Missing from the mods list, `NoClassDefFoundError` for `ReceivePacketEvent` in the log | ForgeCompat does not support it yet. Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
+| BetterNickname 1.2.0 (Forge, 1.8.9) | Missing from the mods list, `NoClassDefFoundError` for `ReceivePacketEvent` in the log | Fixed in ForgeCompat 1.1.13. OneClient gets it with a bundle update, so restart the launcher to check for it. |
 | Better Night Vision 1.0.4 (1.21.1, 1.21.11) | Crash when the camera has night vision and you do not, for example in a replay | Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | HyInfo 3.4.0 (1.8.9) | Tab list names, stats and heads do not line up | Fixed: OneClient went back to HyInfo 3.3.2. Restart the launcher. |
 | Nvidium | Low FPS | Remove Nvidium and use Polydium's Vulkan renderer instead. |

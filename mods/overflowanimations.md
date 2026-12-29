@@ -124,3 +124,9 @@ Known bug. Fixed in the next OverflowAnimations update. Restart the launcher onc
 The line moves up twice on 1.12.2 and older servers, and the option to turn the fix off is missing.
 
 Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## Two settings do the opposite of their name (1.21.11 and newer)
+
+**Show Projectiles Right Away** and **Don't Move Cape With a Chestplate** are reversed.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

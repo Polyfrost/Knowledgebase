@@ -234,7 +234,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 If you let go of Ctrl right after pressing G, the keybind may not trigger, or one set to only G triggers instead.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
 
 ## Bold shows as off for a group of HUDs, but some are bold
 

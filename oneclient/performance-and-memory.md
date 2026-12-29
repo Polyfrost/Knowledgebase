@@ -112,6 +112,6 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## The last world stays in memory after you leave it
 
-Polydium, PolyHitbox and EvergreenHUD can keep the old world in RAM until you join another one. On 1.8.9, OverflowAnimations does this too. PolyBlur and ForgeCompat also keep more memory than they need.
+Polydium (26.1 and newer), PolyHitbox and EvergreenHUD can keep the old world in RAM until you join another one. On 1.8.9, OverflowAnimations does this too. PolyBlur also keeps more memory than it needs.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next update of each of these mods. Restart the launcher once they are out.

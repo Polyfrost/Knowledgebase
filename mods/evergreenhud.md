@@ -117,3 +117,9 @@ Hitting another player sets the count back to 0 on purpose.
 ## Show your health as a number
 
 A Health HUD is being added to EvergreenHUD. It shows your own health, without absorption hearts.
+
+## In Game Time shows AM in the afternoon
+
+It also shows 12 PM at midnight, and with PolyTime it shows the time PolyTime sets instead of the world's time.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

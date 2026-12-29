@@ -52,22 +52,26 @@ ForgeCompat skips ChatTriggers for now, so `/ct` says "Unknown command". The log
 
 Forge on modern Minecraft versions is not supported.
 
-The `.forgecompat` folder in the instance keeps a cache for every old ForgeCompat version, which can take more than 100 MB each. A cleanup is being added.
+The `.forgecompat` folder in the instance keeps a cache for every old ForgeCompat version, which can take more than 100 MB each. ForgeCompat 1.1.13 deletes the old ones.
 
-### Fixed in the next ForgeCompat update
+### Fixed in ForgeCompat 1.1.13
 
-Restart the launcher once it is out.
+OneClient gets it with a bundle update, so restart the launcher to check for it. Outside OneClient, ForgeCompat now also needs Fabric Language Kotlin.
 
 * **Antimations crashes when a world loads.**
 * **HitSpan loses its settings and HUDs.**
+* **Mods made for OneConfig 0 crash, or lose their settings, HUDs or keybinds.** Their HUDs also stay in place now when you resize the window.
+* **Chat messages from those mods show color codes such as `&a` as text.**
 * **Voxyl, ChromaticForge's Chat and Environmental are blocked.**
 * **The game crashes at startup when a mod names a mixin config that is not in its jar.**
+* **Some mod settings go back to default every time you start the game.** This happened to config files saved as UTF-16.
+* **Replays break with Forge mods that hook into the server connection.**
 
 ## ForgeCompat: Gui Scale Mod does nothing (1.8.9)
 
-`/guiscale` is an unknown command. ForgeCompat does not load the main part of mods that are built only as a coremod.
+`/guiscale` is an unknown command. ForgeCompat did not load the main part of mods that are built only as a coremod.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Fixed in ForgeCompat 1.1.13. OneClient gets it with a bundle update, so restart the launcher to check for it.
 
 ## ForgeCompat: Xaero's World Map stuck on "Preparing World Map" (1.8.9)
 
@@ -167,7 +171,7 @@ AutoText 0.1.2 checks the wrong key codes for modifier keys. It also happens on 
 
 Keys tapped very quickly can be missed, and a macro on a mouse button can be sent twice.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next AutoText update. Restart the launcher once it is out.
 
 ## Very Many Players (VMP): slowed for one extra tick after a teleport out of a cobweb
 
@@ -239,19 +243,27 @@ Fixed in ChatTweaks 1.2.9 and Chatting 3.2.11. Update both (OneClient: restart t
 
 The background covers the image and its text.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next ChatTweaks update. Restart the launcher once it is out.
 
 ## ChatTweaks: stutter and growing memory use with image previews
 
 Seen most on 1.8.9, where every preview you open stays in memory.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next ChatTweaks update. Restart the launcher once it is out.
 
 ## OverflowParticles: settings for the Cloud particle do nothing (1.21.1 and newer)
 
 The log also shows "already registered" warnings for `explosion`, `underwater`, `cloud` and `falling_dust`. The warnings are harmless.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next OverflowParticles update. Restart the launcher once it is out.
+
+## OverflowParticles: custom color and size do nothing with Sodium (1.21.1)
+
+Known bug. Fixed in the next OverflowParticles update. Restart the launcher once it is out.
+
+## OverflowParticles: hide explosion particles
+
+Turn off **Explosion**, **Poof** and **Gust** in the OverflowParticles settings.
 
 ## OverflowParticles: no-clip option does nothing (1.8.9)
 
@@ -369,3 +381,19 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## Change the height of your shield
 
 Open the **Overlay Tweaks** settings and change **Shield Height**.
+
+## TeamColors: the OneConfig menu breaks when you open its settings
+
+The menu jitters or disappears. TeamColors 1.2.5 does not work with OneConfig 1.13.0 yet.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Screencapper: the preview of your last screenshot is in the next one
+
+It happens when you take another screenshot while the preview is still on screen.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## LegacySkinLayers: freeze when you switch worlds
+
+Known bug. Fixed in the next LegacySkinLayers update. Restart the launcher once it is out.

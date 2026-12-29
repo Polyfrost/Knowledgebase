@@ -228,3 +228,15 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Argentum draws bold text with the same offset for every font size, so it looks heavier than in OptiFine.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Players and mobs look see-through or too bright (1.8.9)
+
+They look like holograms, often only from some angles. Argentum can draw them with the wrong blending when no entity on screen has a glowing outline.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The whole screen flickers with a shader pack and Only Send Changes (1.8.9)
+
+**Only Send Changes** is a new Polydium 1.6.0 option and is off by default.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

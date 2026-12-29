@@ -93,3 +93,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 It happens when the line above is a message from the same player. Chatting takes the leave message for another message from them and hides the repeated head.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Short freeze when you switch chat tabs, search or take a chat screenshot
+
+Known bug. Fixed in the next Chatting update. Restart the launcher once it is out.
