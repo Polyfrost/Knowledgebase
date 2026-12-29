@@ -99,3 +99,9 @@ Happened with items that have more than about 21 million durability. Fixed in Ev
 If you pick your own font, such as Nunito, in a HUD's Style tab, Keystrokes, Armor, Inventory, Clock, Direction, Media, Potion Effects and some other HUDs stay in the Minecraft font. The Minecraft and Poppins choices work. The bug is in OneConfig.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## HUDs shown with the visibility key do not update
+
+If you hide a HUD and show it with its visibility key, Item Counter, Item Tracker, Item Lore, Potion Effects and Ping keep their old content, and the Media Player buttons do nothing. If the key hides Potion Effects, the vanilla effect icons stay hidden too.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

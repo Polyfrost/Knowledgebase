@@ -28,6 +28,7 @@ Polydium 1.5.0 for 1.8.9, released on December 28, 2026, adds an experimental Vu
 
 * It turns on by itself on Apple silicon and on computers with a dedicated graphics card.
 * The game goes back to OpenGL if Vulkan can't start.
+* Polydium 1.5.1 for 1.8.9 sends every frame to the display and lets the graphics driver drop the extra ones.
 * To choose it yourself, use **Graphics API** on the Polydium page in Video Settings.
 
 If something looks wrong or crashes, open a support ticket with your latest.log.

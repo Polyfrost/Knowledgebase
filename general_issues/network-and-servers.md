@@ -52,6 +52,12 @@ Your log shows `[Render thread] [voicechat] Connecting to voice chat server`, th
 
 Known bug. Fixed in the next Simple Voice Chat update (2.7.0). Restart the launcher once it is out. A faster DNS server can also help, see [Windows issues](windows.md#slow-server-join-from-dns).
 
+## Voice chat stops when you connect headphones in game
+
+Simple Voice Chat 2.6.x may not follow a change of audio device. Connect your headphones before you start the game, or restart the game after connecting them.
+
+If it still does not work, open a support ticket with your latest.log.
+
 ## Slow server join
 
 See [Windows issues](windows.md#slow-server-join-from-dns).

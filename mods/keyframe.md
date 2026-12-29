@@ -269,6 +269,10 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Fixed in Keyframe 1.0.2. Update (OneClient: restart the launcher).
 
+## Resize the editor panels or watch the preview fullscreen
+
+Both are being added.
+
 ## Save every clip as its own video
 
 The export joins all clips on the timeline into one video. An option to export them separately is being added.

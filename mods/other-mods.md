@@ -52,6 +52,8 @@ ForgeCompat skips ChatTriggers for now, so `/ct` says "Unknown command". The log
 
 Forge on modern Minecraft versions is not supported.
 
+The `.forgecompat` folder in the instance keeps a cache for every old ForgeCompat version, which can take more than 100 MB each. A cleanup is being added.
+
 ### Fixed in the next ForgeCompat update
 
 Restart the launcher once it is out.
@@ -161,6 +163,12 @@ On 26.x, **Container GUI Scale** also takes whole numbers only.
 
 AutoText 0.1.2 checks the wrong key codes for modifier keys. It also happens on 26.3 and newer. Fixed in AutoText 0.1.3. Update (OneClient: restart the launcher).
 
+## AutoText: a quick tap sends nothing, or a click sends twice (26.4)
+
+Keys tapped very quickly can be missed, and a macro on a mouse button can be sent twice.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Very Many Players (VMP): slowed for one extra tick after a teleport out of a cobweb
 
 VMP skips the move that clears the cobweb slowdown. Some server anticheats flag this. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
@@ -226,6 +234,24 @@ Known bug. Fixed in the next PolyBlur update. Restart the launcher once it is ou
 With a long chat history, opening chat, changing chat settings or switching Chatting's tabs could freeze the game for up to about a second.
 
 Fixed in ChatTweaks 1.2.9 and Chatting 3.2.11. Update both (OneClient: restart the launcher).
+
+## ChatTweaks: image previews are an empty box (1.21.1)
+
+The background covers the image and its text.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## ChatTweaks: stutter and growing memory use with image previews
+
+Seen most on 1.8.9, where every preview you open stays in memory.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## OverflowParticles: settings for the Cloud particle do nothing (1.21.1 and newer)
+
+The log also shows "already registered" warnings for `explosion`, `underwater`, `cloud` and `falling_dust`. The warnings are harmless.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## OverflowParticles: no-clip option does nothing (1.8.9)
 

@@ -45,3 +45,9 @@ Fabric Loader wrongly reports MacOS Input Fixes as incompatible. This is a known
 ## Big FPS drop with the inventory or chat open (Blur+)
 
 Blur+ blurs the whole screen behind in-game menus, which is costly at high Mac resolutions. Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
+
+## The game does not start on macOS 10.14 or 10.15
+
+Newer Java builds are made for macOS 11 and cannot open a window on these versions. On 10.14 the game's sound library fails too.
+
+Known bug, being fixed. Open a support ticket with your launcher log.

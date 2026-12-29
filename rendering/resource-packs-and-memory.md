@@ -82,6 +82,8 @@ Yes. Moving a pack between lists in the Packed Packs screen only changes which l
 
 Servers whose resource pack has many large font textures can push VRAM over budget, which causes GPU spikes when chunks load. ImmediatelyFast keeps a large texture for every font page.
 
+On 1.21.11 to 26.2, ImmediatelyFast also rebuilds all fonts of a server's pack at full size when you leave that server or close a replay of it. If the GPU runs out of memory then, the game turns off your own resource packs. Turn them back on in the Resource Packs screen.
+
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Text or player names are invisible with an old resource pack

@@ -75,3 +75,9 @@ Known bug. Fixed in the next Chatting update. Restart the launcher once it is ou
 It happens when the vanilla **Chat Text Size** is at 0% (OFF). Chatting then saves a position that OneConfig cannot read.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Short freeze when you switch chat tabs, search or take a chat screenshot
+
+It is worse with many chat messages and many players online.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

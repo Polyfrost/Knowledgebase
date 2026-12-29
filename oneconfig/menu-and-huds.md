@@ -217,3 +217,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Clicking the bottom of the card on the Mods page only opens the HUD editor.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The game hangs forever while starting
+
+Two parts of OneConfig can wait for each other during startup. It is very rare. Close the game and start it again.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

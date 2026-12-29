@@ -109,3 +109,9 @@ The launcher never deleted images you saw while browsing. Known bug. Fixed in th
 PolyPlus can keep an old world or the lobby in RAM after you join another world.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The last world stays in memory after you leave it
+
+Polydium, PolyHitbox and EvergreenHUD can keep the old world in RAM until you join another one. PolyBlur and ForgeCompat also keep more memory than they need.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

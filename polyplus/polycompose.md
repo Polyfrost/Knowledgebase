@@ -55,6 +55,14 @@ Restart the launcher once it is out.
 * **Player and entity previews stay blank at very low FPS.**
 * **Crash while loading a player head.**
 * **Wrong item icons (1.8.9 and 1.21.1).**
+* **Gray images are too bright (1.21.1 and older).**
+* **A popup closes by itself while you type in a search box above a list.**
+
+## A screen closes by itself after the game was minimized
+
+A screen that opens while the game is minimized, such as the Keyframe editor, can fail and close.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## A player head keeps the default skin until you restart
 
