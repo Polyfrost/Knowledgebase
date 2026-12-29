@@ -22,7 +22,7 @@ It can take up to an hour to come back while the launcher stays open. Known bug.
 
 ## Discord status never shows (Windows)
 
-Discord is running as administrator, so Windows does not let the launcher connect to it.
+Discord is running as administrator, so Windows does not let the launcher connect to it. A stuck Discord process can also block it. A launcher fix for that one is being worked on.
 
 ### Solution
 

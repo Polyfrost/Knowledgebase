@@ -32,7 +32,7 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 
 ## Server HUD, minimap or icons missing or misplaced (26.3 and newer)
 
-Some servers draw their HUD with shaders in their resource pack, for example Ravengard. Polydium replaces pack shaders it takes for outdated ones with the vanilla ones. The log then says `has a pre-26.3 shader` and `using the one from vanilla instead`.
+Some servers draw their HUD with shaders in their resource pack, for example Ravengard. On Wynncraft, menus such as the character select are in the wrong place. Polydium replaces pack shaders it takes for outdated ones with the vanilla ones. The log then says `has a pre-26.3 shader` and `using the one from vanilla instead`.
 
 ### Solution
 
@@ -99,3 +99,9 @@ Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 ### Solution
 
 Remove the pack that names the missing texture in the log, then turn the others back on. A Polydium fix that keeps the other packs on is being worked on.
+
+## Crash or packs turn off when you enable resource packs (Vulkan, integrated graphics)
+
+`Failed to create image`, `Failed to allocate VkBuffer` or `VK_ERROR_OUT_OF_DEVICE_MEMORY`. Loading big packs needs more graphics memory for a moment than the integrated GPU has. Seen on AMD Ryzen graphics on 26.2 and 26.4.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -359,3 +359,13 @@ Known bug. Fixed in the next SoundTweaks update. Restart the launcher once it is
 The log says `Shield Status GUI shields will redraw every frame`. Shield Status 4.3.0 changed its code, so Polydium can no longer reuse the drawn shield icon.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## 3D skin layers stay flat until you restart (26.4)
+
+If a skin fails to load once, 3D Skin Layers does not try again. Restart the game to load it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Change the height of your shield
+
+Open the **Overlay Tweaks** settings and change **Shield Height**.

@@ -89,6 +89,8 @@ Windows hit its memory commit limit.
 
 Increase the Windows page file size or close other apps. Windows refuses a larger page file if the drive does not have enough free space, so free up space first.
 
+If the crash log shows that Windows ran out of memory while the game itself uses little, check Discord. On one PC with an old graphics card, Discord's **Clips** feature filled the memory within a minute. Turning off Clips in Discord's settings stopped the crash.
+
 ## Is my access token in the crash log?
 
 `hs_err` and crash logs can contain the `--accessToken` launch argument. [mclo.gs](https://mclo.gs) hides the access token automatically when you upload a log there.

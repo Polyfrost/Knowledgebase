@@ -10,7 +10,7 @@ Update first. In OneClient, restart the launcher so the pack picks up the latest
 
 Seen on NVIDIA Optimus laptops. NVIDIA "Threaded optimization" breaks some of the draws Argentum uses. Argentum turns it off on its own for NVIDIA, but missed Optimus laptops.
 
-Known bug. Fixed in the next Argentum update. Restart the launcher once it is out.
+Fixed in Argentum 1.3.3. Update (OneClient: restart the launcher).
 
 ## Inventory and GUI backgrounds fully black with blur mods
 
@@ -191,3 +191,28 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 The outline is always 1 pixel wide while a shader pack is on.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Terrain or mobs are missing after joining until you move the camera (1.8.9)
+
+It mostly happens on slow or busy PCs. Fixed in Argentum 1.3.3. Update (OneClient: restart the launcher).
+
+## Bodies of players, mobs and dropped items are missing (1.8.9)
+
+Name tags still show, and a cape can float in the air. Essential's cape code conflicts with Argentum when a player with a cape is in view. Some Forge mods, such as NametagEdit 0.1, load Essential on their own, so you can have it without installing it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Selecting text in chat covers it with a blue box (macOS, Vulkan, 1.8.9)
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Fixed in Argentum 1.3.3
+
+Update (OneClient: restart the launcher).
+
+* **Dropped and held items miss their enchantment glint.**
+* **Blocks moved by pistons flash when they stop.**
+* **The red damage colour is missing on wolf heads and tails, and looks wrong on the ender dragon.**
+* **Mobs and name tags in menus flash purple after an enchanted item was drawn.**
+* **Wings and similar models from other mods flicker.**
+* **Your hand shows in spectator mode with shaders.**

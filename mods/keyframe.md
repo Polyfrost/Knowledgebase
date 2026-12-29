@@ -195,7 +195,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## Several clips show up merged on one timeline
 
-**Watch** adds the clip to the project you had open last.
+**Watch** adds the clip to the project you had open last. Shadow Replay clips from one session also share one file, so the Replays page lists them as one entry and opens all of them. Separate entries are being added.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
@@ -268,6 +268,18 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## The game crashed when an export ended while minimized
 
 Fixed in Keyframe 1.0.2. Update (OneClient: restart the launcher).
+
+## The loading screen stays after you close a replay (1.21.1 and newer)
+
+It can happen when you close the replay while resource packs are still loading, for example a server pack. Restart the game to get out of it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The game freezes when you close it after a long recording
+
+If you saved clips during the recording, Keyframe goes through the whole file again before the game can close. The longer the recording, the longer it takes. Let it finish instead of ending the game.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Resize the editor panels or watch the preview fullscreen
 

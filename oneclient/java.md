@@ -14,6 +14,10 @@ In the "Java required" prompt, "Choose folder" was used and a Minecraft folder w
 
 If you do add your own Java, pick the JDK's top folder (the one that contains `bin`).
 
+## The launcher does not find my own Java
+
+It can miss Java installed with Scoop on Windows, or with Homebrew or SDKMAN on macOS, and it ignores `JAVA_HOME` on macOS and Linux. Known bug, being fixed. You do not need your own Java: OneClient can install it for you.
+
 ## Game crashes at start because the managed Java is broken
 
 Errors such as:

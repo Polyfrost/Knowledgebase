@@ -36,6 +36,8 @@ Some mods are not in every pack. For example, Litematica is not bundled for 26.3
 
 Mods that come with the pack are updated with the pack. Your configs stay when OneClient updates bundled mods.
 
+For an instance made from a modpack, **Check for Updates** can say `No updates found` although the modpack has a newer version, because it does not check the modpack itself. Known bug, being fixed.
+
 ## Removing mods
 
 Use the launcher, not the file explorer. The launcher keeps its own list of installed mods and rebuilds the mods folder from that list at every launch.
@@ -152,6 +154,10 @@ Fixed in OneClient 2.15.0. Update (OneClient: restart the launcher). A few packs
 ## Server playtime in the stats is far too low
 
 Only the first few seconds of each join are counted. Known bug, being fixed. Playtime that was already missed will not be added back.
+
+## Screenshot and world dates are off by a few hours
+
+The launcher shows them in UTC, not in your time zone. Known bug, being fixed.
 
 ## Mods show the wrong version after downloading
 

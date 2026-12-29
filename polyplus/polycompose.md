@@ -69,3 +69,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 After several failed downloads, PolyCompose stops trying to load the skin.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Crash: `Cannot wait on a fence for the current submit`
+
+Seen on 26.3 with OpenGL and a mod that adds chroma text. It can happen on 26.2 and newer when you open the OneConfig menu.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

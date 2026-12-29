@@ -223,3 +223,9 @@ Minecraft has an option for this, `hideServerAddress`, but no button. PolyPlus a
 The page is drawn again more often than needed, most of all in Video Settings.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The OneClient badge shows in the tab list but not above players
+
+Some servers hide the normal name tag and draw their own above the player, so PolyPlus does not find it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

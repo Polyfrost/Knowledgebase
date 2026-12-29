@@ -223,3 +223,15 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Two parts of OneConfig can wait for each other during startup. It is very rare. Close the game and start it again.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## A preset or reset button in a mod's settings does not save
+
+Some mods have a button that changes several options at once, for example BlindMe and Jet Lag. OneConfig shows the new values, but the mod keeps the old ones.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## A keybind such as Ctrl + G is missed when you press it very quickly
+
+If you let go of Ctrl right after pressing G, the keybind may not trigger, or one set to only G triggers instead.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

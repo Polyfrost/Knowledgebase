@@ -36,7 +36,7 @@ The narrator is on, often turned on by pressing Ctrl+B by accident. Press Ctrl+B
 
 ## Cannot find the Particles option
 
-It is in Sodium's settings, not OneConfig: Options > Video Settings > Sodium > Quality > Particles. Sodium Extra's separate "Particles" page is a different option.
+It is in Sodium's settings, not OneConfig: Options > Video Settings > Sodium > Quality > Particles. Sodium Extra's separate "Particles" page is a different option. If no particles show at all, check that **All** is on there.
 
 ## Cannot send chat messages
 

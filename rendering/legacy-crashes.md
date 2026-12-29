@@ -24,7 +24,7 @@ Remove legacy-lwjgl3. Pylon replaces it.
 
 ## Crash in `ig7icd64.dll` (Intel HD 2500 and similar)
 
-`EXCEPTION_ACCESS_VIOLATION` in `ig7icd64.dll` soon after launch or when joining a world. Old Intel drivers crash on a terrain shader in Argentum 1.3.1 and 1.3.2.
+`EXCEPTION_ACCESS_VIOLATION` in `ig7icd64.dll` soon after launch or when joining a world. Old Intel drivers crash on a terrain shader in Argentum 1.3.1 to 1.3.3.
 
 ### Solution
 

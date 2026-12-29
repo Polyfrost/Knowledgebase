@@ -84,6 +84,8 @@ Fixed in Polydium 1.4.44. Update (OneClient: restart the launcher).
 
 Most lowercase letters are missing from button labels and other menu text, a few letters still show. Caused by Tekst's String Quads.
 
+On very old Intel graphics (HD 2500, 26.3 with OpenGL), some labels turn into coloured noise while the text next to them is fine. This also comes from Tekst.
+
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log.

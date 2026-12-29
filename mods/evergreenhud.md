@@ -105,3 +105,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 If you hide a HUD and show it with its visibility key, Item Counter, Item Tracker, Item Lore, Potion Effects and Ping keep their old content, and the Media Player buttons do nothing. If the key hides Potion Effects, the vanilla effect icons stay hidden too.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Show your health as a number
+
+A Health HUD is being added to EvergreenHUD. It shows your own health, without absorption hearts.
