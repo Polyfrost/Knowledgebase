@@ -271,13 +271,25 @@ Fixed in Keyframe 1.0.2. Update (OneClient: restart the launcher).
 
 ## The loading screen stays after you close a replay (1.21.1 and newer)
 
-It can happen when you close the replay while resource packs are still loading, for example a server pack. Restart the game to get out of it.
+It can happen when you close the replay while resource packs are still loading, for example a server pack. Joining a server can also load forever after that. Restart the game to get out of it.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## The game freezes when you close it after a long recording
 
 If you saved clips during the recording, Keyframe goes through the whole file again before the game can close. The longer the recording, the longer it takes. Let it finish instead of ending the game.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Voices are missing for 2 seconds in the editor
+
+It happens after you open a clip or go back on the timeline. The exported video has the voices.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Your own voice is quiet in the preview
+
+The preview plays your own voice quieter than the exported video does. The **Master Volume** and **Voice/Speech** sliders also change the preview but not the export. The **Microphone** track is the raw recording of your default microphone, so it stays quiet if the microphone is quiet.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 

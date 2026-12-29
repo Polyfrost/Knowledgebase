@@ -81,3 +81,15 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 It is worse with many chat messages and many players online.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Enter on an empty chat box sends `/pc` (1.21.1 and newer)
+
+With a tab such as PARTY selected, Chatting sends the tab's command without a message. Hypixel answers with `Usage: /party chat <message>`, which only shows in the ALL tab.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## A leave message is indented but has no player head
+
+It happens when the line above is a message from the same player. Chatting takes the leave message for another message from them and hides the repeated head.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

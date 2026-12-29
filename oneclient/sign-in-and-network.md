@@ -78,6 +78,8 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Every download from `cdn.modrinth.com` fails with `UnknownIssuer`, and the game starts without the OneClient mods. Windows is missing the root certificate Modrinth uses, often because automatic root certificate updates are off or blocked.
 
+Sometimes only some downloads fail. The game can then close at launch because a mod such as Fabric API or OneConfig is missing. The launcher should not start the game in that state. That is also being fixed.
+
 ### Solution
 
 Known bug, being fixed. Until then, open `https://cdn.modrinth.com` once in Microsoft Edge so Windows can fetch the certificate, install pending Windows updates, then restart the launcher. If it still fails, open a support ticket with your launcher log.

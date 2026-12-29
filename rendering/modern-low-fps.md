@@ -95,3 +95,7 @@ Fixed in Polydium 1.5.3. Update (OneClient: restart the launcher).
 Minecraft 26.4.1 always sends debug markers to the graphics driver, which can cost a lot of FPS. In one case a fix took FPS from 30 to over 100 on an RX 570.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## `Polydium's Sodium optimizations are off` in the log (1.21.11)
+
+Polydium's Sodium optimizations need Sodium 0.8.14 or 0.8.15 on 1.21.11. Voxy 0.2.16-beta only works with Sodium 0.8.12, so packs with that Voxy version lose them. Support for 0.8.12 is being worked on.

@@ -216,3 +216,15 @@ Update (OneClient: restart the launcher).
 * **Mobs and name tags in menus flash purple after an enchanted item was drawn.**
 * **Wings and similar models from other mods flicker.**
 * **Your hand shows in spectator mode with shaders.**
+
+## The whole game is black on Vulkan (AMD, Windows, 1.8.9)
+
+`No swapchain for this frame: Vulkan could not read the surface size: error -13` repeats in the log. Seen on a Radeon RX 550.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Bold text looks too thick with an HD font pack (1.8.9)
+
+Argentum draws bold text with the same offset for every font size, so it looks heavier than in OptiFine.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

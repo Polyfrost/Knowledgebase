@@ -23,6 +23,7 @@ It can miss Java installed with Scoop on Windows, or with Homebrew or SDKMAN on 
 Errors such as:
 
 * `UnsatisfiedLinkError: no awt in system library path` / `no extnet in system library path`, then `Could not initialize class sun.nio.ch.Net`
+* A Windows error that `jli.dll` was not found
 * `FileNotFoundException ...\metadata\java\microsoft-jdk-25...\lib\...`, game exits with code 1
 
 The Java that OneClient installed is missing files. This happens after a PC cleaner deletes files, or after a reinstall while a game was still using that Java. Verify Files does not check Java. Automatic repair is in progress for a later launcher release.

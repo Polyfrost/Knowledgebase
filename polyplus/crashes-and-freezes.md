@@ -29,3 +29,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 A native crash in `libEOSSDK-Mac-Shipping.dylib` right after you quit. Your settings are already saved at that point.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Crash when the pause menu opens (`Index 26, Size 25`)
+
+`IndexOutOfBoundsException` in Fabric's `ButtonList`. It happens when another mod, such as Upgrader, adds a button to the vanilla pause menu after PolyPlus. The game also opens the pause menu when it loses focus.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

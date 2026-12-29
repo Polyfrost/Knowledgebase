@@ -111,6 +111,16 @@ Cause unknown. Seen after switching between a 26.3 and a 1.8.9 instance.
 
 Reinstall the 1.8.9 instance.
 
+## The lobby shows an older server instead of the last one
+
+In **Automatic** mode this can happen when you switch servers without going back to the lobby in between, for example with the Server List button in the pause menu.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Turn off the lanterns, presents, tree or cats in the lobby
+
+Options for these are being added.
+
 ## An empty blurred box stays in the lobby
 
 It can stay after a menu had an error. Restart the game to clear it.

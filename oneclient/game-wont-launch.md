@@ -146,6 +146,12 @@ The download link for `commons-lang3` 3.3.2 in our Forge 1.7.10 files is broken 
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Forge setup fails every time: `NoClassDefFoundError` for `GsonBuilder`
+
+Seen with Forge 1.20.1. A library file is most likely damaged but still has the right size, so the launcher does not download it again.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Game will not launch, nothing obvious in the log
 
 Update your GPU driver and launch again.

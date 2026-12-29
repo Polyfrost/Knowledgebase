@@ -235,3 +235,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 If you let go of Ctrl right after pressing G, the keybind may not trigger, or one set to only G triggers instead.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Bold shows as off for a group of HUDs, but some are bold
+
+The button in the group's settings only shows as on when every HUD in the group has it on. Select one HUD to see its own setting.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

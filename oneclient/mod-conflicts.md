@@ -34,6 +34,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Inventory Expanded 0.2.5 with Iris 1.12.3 (26.3) | Crash at launch or when a world opens, `matinventory$drawShadowCasters` in `MatIrisShadowMixin` | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | My Totem Doll 2.3.0 to 2.4.0 | One CPU core is busy all the time | Update it to 2.6.0 or newer. There is no fixed version for 1.21.11 yet. |
 | My Totem Doll 2.3.3 with Vulkan (1.21.11) | Crash when a menu opens, `TotemDollGuiElementRenderer` in the `hs_err` file | The mod draws to a texture it already closed. Its developer knows about it. Remove it until it is fixed. |
+| ZakoOpt 2.1.12 with Polydium (1.21.11) | Invisible or black mobs, wrong textures, or a crash with `Not building!` | Both mods reuse the same ImmediatelyFast buffers. Remove ZakoOpt until it is fixed. Its developer has a report. |
 | Sogar PvP Aqua resource pack | Name tags above other players are hidden, a little visible when sneaking | The pack has an outdated text shader. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | Natural Motion Blur with OBS game capture (Vulkan) | `VK_ERROR_DEVICE_LOST` crash mid-game while OBS is open | Remove Natural Motion Blur and use the bundled PolyBlur instead. |
 | Throwing Disc | Cannot join servers | Remove Throwing Disc. |

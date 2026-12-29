@@ -20,6 +20,7 @@ Notes:
 
 * Vulkan is available on 1.8.9 and on 1.21.11 and newer. 1.21.1 only has OpenGL.
 * Polydium switches NVIDIA GPUs to Vulkan on its own. If Vulkan gives you problems, open a support ticket with your latest.log.
+* On 1.21.11 and 26.1, the **Graphics API** option is missing when a mod that does not work with Polydium's Vulkan is installed: Photonics, Modern UI, Longview, Physics Mod or Distant Horizons 2.x. Sodium 0.9.0 and 0.9.1 hide it too. The game then uses OpenGL. An update that keeps the option visible and names the mod is being worked on.
 * Do not install VulkanMod to get Vulkan. See [Crashes](modern-crashes.md#game-wont-launch-with-vulkanmod-installed).
 
 ## Vulkan on 1.8.9

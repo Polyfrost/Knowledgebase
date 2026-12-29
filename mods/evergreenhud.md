@@ -106,6 +106,14 @@ If you hide a HUD and show it with its visibility key, Item Counter, Item Tracke
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Pop Combo misses totem pops
+
+Pops from respawn anchors are not counted. After your own totem pops, the enemy's next pop is also missed unless you hit them again first.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+Hitting another player sets the count back to 0 on purpose.
+
 ## Show your health as a number
 
 A Health HUD is being added to EvergreenHUD. It shows your own health, without absorption hearts.

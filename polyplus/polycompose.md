@@ -55,6 +55,7 @@ Restart the launcher once it is out.
 * **Player and entity previews stay blank at very low FPS.**
 * **Crash while loading a player head.**
 * **Wrong item icons (1.8.9 and 1.21.1).**
+* **Some letters are a pixel too wide in centered text with the game's font.**
 * **Gray images are too bright (1.21.1 and older).**
 * **A popup closes by itself while you type in a search box above a list.**
 

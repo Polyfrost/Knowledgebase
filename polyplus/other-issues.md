@@ -229,3 +229,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Some servers hide the normal name tag and draw their own above the player, so PolyPlus does not find it.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## "You are banned from playing online" without a reason or time
+
+Mojang has banned the account from online play. This is not a OneClient ban. Joining from the OneClient menus on 1.21.1 and newer only shows the short message. Sign in at minecraft.net to see the details.
+
+Showing the reason and the time left in game is being added.
