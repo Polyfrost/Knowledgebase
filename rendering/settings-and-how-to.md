@@ -113,6 +113,12 @@ Go to **Options > Shader Packs**, or the **Shader Packs** tab in Video Settings.
 
 The Argentum setting **Equipment > Armor** is off. Turn it back on.
 
+## Custom sky from a pack does not show (1.8.9)
+
+* **The sky is one flat color:** open Video Settings, go to **Environment** under Argentum Extras, turn on **Sky** and press **Apply**. Turning it off also hides pack skies.
+* **You see the vanilla sky:** turn on **Custom Sky** in Cera's **Colors** page.
+* **PolyTime is on:** some packs have no sky for a few minutes around sunrise, and PolyTime's first preset is in that time. Pick another time in PolyTime.
+
 ## Custom sky disappears in rain or snow (1.8.9)
 
 This is intended and matches OptiFine. Custom sky layers default to `weather=clear` and fade out in rain. Shader packs also make the sky overcast in rain.

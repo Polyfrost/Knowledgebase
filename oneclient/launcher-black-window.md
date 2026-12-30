@@ -67,3 +67,9 @@ Once a launcher update fixes the issue for your GPU, remove the override and res
 ```
 setx FREYA_RENDERER ""
 ```
+
+## The launcher is laggy because OpenGL does not work (Windows)
+
+If the OpenGL driver does not load, the launcher draws on the CPU, which is slow on a large screen. A fix that uses Vulkan in that case is being made.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

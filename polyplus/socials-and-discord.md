@@ -66,7 +66,7 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 
 **Private Relay** is on by default when you host. It hides your IP address from the players who join, but all traffic goes through a relay server, which can add lag.
 
-Known issue. Open a support ticket with the host's latest.log so we can track it.
+A note about this next to the setting is being added. Open a support ticket with the host's latest.log so we can track the lag.
 
 ## Change a party member's voice volume
 

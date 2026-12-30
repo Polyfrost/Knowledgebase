@@ -55,3 +55,9 @@ Fixed in OneConfig 1.13.0. Update (OneClient: restart the launcher).
 A saved option that needs the removed mod made the whole config go back to defaults, for example DamageTint after removing OverflowAnimations.
 
 Fixed in OneConfig 1.13.0. Update (OneClient: restart the launcher). Only that option now uses its default, and its saved value comes back with the mod.
+
+## The game freezes when a setting is saved on a slow drive
+
+Some settings are written to the disk while the game waits. On a slow drive this can freeze the game for many seconds.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

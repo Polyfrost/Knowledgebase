@@ -54,7 +54,7 @@ FPS roughly halved, or lower than OptiFine. Seen on NVIDIA Optimus laptops and A
 
 ### Solution
 
-A fix is coming in the Pylon release after 0.3.2. It only uses window alpha when needed. Update when it is out.
+Pylon 0.3.3 only uses window alpha when needed. Update (OneClient: restart the launcher). Still low? Open a support ticket with your latest.log and a spark profile.
 
 ## External CPS limiter does nothing in game (1.8.9, Windows)
 

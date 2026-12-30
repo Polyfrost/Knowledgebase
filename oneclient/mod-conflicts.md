@@ -34,7 +34,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Inventory Expanded 0.2.5 with Iris 1.12.3 (26.3) | Crash at launch or when a world opens, `matinventory$drawShadowCasters` in `MatIrisShadowMixin` | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | My Totem Doll 2.3.0 to 2.4.0 | One CPU core is busy all the time | Update it to 2.6.0 or newer. There is no fixed version for 1.21.11 yet. |
 | My Totem Doll 2.3.3 with Vulkan (1.21.11) | Crash when a menu opens, `TotemDollGuiElementRenderer` in the `hs_err` file | The mod draws to a texture it already closed. Its developer knows about it. Remove it until it is fixed. |
-| ZakoOpt 2.1.12 with Polydium (1.21.11) | Invisible or black mobs, wrong textures, or a crash with `Not building!` | Both mods reuse the same ImmediatelyFast buffers. Remove ZakoOpt until it is fixed. Its developer has a report. |
+| ZakoOpt 2.1.12 with Polydium (1.21.11) | Invisible or black mobs, wrong textures, or a crash with `Not building!` | Both mods reuse the same ImmediatelyFast buffers. Remove ZakoOpt until it is fixed. Its developer has a report. Mobs that vanish at some camera angles, also on 26.3, are a Polydium bug that is being fixed. |
+| FramedBlocks Unofficial Fabric 12.0.0 with Continuity (1.21.11) | Crash with `IncompatibleClassChangeError` and `getAppearance` | It adds a NeoForge class to every block that clashes with Fabric API. Remove FramedBlocks Unofficial Fabric. |
 | Sogar PvP Aqua resource pack | Name tags above other players are hidden, a little visible when sneaking | The pack has an outdated text shader. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | Natural Motion Blur with OBS game capture (Vulkan) | `VK_ERROR_DEVICE_LOST` crash mid-game while OBS is open | Remove Natural Motion Blur and use the bundled PolyBlur instead. |
 | Throwing Disc | Cannot join servers | Remove Throwing Disc. |
@@ -98,6 +99,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Cart Optimizer | `ConcurrentModificationException` in `ExplosionOptimizer.processPendingExplosions` | Remove Cart Optimizer. |
 | Unstable Kingdoms 1.0.53 with C2ME | Crash at startup (`Bootstrap`), `BlendedNoiseMixin` `@WrapOperation` cannot inject | Remove Unstable Kingdoms until it updates. |
 | Shine 3.1 (Polydium) | The sky is drawn over the terrain | Known bug, being fixed. Open a support ticket with your latest.log. |
+| Shine 2.0.0 on Vulkan (1.21.11) | Its effects, such as Colored Light, do not show | Shine draws them with OpenGL calls, which do nothing on Vulkan. Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Voxy with Polydium (Indirect Terrain Draws) | Holes in the terrain near you, sky shows through the ground (Linux, Mesa drivers) | Voxy leaves a GPU buffer active that Mesa then uses for Polydium's terrain. Known bug, being fixed. Open a support ticket with your latest.log. |
 | Vitrail 0.13.0-beta | `MixinShaderChunkRenderer` fails to apply on Sodium 0.9.4 | Built for another Sodium. Remove Vitrail until it updates. |
 | Pickup Animations 1.0 with SkyHanni 9.8.0 (26.2) | `Matrix3x2fStack` push limit crash in item decorations, often after earlier recovered crashes | Known incompatibility, being looked at. Remove Pickup Animations if the game will not stay open. |

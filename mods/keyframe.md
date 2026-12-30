@@ -131,6 +131,12 @@ If a title, action bar message or held item name was on screen earlier in the re
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Old effects, boss bars or players show for a whole clip
+
+Potion effects, boss bars, teams and tab list players from when you joined the server can stay for the whole clip. Clips you already saved will be right too once this is fixed.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## The crosshair is off center in the editor preview (Redy Crosshair)
 
 Seen with Redy Crosshair's **True center** position. It uses the size of the whole window, not of the preview.
@@ -243,7 +249,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## Dragging on the timeline skips frames
 
-A fast drag jumps straight to the cursor instead of playing up to it.
+A fast drag jumps straight to the cursor instead of playing up to it. The preview can also stay on one picture until you slow down or let go. Dragging backward only shows about 4 pictures per second.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
@@ -307,7 +313,7 @@ Keyframe records the game's sound, and your microphone if you turn that on in it
 
 ## Things that look wrong in a replay
 
-* **The Shift preview of a shulker box does not show.**
+* **The Shift preview of a shulker box does not show.** Other things in a menu that need Shift, Ctrl or Alt also follow your keyboard instead of the recording.
 * **Potion effect timers stay at 0.**
 * **A sound still plays after you pause.**
 * **Simple Voice Chat's disconnected icon shows the whole time, also in the exported video.**

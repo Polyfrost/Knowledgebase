@@ -52,6 +52,12 @@ Use the mod's **Delete** / **Remove** action in the launcher, then launch once. 
 
 To clear greyed-out "Local file" cards left after deleting jars by hand, delete them from the mod card menu. To bring back a switched-off bundled mod, use the card toggle or the Enable button in the browser. If you deleted a bundled mod in the launcher, open the instance's Mods page > **Deleted** tab and click **Restore**. Verify Files does not bring it back.
 
+### Old mods come back after you replaced everything in the mods folder
+
+If three or more mods go missing at once, the launcher thinks the folder is broken and restores them, even if you pasted in your own mods. Remove them in the launcher instead.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ### A restored mod says a library is missing
 
 Restoring a bundled mod does not bring back the hidden libraries it needs, such as LibJF, Resourceful Config or ZConfig. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

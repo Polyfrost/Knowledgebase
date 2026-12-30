@@ -41,3 +41,9 @@ Third-party reflex mods (for example "Reflex AntiLag") hook the same frame timin
 NVIDIA Reflex also paces and caps the frames of an export.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The FPS limit is applied twice (1.21.11)
+
+With Reflex or Anti-Lag 2 on, Minecraft's own FPS limiter still runs on top of the driver's limit.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

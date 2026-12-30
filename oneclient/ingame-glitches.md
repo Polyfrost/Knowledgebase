@@ -34,7 +34,9 @@ The resource pack changes vanilla's line shader, and Custom Block Highlight's ou
 
 ## 1.8.9: opening a menu in a world turns the window black or sky blue (AMD)
 
-Seen on older AMD Radeon GPUs (for example RX 560, R7 M340). Pylon 0.3.2 uses a drawing feature that these AMD drivers ignore. A fix is confirmed in a test build. Update when the next Pylon release ships.
+Seen on older AMD Radeon GPUs (for example RX 560, R7 M340). Pylon 0.3.2 uses a drawing feature that these AMD drivers ignore.
+
+Fixed in Pylon 0.3.3. Update (OneClient: restart the launcher). Remove any Pylon test jar you added by hand.
 
 ## 1.8.9: F11 does not leave fullscreen
 

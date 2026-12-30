@@ -241,3 +241,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Mojang has banned the account from online play. This is not a OneClient ban. Joining from the OneClient menus on 1.21.1 and newer only shows the short message. Sign in at minecraft.net to see the details.
 
 Showing the reason and the time left in game is being added.
+
+## A superflat world with no layers still has ground (1.8.9)
+
+If you remove every layer in Customize Superflat, or pick Bottomless Pit and remove its layers, you get a normal flat world. A **The Void** preset is being added too.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
