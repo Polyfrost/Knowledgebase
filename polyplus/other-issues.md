@@ -192,7 +192,13 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## Pause menu buttons show boxes instead of text
 
-Seen on a server with its own resource pack.
+Seen on a server with its own resource pack, and with your own packs that replace button names with icons.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The pause menu shows a button with only a dot or symbol (Keyframe)
+
+These are Keyframe's recording buttons under **More**. Their names are missing.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 

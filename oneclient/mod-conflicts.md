@@ -41,6 +41,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Carpet PVP | Sword blocking pose or right-click animation looks wrong | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Spatial GUI | Crash on startup (`spatialGUI$pokeHand` in `HandRendererMixin`), or crash when a server transfers you | The startup crash is fixed in Spatial GUI 1.13.2-hotfix (26.3). Update Spatial GUI. If it still crashes, remove it. |
 | totem_highlight 1.0.0 | `InvalidMixinException` (`HandledScreenMixin`) | Remove totem_highlight. |
+| Flashback Studio 0.2.1 (1.21.11 to 26.2) | Crash when you click in a replay, `EXCEPTION_ACCESS_VIOLATION` with `ImGui.nIsPopupOpen` in the `hs_err` file | A bug in Flashback Studio. A Polydium fix is being made. Remove Flashback Studio until then. |
 | Client Projectiles 1.1.2 (26.2 and newer) | Crash when a splash potion is thrown, `EventBuffer.addEntity` in the crash report | A bug in Client Projectiles that its developer knows about. A Polydium fix is being made. Remove the mod until then. |
 | HeroBot with SnapClip | Critical injection failure on `canSeeWorld` in WorldRenderer | Remove one of them. Removing SnapClip lets you keep HeroBot. |
 | Totem Party Popper with Totem Tweaks | `InjectionError ... tpp.mixins.json:TotemRenderMixin ... @ModifyConstant ... Scanned 0 targets` | Remove one of them. |
@@ -129,7 +130,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Orbital+ 1.4 (1.21.11 and newer) | Low FPS with many players around | Known bug, being fixed. Open a support ticket with a spark profile. |
 | Fireball Fight Utils 1.0.0 (1.8.9) | Lag spikes while placing blocks | It checks the server address again on every block lookup. The problem is in that mod, so report it to its developer. |
 | Litematica (1.21.11 to 26.3) | Small stutters while playing | It saves a debug file to disk when nothing changed. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
-| Litematica with TweakerMore 3.35.0 (1.21.11 to 26.4) | The Load Schematic screen has no buttons at the bottom | Most likely TweakerMore, which does not support the Litematica versions from December 27, 2026 yet. Being looked at. Open a support ticket with your latest.log. |
+| Litematica with TweakerMore 3.35.0 (1.21.11 to 26.4) | The Load Schematic screen has no buttons at the bottom | TweakerMore does not support the Litematica versions from December 27, 2026 yet, such as 0.30.3 on 26.4. A fix is being made. Schematics load again without TweakerMore. |
+| LIMBO Dimension Datapack 4.0.1 (`limbo-dimension-datapack`) | Singleplayer world stalls for seconds with many players or bots, everyone moves in slow steps | Every second it checks each player's full data once for every other player. Run `/schedule clear limbo:main` to test it. If the world is fast again, remove the mod. Back up the world first if you built in the Limbo dimension. |
 | Streamproof 0.3.3 with Tekst or Gnetum (1.21.11) | Chat has a black box over its text, and HUD parts flicker. With Tekst, chat text you hid **still shows in recordings and streams**. | Known incompatibility, being looked at. Do not rely on Streamproof to hide chat until then. Remove it if you need to read chat. |
 | Litematica with a very large schematic | Freezes when you turn the camera | It builds every newly visible part of the schematic in one frame. Known bug, being fixed. Open a support ticket with a spark profile. |
 | Litematica | FPS drops when you move the render layer, even far away from the schematic | It rebuilds the whole schematic on every layer change. Known bug, being fixed. Open a support ticket with a spark profile. |
@@ -149,7 +151,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Spyglass Astronomy 1.0.20 (1.21.11) | Vanilla title screen instead of the PolyPlus lobby, `Lobby scene tick failed` in the log | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | Serene Seasons | Lobby closes back to the vanilla menu, `Lobby scene extract failed` in the log | Known bug, being fixed. Open a support ticket with your latest.log so we can track it. |
 | PvPInsight alpha.16.1 and alpha.17 (1.21.11) | On PvPHQ, "Loading terrain..." and "Reconfiguring..." repeat forever after a server switch | Remove PvPInsight. The loop stops without it. |
-| BetterNickname 1.2.0 (Forge, 1.8.9) | Missing from the mods list, `NoClassDefFoundError` for `ReceivePacketEvent` in the log | Fixed in ForgeCompat 1.1.13. OneClient gets it with a bundle update, so restart the launcher to check for it. |
+| BetterNickname 1.2.0 (Forge, 1.8.9) | Missing from the mods list, `NoClassDefFoundError` for `ReceivePacketEvent` in the log | Fixed in ForgeCompat 1.1.13. Update (OneClient: restart the launcher). |
 | Better Night Vision 1.0.4 (1.21.1, 1.21.11) | Crash when the camera has night vision and you do not, for example in a replay | Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | HyInfo 3.4.0 (1.8.9) | Tab list names, stats and heads do not line up | Fixed: OneClient went back to HyInfo 3.3.2. Restart the launcher. |
 | Nvidium | Low FPS | Remove Nvidium and use Polydium's Vulkan renderer instead. |

@@ -44,7 +44,7 @@ The tab list grows upwards from where you placed it, so a long list can push its
 
 ### Solution
 
-Known bug, being fixed. Until then, open the HUD editor, hold Tab to see the full list, and drag it lower.
+Known bug, being fixed. Until then, open the HUD editor, hold Tab to see the full list, and drag it lower. In the next VanillaHUD update the editor always shows the list with up to 5 players.
 
 ## Names cut off in the tab list when the HUD is scaled down
 
@@ -186,9 +186,17 @@ Restart the launcher once it is out.
 * **Hearts, armor, hunger and other bars leave the screen when the hotbar is docked to the top, left or right.** They go back to their usual place at the bottom.
 * **The Side option of the experience and status bars puts them in the wrong place.**
 * **The log fills up while the F3 profiler is open (1.21.1).**
+* **The tab list is empty when the player list key is a mouse button (1.8.9).**
+* **Holding Tab in the HUD editor to see the tab list also jumps between buttons.**
 
 ## Held item name and other text sit left of center with Poppins (1.8.9)
 
 It also affects the action bar, title and subtitle, and bold text. Argentum 1.3.2 changed how text width is measured, so VanillaHUD uses the wrong width.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The held item name jumps sideways for a moment when you switch items
+
+The old name shows for one frame at the new name's position. The action bar and scoreboard can do this too.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

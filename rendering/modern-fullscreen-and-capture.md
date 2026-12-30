@@ -118,3 +118,15 @@ Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 The bundled Remember My Txt writes the old resolution and refresh rate back to `options.txt` after you pick **Current**.
 
 Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). Then set Fullscreen Resolution to **Current** once more and restart the game.
+
+## Fullscreen is blurry on macOS (1.21.1 to 26.2)
+
+On some Retina displays, fullscreen switches the screen to a low resolution. Tabbing out is also slow. 26.3 and newer do not have this problem.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Lower FPS with Early Swapchain Acquire (Vulkan)
+
+With VSync off, the game can wait for a free frame before it starts the next one. Seen most on AMD integrated graphics.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

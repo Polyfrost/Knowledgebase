@@ -40,9 +40,9 @@ Polydium 1.5.0 for 1.8.9 adds an **Entity Distance** slider on the Polydium page
 
 ## New performance options in Polydium 1.6.0 (1.8.9)
 
-They are in Video Settings and all off by default. OneClient gets the update with a bundle update, so restart the launcher to check for it.
+They are in Video Settings and all off by default. Update (OneClient: restart the launcher).
 
-* **Display Decoupler**, with settings for shown frames and input polls.
+* **Display Decoupler**, with settings for shown frames and input polls. It ignores the FPS limit while it is on.
 * **No Pause Between Frames**, **Read the Clock Once** and **Only Send Changes**.
 * How often lighting, the debug screen, the tab list and the sidebar update.
 * Toggles for sky, clouds, weather, particles and name tags, and an FPS counter.

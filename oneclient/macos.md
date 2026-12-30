@@ -35,3 +35,11 @@ Set RAM to 3072 MB. See [Low FPS, stutter and memory](performance-and-memory.md#
 ## Camera feels floaty, or borderless covers the menu bar
 
 See [Settings that look like bugs](settings-that-look-like-bugs.md).
+
+## Lag and freezes on Apple Silicon with Intel Java
+
+The game runs through Rosetta when the launcher picks an Intel (`x86_64`) Java that is installed on your Mac. It then freezes and stutters a lot. Seen on 26.4.
+
+### Solution
+
+Known bug, being fixed. Until then, open the launcher's **Settings > Java**, install an ARM64 (`aarch64`) Java 25, such as Azul Zulu 25, and use it for the instance.

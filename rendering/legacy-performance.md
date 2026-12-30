@@ -34,7 +34,9 @@ Known bug, being fixed. Open a support ticket with your latest.log and a spark p
 
 ## World load stalls while new terrain generates
 
-Singleplayer worlds on 1.8.9 can load slowly where terrain is not generated yet. A Sarcio bug. Known bug, being fixed.
+Singleplayer worlds on 1.8.9 can load slowly where terrain is not generated yet. A Sarcio bug.
+
+Fixed in Sarcio 1.2.2. Update (OneClient: restart the launcher).
 
 ## 0 FPS after a server resource pack downloads (1.8.9)
 

@@ -123,3 +123,15 @@ A Health HUD is being added to EvergreenHUD. It shows your own health, without a
 It also shows 12 PM at midnight, and with PolyTime it shows the time PolyTime sets instead of the world's time.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Bold, italic and underline do nothing on some HUDs
+
+It happens with the Minecraft font on Keystrokes, Armor, Direction, Battery, Inventory, Item Counter, Item Tracker, Resource Pack, Media Player and Lyrics.
+
+Known bug. Fixed in the next EvergreenHUD update. Restart the launcher once it is out.
+
+## Combo does not count respawn anchor and bed hits
+
+Your own blast also sets the count back to 0 when it hurts you.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

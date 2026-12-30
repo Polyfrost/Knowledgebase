@@ -158,7 +158,7 @@ Fixed in OneConfig 1.13.0. Update (OneClient: restart the launcher).
 
 The number is relative to the GUI scale you had when you turned **Follow GUI Scale** off, so it does not show the real scale. The HUD's size is right.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out. Scale then shows the real number, such as 3x at GUI scale 3.
 
 ## The OneConfig welcome popup shows on every launch
 
@@ -241,3 +241,7 @@ Known bug. Fixed in the next OneConfig update. Restart the launcher once it is o
 The button in the group's settings only shows as on when every HUD in the group has it on. Select one HUD to see its own setting.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Font weights such as Thin or Black change nothing
+
+The Minecraft font only has one weight. Pick a font with more weights, such as Poppins. The next OneConfig update grays out weights the font does not have.

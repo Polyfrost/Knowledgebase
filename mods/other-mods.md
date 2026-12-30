@@ -56,7 +56,7 @@ The `.forgecompat` folder in the instance keeps a cache for every old ForgeCompa
 
 ### Fixed in ForgeCompat 1.1.13
 
-OneClient gets it with a bundle update, so restart the launcher to check for it. Outside OneClient, ForgeCompat now also needs Fabric Language Kotlin.
+Update (OneClient: restart the launcher). Outside OneClient, ForgeCompat now also needs Fabric Language Kotlin.
 
 * **Antimations crashes when a world loads.**
 * **HitSpan loses its settings and HUDs.**
@@ -71,7 +71,7 @@ OneClient gets it with a bundle update, so restart the launcher to check for it.
 
 `/guiscale` is an unknown command. ForgeCompat did not load the main part of mods that are built only as a coremod.
 
-Fixed in ForgeCompat 1.1.13. OneClient gets it with a bundle update, so restart the launcher to check for it.
+Fixed in ForgeCompat 1.1.13. Update (OneClient: restart the launcher).
 
 ## ForgeCompat: Xaero's World Map stuck on "Preparing World Map" (1.8.9)
 
@@ -193,7 +193,7 @@ Fixed in PolyZoom 1.0.6. Update (OneClient: restart the launcher).
 
 1.8.9 servers do not send the direction of a hit, so the direction-based tilt looks the same as the old one.
 
-Known bug, being fixed. Open a support ticket with your latest.log.
+Fixed in BetterHurtCam 1.15.4. Update (OneClient: restart the launcher).
 
 ## BetterHurtCam: the sword or hand jumps to the side when you are hit (1.8.9)
 

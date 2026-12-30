@@ -317,6 +317,10 @@ Keyframe records the game's sound, and your microphone if you turn that on in it
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## A server's loading screen shows in a clip
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Fixed in the next Keyframe update
 
 Restart the launcher once it is out.

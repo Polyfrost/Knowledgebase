@@ -67,6 +67,8 @@ They come from the Loot Beams mod in the pack. Since PolyPlus 2.7.2 they are off
 
 Beams that flicker with many items on the ground are a Loot Beams bug. It counts beams wrong at high FPS. Known bug, being fixed.
 
+Do not add **Loot Beams Up**. It lowers FPS a lot, and the pack already has Loot Beams.
+
 ## Block or entity info tooltip at the top of the screen
 
 It comes from the Jade mod. Turn off Jade on the instance's Mods page.
