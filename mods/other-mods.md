@@ -397,3 +397,21 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## LegacySkinLayers: freeze when you switch worlds
 
 Known bug. Fixed in the next LegacySkinLayers update. Restart the launcher once it is out.
+
+## Can't type `[`, `]` or `@` (1.21.1 and 1.21.11)
+
+On keyboard layouts that need AltGr or Ctrl+Alt for these characters, such as German, they do not show up in chat or text fields. On macOS, nothing typed with Left Option shows up. The bundled Fix Keyboard on Linux mod blocks them, on Windows and macOS too.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Sciophobia: dark patches over name tags and holograms (1.8.9)
+
+With **Force Text Shadow** on, the shadow can cover parts of the letters.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## PolyBlur: the whole view ghosts when you turn underwater or on fire
+
+Happens with Hybrid blur on 1.21.11 and newer.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

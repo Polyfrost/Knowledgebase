@@ -127,6 +127,18 @@ It can stay after a menu had an error. Restart the game to clear it.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## The lobby has no terrain or players with Reduced Motion on (1.8.9)
+
+OverflowAnimations can give a wrong camera height for the first frame. The lobby camera stands still with Reduced Motion on, so the terrain never loads.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The lobby's Wave reveal does not play (26.2 and 26.3)
+
+The log says `the terrain shader never got the wave's time`. It happens with Sodium 0.9.4.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Intended behaviour
 
 These are not bugs.
@@ -150,6 +162,8 @@ The lobby uses a short white fade (about 0.3 seconds) when moving to and from th
 ### Lobby music keeps playing when the game is minimized or alt-tabbed
 
 Muting is opt-in. Open the OneConfig menu, go to Lobby (OneClient), and turn on **Mute When Unfocused**. It stays on once set.
+
+From the next PolyPlus update, the music always fades out when you click into another window, and the setting is gone.
 
 ### Game closes instantly when pressing X
 

@@ -130,3 +130,7 @@ Known bug. Fixed in the next OverflowAnimations update. Restart the launcher onc
 **Show Projectiles Right Away** and **Don't Move Cape With a Chestplate** are reversed.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Old clouds are invisible with Improved Transparency (26.3)
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

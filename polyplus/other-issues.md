@@ -102,7 +102,9 @@ Since PolyPlus 2.7.10, the cooldowns, timers and height limit are HUDs you can m
 
 Options to hide the cooldown icon, the timer bar, chosen items or the height limit label are being added.
 
-With an Apollo feature turned off, its HUD can still show greyed out in the HUD editor and cannot be deleted (seen on 26.4). Known bug, being fixed. Open a support ticket with your latest.log.
+With an Apollo feature turned off, its HUD can still show greyed out in the HUD editor and cannot be deleted (seen on 1.8.9 and 26.4). Known bug, being fixed. Open a support ticket with your latest.log.
+
+If you hide or delete a server's waypoint in wWaypoints, its beam stays. Known bug, being fixed. Open a support ticket with your latest.log.
 
 ## Hit animation wrong after a missed hit (Minemen, PvP Club)
 
