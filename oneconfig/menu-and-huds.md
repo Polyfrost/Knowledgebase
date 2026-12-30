@@ -100,6 +100,12 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Seen on 1.8.9 and 1.21.1. Fixed in PolyCompose 3.2.0. Update (OneClient: restart the launcher).
 
+## Short freeze the first time you open the OneConfig menu
+
+The game builds the whole menu on the first open. Opening it again is faster.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Scrolling the OneConfig mods menu lags
 
 Scrolling got faster in PolyCompose 3.2.1. Update (OneClient: restart the launcher). Still laggy, mostly on integrated GPUs? Known bug, being worked on. Open a support ticket with your latest.log and a spark profile taken while scrolling.

@@ -93,3 +93,9 @@ The router, ISP filter or antivirus intercepts secure connections, so downloads 
 1. Connect through another network, for example a phone hotspot.
 2. Run **Verify Files** on the instance.
 3. Launch again.
+
+## Can't join an Aternos server, `cookie_request` error
+
+The game or a Hotwire report shows a `DecoderException` for `clientbound/minecraft:cookie_request`. This is a kick from Aternos that the game can't read, not a crash. Aternos sends it when the server is still starting or when the address has no port.
+
+Wait until the server is online, then copy the full address with the port from Aternos. The port can change, so copy it again if joining stops working.

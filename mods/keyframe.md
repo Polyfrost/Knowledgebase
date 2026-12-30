@@ -24,7 +24,7 @@ Keyframe watches for highlights and offers a clip of them. Press Y to save it or
 
 To stop the popups, open Keyframe's settings, go to **Shadow Replay > Highlights** and turn off **Clip combos** and **Clip kills** (this also covers final kills). **Clip bed breaks** is off by default. Since Keyframe 1.0.2 the popup also has a **Don't show again** button for that kind of clip. Update (OneClient: restart the launcher).
 
-An option to save highlights without asking is being added.
+The next Keyframe update adds **Save highlights automatically** in the same place. It saves clips of the kinds you have turned on without asking.
 
 To get fewer combo popups instead, raise **Combo hits** in the same place. The default is 5 hits in a row.
 
@@ -62,19 +62,19 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Turning Keyframe off in OneConfig's mods list does not stop its clip prompts. Turn off the prompts themselves as shown in [Turn off the "Save the combo?" popup](#turn-off-the-save-the-combo-popup).
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
 
 ## Crash when a replay shows the Controls search (Controlling)
 
 `StackOverflowError` in `AutoCompletingEditBox$DelegatingConsumers` while playing a recording in which you searched in the Key Binds screen. Seen with the bundled Controlling and Searchables.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
 
 ## Opening a clip ends with "The server sent an invalid packet"
 
 The log shows `referenced unrecognized signature id`, sometimes followed by `Could not replay frame at tick ...` with `ClosedChannelException`. A clip that starts in the middle of a session does not have the older signed chat messages it refers to. Seen on 1.21.11 and 26.4.1.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
 
 Leaving the server when you open a recording or clip is normal.
 
@@ -82,13 +82,13 @@ Leaving the server when you open a recording or clip is normal.
 
 With long recordings, such as an hour, the editor can freeze when you open them, add a clip to the timeline or click on the timeline. Jumping a few minutes ahead can take up to a minute. Keyframe reads the whole file several times while the game waits.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
 
 ## A server's resource pack stays on after closing a replay
 
 Closing a replay at a point where no player is loaded, such as its main menu part, can leave the recorded server's pack on, also in singleplayer. Joining and leaving a world clears it.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
 
 ## The picture is cropped while exporting (1.8.9)
 
@@ -106,7 +106,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 On 1.8.9 Keyframe does not record the zoom from PolyZoom, so the replay and the exported video show the normal view.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out. Recordings made before that update do not contain the zoom.
 
 ## HUD stays in the video with Show HUD off, or the hotbar is off center in the preview
 
@@ -117,7 +117,7 @@ Happens since OneConfig 1.13.0.
 
 ## The last frames of an exported clip jump back and forth
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
 
 ## The exported video is fully green (old Intel graphics)
 
@@ -227,19 +227,19 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 It can open when you join a server later.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
 
 ## Play does nothing after a replay failed
 
 Move the playhead on the timeline to load the replay again.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
 
 ## Closing the Mods page does not return to the editor
 
 If no replay is loaded, you end up in the lobby or on the main menu instead.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
 
 ## Block breaking sounds are missing in the replay (1.21.1 to 26.2)
 
@@ -249,9 +249,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## Dragging on the timeline skips frames
 
-A fast drag jumps straight to the cursor instead of playing up to it. The preview can also stay on one picture until you slow down or let go. Dragging backward only shows about 4 pictures per second.
+A fast drag jumps straight to the cursor instead of playing up to it. Dragging backward only shows about 4 pictures per second. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+When you drag forward, the preview can also stay on one picture until you slow down or let go. That part is fixed in the next Keyframe update. Restart the launcher once it is out.
 
 ## An expired "Save the kill?" popup still shows
 
@@ -279,7 +279,7 @@ Fixed in Keyframe 1.0.2. Update (OneClient: restart the launcher).
 
 It can happen when you close the replay while resource packs are still loading, for example a server pack. Joining a server can also load forever after that. Restart the game to get out of it.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
 
 ## The game freezes when you close it after a long recording
 
@@ -316,8 +316,6 @@ Keyframe records the game's sound, and your microphone if you turn that on in it
 * **The Shift preview of a shulker box does not show.** Other things in a menu that need Shift, Ctrl or Alt also follow your keyboard instead of the recording.
 * **Potion effect timers stay at 0.**
 * **A sound still plays after you pause.**
-* **Simple Voice Chat's disconnected icon shows the whole time, also in the exported video.**
-* **BetterF3's debug screen does not show in the preview.**
 * **Shield Status colors do not show.**
 * **One hit sounds like two with Better Hitreg.**
 
@@ -336,6 +334,9 @@ Restart the launcher once it is out.
 * **Editor shortcuts trigger while you type, for example when you rename a project.**
 * **Long descriptions and tooltips in the editor are cut off.**
 * **The world flickers behind the editor while thumbnails load (1.8.9).**
+* **Simple Voice Chat's disconnected icon shows the whole time in replays and exported videos.**
+* **BetterF3's debug screen does not show in the preview.** The normal F3 screen is also missing on 1.21.1 and 1.8.9.
+* **Memory use grows the longer you play with Keyframe on.**
 
 ## Fixed in Keyframe 1.0.2
 

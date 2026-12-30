@@ -106,6 +106,12 @@ If you hide a HUD and show it with its visibility key, Item Counter, Item Tracke
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Combo and Pop Combo stay at 0 on some servers (1.21.1 and newer)
+
+They count on other servers.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Pop Combo misses totem pops
 
 Pops from respawn anchors are not counted. After your own totem pops, the enemy's next pop is also missed unless you hit them again first.

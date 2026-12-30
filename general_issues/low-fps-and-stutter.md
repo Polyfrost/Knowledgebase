@@ -60,6 +60,12 @@ The GPU or CPU overheats and throttles. `nvidia-smi` shows `HW/SW Thermal Slowdo
 * Clean the fans, raise the back of the laptop or use a cooling pad.
 * Cap FPS (for example 144).
 
+## Low FPS on a laptop that is plugged in and not hot (power limit)
+
+Some laptops hold the CPU at a very low power limit. In HWiNFO, while the game runs, **Power Limit Exceeded** says Yes, thermal throttling says No, and the CPU package power stays very low, for example 7 W. The CPU then runs far below its normal speed in every game.
+
+The limit comes from the laptop, not from OneClient. A dead or missing battery is a possible reason. Check the laptop maker's power settings, and the battery if it no longer holds a charge.
+
 ## FPS slowly drops, toggling fullscreen brings it back
 
 Seen on Windows with AMD X3D CPUs. Vanilla and other launchers drop too, so it is Windows (power plan, core parking or scheduling), not the client.

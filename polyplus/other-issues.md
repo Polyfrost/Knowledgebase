@@ -36,6 +36,14 @@ If the PC stops while the game runs, Windows can leave settings files filled wit
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Settings are back to default after the disk was full
+
+Minecraft rewrites `options.txt` on every start. If the disk is full at that moment, the file can end up empty or cut short, and the next start uses default sound, video and key settings. Nothing about it shows in the log. Other mods can lose their settings the same way.
+
+Free up space on the drive first, then set your settings again. The old ones usually can't be brought back.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Closing Customize opens the PolyPlus pause menu instead of the vanilla one
 
 Fixed in PolyPlus 2.6.9. Update (OneClient: restart the launcher).

@@ -138,6 +138,12 @@ After a resource reload in game, the OneConfig menu can go blank and tooltips ca
 
 Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
+## A mod's own menu stays blank (1.21.11 to 26.2)
+
+Only the blurred background shows. The log says `Couldn't compile pipeline`, for example `imguimc:pipeline/imgui` with Streamproof's config menu. It happens with menus that use the mod's own shaders.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Crystal Glow effects do not show on end crystals
 
 Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
