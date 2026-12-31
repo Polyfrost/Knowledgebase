@@ -14,7 +14,7 @@ VulkanMod 0.6.8 replaces a vanilla method that PolyCompose also changes. Seen on
 
 ### Solution
 
-Remove VulkanMod. Polydium has its own Vulkan backend (MC 1.21.11+ only).
+Remove VulkanMod. Polydium has its own Vulkan backend (Minecraft 1.8.9, and 1.21.11 and newer).
 
 ## Chroma HUD colour only changes when the HUD text changes (1.8.9)
 

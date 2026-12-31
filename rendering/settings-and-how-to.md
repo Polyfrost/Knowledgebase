@@ -8,7 +8,7 @@ Answers to common questions about Polydium, Argentum and the other rendering mod
 
 ## Switch between Vulkan and OpenGL
 
-Polydium has its own Vulkan renderer on 1.21.11 and newer. For 1.8.9, see "Vulkan on 1.8.9" below.
+Polydium has its own Vulkan renderer on 1.8.9 and on 1.21.11 and newer. For 1.8.9, see "Vulkan on 1.8.9" below.
 
 1. Open **Video Settings > General > Graphics API**.
 2. Pick **Vulkan** or **OpenGL**.
