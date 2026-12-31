@@ -12,6 +12,16 @@ description: What type of log do I provide?
 * hs_err_pid logs are for when the JVM (Java Virtual Machine) crashes.
 * Upload your logs to mclo.gs to have your personal info filtered out.
 
+## Where OneClient keeps logs
+
+Open your instance's folder inside `clusters`. `latest.log` is in `logs`, crash reports are in `crash-reports`.
+
+* Windows: `%APPDATA%\Polyfrost\OneClient\clusters`
+* macOS: `~/Library/Application Support/Polyfrost/OneClient/clusters`
+* Linux: `~/.local/share/Polyfrost/OneClient/clusters`
+
+The launcher's own logs are in the `logs` folder next to `clusters`.
+
 ## latest.log
 
 This log is the one that is generated every time the game is launched. This log basically records what happens in the game session, and is usually useful for non-crash related issues.
