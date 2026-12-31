@@ -24,13 +24,15 @@ Press F9, or use the buttons next to the pause menu.
 
 ## Open a recording or clip and get a video
 
-1. In OneClient's lobby, open the **Replays** tab. On the vanilla title screen, press **Edit** in the top left instead.
+1. In OneClient's lobby, open the **Replays** tab on the **Play** page.
 2. Pick the recording or clip and press **Watch**.
 3. Go to the **Export** tab and press **Export video**. You get an MP4 by default.
 
-No **Replays** tab? It needs PolyPlus 2.7.13 or newer. Restart the launcher to update.
+On the vanilla title screen, press **Edit** in the top left instead. Double-click the recording or clip, or press its **+**, to add it to the timeline. Then export it as in step 3.
 
-The V1 main menu has no replay button yet. Switch to the lobby to open your replays.
+No **Replays** tab? It needs PolyPlus 2.7.13 or newer. Update (OneClient: restart the launcher).
+
+The OneClient v1 main menu gets a replay button in the next PolyPlus update after 2.8.1. Until then, set **Main Menu** to **Lobby** in PolyPlus's settings to open your replays.
 
 ## A `.pbrm` file does not open on my PC
 
