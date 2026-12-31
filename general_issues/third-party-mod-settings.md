@@ -28,9 +28,11 @@ HyBedWars **Height Overlay** (on by default) darkens blocks at the map's height 
 
 Large dark see-through shapes in the empty sky at the height limit are a bug in the same overlay. Known bug, being fixed.
 
-## HyBedWars: bed colors are wrong on the Treenan map
+## HyBedWars: bed colors are wrong on Treenan or Gingerbread Town
 
-The bed list HyBedWars uses had no entry for this map. It was added on December 31, 2026. Restart the game to get it. No mod update is needed.
+The bed list HyBedWars uses had no entry for these maps. They were added on December 31, 2026. Restart the game to get them. No mod update is needed.
+
+Still wrong, or wrong on another map? Open a support ticket with the map name and a screenshot of each bed.
 
 ## ChatBlock does not block a message
 

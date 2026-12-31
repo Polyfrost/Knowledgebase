@@ -42,6 +42,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | The Interstice with Smooth Scrolling Refurbished 1.1.4 (1.21.1) | Crash when you open the world list | Both mods change the same scrollbar. A fix for Smooth Scrolling Refurbished is being made. Remove The Interstice until then. |
 | No Redstone Lag 1.1.1 (26.3) | `ConcurrentModificationException` in `SoundLimiter.shouldDrop`, or Hotwire turns it off | A bug in No Redstone Lag. Remove it. |
 | Bobby with Dynamic Multi World on (1.21.11) | Crash when you join, `EOFException` in Bobby `Region.read` | A file in Bobby's cache is cut short. Known bug, being fixed. To join until then, close the game and delete the `.bobby` folder in the game folder. This only removes saved far chunks. Open a support ticket with the crash report. |
+| Vivecraft with Iris on Vulkan (1.21.11 and 26.1) | Crash at startup that names `LevelRendererAccessor` | A Polydium bug. Known bug, being fixed. Open a support ticket with your latest.log. |
+| Voxy 0.2.16-beta (1.21.11) | The game does not start and says Voxy needs an older Sodium | OneClient ships Sodium 0.8.15, and this Voxy version only accepts up to 0.8.12. Known bug, being fixed. Remove Voxy until then. |
 | Throwing Disc | Cannot join servers | Remove Throwing Disc. |
 | Carpet PVP | Sword blocking pose or right-click animation looks wrong | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Spatial GUI | Crash on startup (`spatialGUI$pokeHand` in `HandRendererMixin`), or crash when a server transfers you | The startup crash is fixed in Spatial GUI 1.13.2-hotfix (26.3). Update Spatial GUI. If it still crashes, remove it. |
@@ -179,7 +181,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Simple Voice Chat 2.6.x | Kicked for exceeding the packet rate limit | Known bug. Fixed in Simple Voice Chat 2.7.0. Restart the launcher once it is out. See [Network and server issues](../general_issues/network-and-servers.md). |
 | Windows Priority Boost (MinecraftMMCSS) | Other apps' audio (Mumble, voice chat) gets choppy, or FPS is much lower while the game is focused than when alt-tabbed | It starves other apps' audio threads. Known bug, being fixed. Open a support ticket with your latest.log. |
 | OpSec Enhanced | Disconnect with `Rendersystem called from wrong thread` on server transfer | Remove OpSec Enhanced. |
-| tcdcommons 5.1.0 (Better Statistics Screen) | Disconnect on Minehut server switch | Known bug, being fixed. Open a support ticket with your latest.log. |
+| TCDCommons 5.1.0 and newer (Better Statistics Screen) | Crash or disconnect when a server switches you, for example on Minehut, `Missing 'LocalPlayer' instance` | Known bug, being fixed. Open a support ticket with your latest.log. |
 | LabyVoice 0.15.0 | Empty panel on the title screen | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | NotSoEssential | Essential's buttons break, or the friends tab is gone | Remove NotSoEssential until a fixed release is out. It removes the friends tab on purpose. |
 | Essential | Magenta title screen with Vulkan on macOS | Known incompatibility, being looked at. Open a support ticket with your latest.log. See [macOS issues](../general_issues/macos.md). |

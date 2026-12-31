@@ -47,3 +47,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 With Reflex or Anti-Lag 2 on, Minecraft's own FPS limiter still runs on top of the driver's limit.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## No FPS limit on the "Saving world" screen (26.1 and newer)
+
+With Reflex or Anti-Lag 2 on, the game ignores your FPS limit while it saves a singleplayer world.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

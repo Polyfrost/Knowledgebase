@@ -70,6 +70,10 @@ In the Inventory HUD designer tab, turn **Static Size** on and off again.
 
 Add the Position HUD and turn off **Show X** and **Show Z**.
 
+## Square corners on the Media HUD
+
+Open the HUD editor, click the Media HUD and set **Background > Radius** to 0.
+
 ## Media Player HUD bar can't be clicked
 
 This is intended. The media bar is display only.

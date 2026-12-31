@@ -118,3 +118,7 @@ When a new Minecraft version comes out, the launcher keeps old cached art until 
 ## "BLClient" folders on my PC
 
 These belong to Badlion Client. OneClient does not create them.
+
+## The picture of a modpack is blurred
+
+The launcher blurs the picture of instances that are linked to a modpack. This is intended.

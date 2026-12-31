@@ -38,7 +38,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## Settings are back to default after the disk was full
 
-Minecraft rewrites `options.txt` on every start. If the disk is full at that moment, the file can end up empty or cut short, and the next start uses default sound, video and key settings. Nothing about it shows in the log. Other mods can lose their settings the same way.
+Minecraft rewrites `options.txt` on every start. If the disk is full at that moment, the file can end up empty or cut short, and the next start uses default sound, video and key settings. Nothing about it shows in the log. Other mods and the launcher can lose their settings the same way.
 
 Free up space on the drive first, then set your settings again. The old ones usually can't be brought back.
 
@@ -55,6 +55,12 @@ Pandora Launcher's instance **Security > Sandbox** setting blocks the game from 
 ### Solution
 
 Turn off **Sandbox** for that instance in Pandora Launcher, or play through OneClient. A clearer error for this is being added.
+
+## The account switcher says "Signed out" for accounts you have not used for a day
+
+The label is often wrong. It shows as soon as the 24-hour game session ends, even when PolyPlus can still renew it. Switching to the account normally renews it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Tab list columns wider or shifted by the OneClient badge
 

@@ -231,7 +231,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## PolyBlur: motion blur does not show on some Intel GPUs
 
-Known bug. Fixed in the next PolyBlur update. Restart the launcher once it is out.
+Fixed in PolyBlur 2.2.13. Update (OneClient: restart the launcher).
 
 ## ChatTweaks: game freezes for a moment when chat opens (1.8.9)
 
@@ -274,6 +274,18 @@ Fixed in Polydium 1.5.0 for 1.8.9. OneClient gets it with a bundle update, so re
 Every dropped item leaves a little memory behind, so long sessions use more and more.
 
 Fixed in O-ItemPhysicLite 1.1.3. Update (OneClient: restart the launcher).
+
+## ItemPhysic Lite: its settings page is greyed out (1.8.9)
+
+When the mod is off, the whole page is greyed out, including its own **Toggle mod** switch.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## ItemPhysic Lite: some dropped items float above others (1.8.9)
+
+Seen with a resource pack that makes some dropped items larger.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## wWaypoints: "Disabled on this server: non-vanilla sneak features"
 
@@ -342,13 +354,15 @@ Water moves the item itself, and **Static Dropped Items** only stops the bobbing
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
-## PolyBlur: fixed in the next update (1.8.9 and 1.21.1)
+## PolyBlur: fixed in 2.2.13 (1.8.9 and 1.21.1)
 
-Restart the launcher once it is out.
+Update (OneClient: restart the launcher).
 
 * **A resource pack's blur shaders only apply after you resize the window.**
 * **FPS drops and video memory fills up when a pack has a broken blur shader.**
 * **Motion blur stays off after a broken pack was fixed and reloaded.**
+* **Lower FPS with Unity or Hybrid blur because Argentum's Direct Rendering turns off (1.8.9).**
+* **Hybrid blur smears the fire and underwater overlays (1.8.9).**
 
 ## PolyNametag: your own name tag disappears next to text that contains your name
 

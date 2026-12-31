@@ -346,7 +346,9 @@ Known bug, being fixed. Open a support ticket with your latest.log and the `hs_e
 
 Seen on GT 710 and similar cards, about a minute after the game starts. The `hs_err` file shows `LiquidGlassComposite`. The NVIDIA driver crashes on WalksyLib's glass effect.
 
-Known bug, being fixed. Open a support ticket with your latest.log and the `hs_err_pid` file from the game folder.
+WalksyLib 2.0.14 switches to a simpler glass effect after the game crashes while starting it. Update (OneClient: restart the launcher), then start the game again if it crashes once more.
+
+Still crashing? Open a support ticket with your latest.log and the `hs_err_pid` file from the game folder.
 
 ## Crash: "Texture view does not exist" while resource packs load
 

@@ -8,9 +8,11 @@ If FPS dropped after a Pylon update, see [1.8.9 fullscreen and window issues](le
 
 ## Motion blur costs a lot of FPS
 
-PolyBlur's default Hybrid blur ran about 6 full-screen passes every frame on 1.8.9, even when standing still. It hurts most on integrated GPUs (one Intel iGPU went from 620+ to about 320 FPS).
+PolyBlur's default Hybrid blur ran about 6 full-screen passes every frame on 1.8.9, even when standing still. It hurt most on integrated GPUs.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+PolyBlur 2.2.13 needs much less work and skips the motion pass while the camera is still. Update (OneClient: restart the launcher).
+
+Still losing a lot of FPS? Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## Low FPS on older Intel integrated graphics from the HUD (1.8.9)
 

@@ -24,7 +24,7 @@ Keyframe watches for highlights and offers a clip of them. Press Y to save it or
 
 To stop the popups, open Keyframe's settings, go to **Shadow Replay > Highlights** and turn off **Clip combos** and **Clip kills** (this also covers final kills). **Clip bed breaks** is off by default. Since Keyframe 1.0.2 the popup also has a **Don't show again** button for that kind of clip. Update (OneClient: restart the launcher).
 
-The next Keyframe update adds **Save highlights automatically** in the same place. It saves clips of the kinds you have turned on without asking.
+Want the clips but not the popups? Turn on **Save highlights automatically** in the same place (Keyframe 1.1.0 and newer). It saves clips of the kinds you have turned on without asking.
 
 To get fewer combo popups instead, raise **Combo hits** in the same place. The default is 5 hits in a row.
 
@@ -60,21 +60,21 @@ Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is ou
 
 ## "Save the kill" or "Save the combo" prompts show with Keyframe turned off
 
-Turning Keyframe off in OneConfig's mods list does not stop its clip prompts. Turn off the prompts themselves as shown in [Turn off the "Save the combo?" popup](#turn-off-the-save-the-combo-popup).
+Turning Keyframe off in OneConfig's mods list did not stop its clip prompts.
 
-Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
+Fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher).
 
 ## Crash when a replay shows the Controls search (Controlling)
 
 `StackOverflowError` in `AutoCompletingEditBox$DelegatingConsumers` while playing a recording in which you searched in the Key Binds screen. Seen with the bundled Controlling and Searchables.
 
-Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
+Fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher).
 
 ## Opening a clip ends with "The server sent an invalid packet"
 
 The log shows `referenced unrecognized signature id`, sometimes followed by `Could not replay frame at tick ...` with `ClosedChannelException`. A clip that starts in the middle of a session does not have the older signed chat messages it refers to. Seen on 1.21.11 and 26.4.1.
 
-Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
+Fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher).
 
 Leaving the server when you open a recording or clip is normal.
 
@@ -82,19 +82,19 @@ Leaving the server when you open a recording or clip is normal.
 
 With long recordings, such as an hour, the editor can freeze when you open them, add a clip to the timeline or click on the timeline. Jumping a few minutes ahead can take up to a minute. Keyframe reads the whole file several times while the game waits.
 
-Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
+Fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher).
 
 ## A server's resource pack stays on after closing a replay
 
 Closing a replay at a point where no player is loaded, such as its main menu part, can leave the recorded server's pack on, also in singleplayer. Joining and leaving a world clears it.
 
-Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
+Fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher).
 
 ## The picture is cropped while exporting (1.8.9)
 
 While exporting on 1.8.9, the preview is drawn at the export size, so it looks zoomed in and cut off in a smaller window. The exported video is normal.
 
-Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
+Fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher).
 
 ## The export status text is very large
 
@@ -104,20 +104,24 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## Zoom does not show in the replay (1.8.9)
 
-On 1.8.9 Keyframe does not record the zoom from PolyZoom, so the replay and the exported video show the normal view.
+On 1.8.9 Keyframe did not record the zoom from PolyZoom, so the replay and the exported video show the normal view.
 
-Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out. Recordings made before that update do not contain the zoom.
+Fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher). Recordings made before that update do not contain the zoom.
 
 ## HUD stays in the video with Show HUD off, or the hotbar is off center in the preview
 
 Happens since OneConfig 1.13.0.
 
-* **With Show HUD off, OneConfig HUDs such as VanillaHUD's hearts and hotbar stay in the exported video:** fixed in the next Keyframe update. Restart the launcher once it is out.
-* **In the preview, the hotbar, hearts and food sit too high and too far left:** their position in the exported video is right. A server's sidebar can also be out of line with its background. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+* **With Show HUD off, OneConfig HUDs such as VanillaHUD's hearts and hotbar stay in the exported video:** fixed in Keyframe 1.1.0.
+* **In the preview, the hotbar, hearts and food sit too high and too far left:** fixed in Keyframe 1.1.0. Their position in the exported video was always right.
+
+Update (OneClient: restart the launcher). If a server's sidebar is still out of line with its background in the preview, open a support ticket with your latest.log.
 
 ## The last frames of an exported clip jump back and forth
 
-Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
+It happened when the world took a while to load. The start of the clip could be missing too.
+
+Fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher).
 
 ## The exported video is fully green (old Intel graphics)
 
@@ -137,9 +141,9 @@ Potion effects, boss bars, teams and tab list players from when you joined the s
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
-## The crosshair is off center in the editor preview (Redy Crosshair)
+## The crosshair is off center in the editor preview
 
-Seen with Redy Crosshair's **True center** position. It uses the size of the whole window, not of the preview.
+Seen with PolyCrosshair, and with Redy Crosshair's **True center** position. It is easiest to see when the export has another shape than your window, such as a vertical 9:16 video. The crosshair uses the size of the whole window, not of the preview.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
@@ -227,19 +231,19 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 It can open when you join a server later.
 
-Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
+Fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher).
 
 ## Play does nothing after a replay failed
 
 Move the playhead on the timeline to load the replay again.
 
-Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
+Fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher).
 
 ## Closing the Mods page does not return to the editor
 
 If no replay is loaded, you end up in the lobby or on the main menu instead.
 
-Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
+Fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher).
 
 ## Block breaking sounds are missing in the replay (1.21.1 to 26.2)
 
@@ -251,7 +255,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 A fast drag jumps straight to the cursor instead of playing up to it. Dragging backward only shows about 4 pictures per second. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
-When you drag forward, the preview can also stay on one picture until you slow down or let go. That part is fixed in the next Keyframe update. Restart the launcher once it is out.
+When you drag forward, the preview could also stay on one picture until you slow down or let go. That part is fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher).
 
 ## An expired "Save the kill?" popup still shows
 
@@ -291,7 +295,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 It can happen when you close the replay while resource packs are still loading, for example a server pack. Joining a server can also load forever after that. Restart the game to get out of it.
 
-Known bug. Fixed in the next Keyframe update. Restart the launcher once it is out.
+Fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher).
 
 ## The game freezes when you close it after a long recording
 
@@ -310,6 +314,10 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 The preview plays your own voice quieter than the exported video does. The **Master Volume** and **Voice/Speech** sliders also change the preview but not the export. The **Microphone** track is the raw recording of your default microphone, so it stays quiet if the microphone is quiet.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The editor says a project or settings file is damaged
+
+Since Keyframe 1.1.0, a file that cannot be read is moved next to the original with `.damaged` at the end of its name, instead of being overwritten. The editor shows where it is. Keep the file and open a support ticket if you need what was in it.
 
 ## Resize the editor panels or watch the preview fullscreen
 
@@ -337,9 +345,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
-## Fixed in the next Keyframe update
+## Fixed in Keyframe 1.1.0
 
-Restart the launcher once it is out.
+Update (OneClient: restart the launcher).
 
 * **Exports of clips that start partway into a recording are out of sync.**
 * **A server resource pack that was removed during the recording stays on when you watch it back.** Custom models from server plugins such as Nexo can also be missing.
@@ -349,6 +357,15 @@ Restart the launcher once it is out.
 * **Simple Voice Chat's disconnected icon shows the whole time in replays and exported videos.**
 * **BetterF3's debug screen does not show in the preview.** The normal F3 screen is also missing on 1.21.1 and 1.8.9.
 * **Memory use grows the longer you play with Keyframe on.**
+* **Right-clicking the timeline does nothing.** It opens a menu now, and dragging with the middle mouse button moves the timeline.
+* **An export contains old footage after an earlier export failed.**
+* **Recordings made on 1.21.11 have no timeline thumbnails.**
+* **Deleting a clip from a partly damaged recording deletes everything after the damaged spot.**
+* **Some sounds stop when the preview moves to the next clip (1.21.11 to 26.3).**
+* **The game crashes when a part of an export is deleted before the export is done.**
+* **PolyBlur's motion blur is missing for a moment in an export, or has the wrong strength (1.8.9).**
+* **Animated BetterCloaks capes play at the wrong speed in exports.**
+* **Option screens in a replay show your current settings instead of the recorded ones (1.8.9).** Key binds and older recordings still show your current settings.
 
 ## Fixed in Keyframe 1.0.2
 

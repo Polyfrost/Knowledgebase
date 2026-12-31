@@ -187,6 +187,9 @@ Restart the launcher once it is out.
 * **The log fills up while the F3 profiler is open (1.21.1).**
 * **The tab list is empty when the player list key is a mouse button (1.8.9).**
 * **Some server name tags show only their background with Polydium installed.**
+* **Words changed by SkyHanni's Visual Words switch back to the original with Polydium installed.**
+* **A hidden HUD does not show when you press its visibility key.**
+* **Text in a server's own font stays on screen when you hide its HUD with a key.**
 * **Holding Tab in the HUD editor to see the tab list also jumps between buttons.**
 
 ## Held item name and other text sit left of center with Poppins (1.8.9)

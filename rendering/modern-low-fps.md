@@ -36,7 +36,7 @@ Known incompatibility, being looked at. Open a support ticket with your latest.l
 
 ## FPS drops with PolyBlur motion blur or ColorSaturation
 
-PolyBlur motion blur (Hybrid mode) and ColorSaturation each add full-screen GPU passes every frame, even when idle. One NVIDIA laptop went from 318 to 464 FPS with both off.
+PolyBlur motion blur (Hybrid mode) and ColorSaturation each add full-screen GPU passes every frame, even when idle. One NVIDIA laptop went from 318 to 464 FPS with both off. Since PolyBlur 2.2.13, the motion pass is skipped while the camera is still.
 
 ColorSaturation 1.3.7 needs one pass less on 1.8.9. Update (OneClient: restart the launcher).
 

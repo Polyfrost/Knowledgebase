@@ -252,3 +252,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 It can happen when the pack has a fully transparent vignette texture and a glowing entity is on screen.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Block cracks have no light outline with Smooth Lighting off (1.8.9)
+
+Vanilla 1.8.9 does this too. The light pixels next to the cracks fade on the sides of a block.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -152,11 +152,13 @@ Fixed in OneConfig 1.13.0. Update (OneClient: restart the launcher).
 
 Open the HUD editor, right-click the HUD and choose **Reset position**.
 
-## HUDs too big or hotbar off screen with Precise GUI Scale
+## HUDs too big or hotbar off screen with a fractional GUI scale
 
-With a fractional GUI scale from Precise GUI Scale, HUDs draw too big and the hotbar can go off screen.
+With a fractional GUI scale such as 3.5, for example from Precise GUI Scale or GUI Slider, HUDs draw too big. The hotbar and hearts can go off screen. Whole numbers are fine.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+If you moved HUDs by hand because of this, use **Reset position** on them once it is fixed.
 
 ## OneConfig key reacts to only part of its combo
 
