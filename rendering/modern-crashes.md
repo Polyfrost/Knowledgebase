@@ -335,3 +335,27 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 `Close the existing render pass before performing additional commands`, with Particular in the stack trace.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Crash with shader packs on an AMD RX 500 series card (Vulkan, 1.21.11)
+
+The game closes while the shader pack loads, inside the AMD driver. The `hs_err` file shows `vkCreateGraphicsPipelines`. Seen on RX 560 and RX 580. Polydium's Iris support uses a data format that this driver does not support.
+
+Known bug, being fixed. Open a support ticket with your latest.log and the `hs_err_pid` file from the game folder.
+
+## Crash in `nvoglv64.dll` on an old NVIDIA card (Vulkan, 1.21.11)
+
+Seen on GT 710 and similar cards, about a minute after the game starts. The `hs_err` file shows `LiquidGlassComposite`. The NVIDIA driver crashes on WalksyLib's glass effect.
+
+Known bug, being fixed. Open a support ticket with your latest.log and the `hs_err_pid` file from the game folder.
+
+## Crash: "Texture view does not exist" while resource packs load
+
+It happens when the reload fails while a menu is open and **Hide Reload Overlay** is on. The crash hides Minecraft's own recovery, which turns the resource packs off and loads again.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## `ArrayIndexOutOfBoundsException` in `CompactVectorArray.set` (26.3)
+
+The 3D Skin Layers mod can cause this together with Entity Model Features and a resource pack that changes the player model.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -139,6 +139,12 @@ Leaving the server unloads its pack, so the game reloads resources before the lo
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Clicks do nothing on the "problematic mods detected" popup
+
+While the lobby still loads, the popup can already show but the startup screen takes the clicks. This is most visible on slow PCs. Wait until the lobby has loaded, then click again.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## The lobby's Wave reveal does not play (26.2 and 26.3)
 
 The log says `the terrain shader never got the wave's time`. It happens with Sodium 0.9.4.

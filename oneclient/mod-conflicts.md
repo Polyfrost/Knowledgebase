@@ -40,6 +40,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Natural Motion Blur with OBS game capture (Vulkan) | `VK_ERROR_DEVICE_LOST` crash mid-game while OBS is open | Remove Natural Motion Blur and use the bundled PolyBlur instead. |
 | Blur+ 6.4.0 (1.21.11 to 26.3) | Crash at startup or when a book opens, `Scanned 0 target(s)` in `MixinBookViewScreen` | A bug in Blur+ 6.4.0. The OneClient bundle uses a version without it. Restart the launcher. If you added Blur+ 6.4.0 yourself, delete that copy. |
 | The Interstice with Smooth Scrolling Refurbished 1.1.4 (1.21.1) | Crash when you open the world list | Both mods change the same scrollbar. A fix for Smooth Scrolling Refurbished is being made. Remove The Interstice until then. |
+| No Redstone Lag 1.1.1 (26.3) | `ConcurrentModificationException` in `SoundLimiter.shouldDrop`, or Hotwire turns it off | A bug in No Redstone Lag. Remove it. |
+| Bobby with Dynamic Multi World on (1.21.11) | Crash when you join, `EOFException` in Bobby `Region.read` | A file in Bobby's cache is cut short. Known bug, being fixed. To join until then, close the game and delete the `.bobby` folder in the game folder. This only removes saved far chunks. Open a support ticket with the crash report. |
 | Throwing Disc | Cannot join servers | Remove Throwing Disc. |
 | Carpet PVP | Sword blocking pose or right-click animation looks wrong | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Spatial GUI | Crash on startup (`spatialGUI$pokeHand` in `HandRendererMixin`), or crash when a server transfers you | The startup crash is fixed in Spatial GUI 1.13.2-hotfix (26.3). Update Spatial GUI. If it still crashes, remove it. |
@@ -101,7 +103,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Cart Optimizer | `ConcurrentModificationException` in `ExplosionOptimizer.processPendingExplosions` | Remove Cart Optimizer. |
 | Unstable Kingdoms 1.0.53 with C2ME | Crash at startup (`Bootstrap`), `BlendedNoiseMixin` `@WrapOperation` cannot inject | Remove Unstable Kingdoms until it updates. |
 | Shine 3.1 (Polydium) | The sky is drawn over the terrain | Known bug, being fixed. Open a support ticket with your latest.log. |
-| Shine 2.0.0 on Vulkan (1.21.11) | Its effects, such as Colored Light, do not show | Shine draws them with OpenGL calls, which do nothing on Vulkan. Known incompatibility, being looked at. Open a support ticket with your latest.log. |
+| Shine 2.0.0 on Vulkan (1.21.11) | Its effects, such as Colored Light, do not show | Shine draws them with OpenGL calls, which do nothing on Vulkan. Known bug, being fixed. Open a support ticket with your latest.log. |
 | Voxy with Polydium (Indirect Terrain Draws) | Holes in the terrain near you, sky shows through the ground (Linux, Mesa drivers) | Voxy leaves a GPU buffer active that Mesa then uses for Polydium's terrain. Known bug, being fixed. Open a support ticket with your latest.log. |
 | Vitrail 0.13.0-beta | `MixinShaderChunkRenderer` fails to apply on Sodium 0.9.4 | Built for another Sodium. Remove Vitrail until it updates. |
 | Pickup Animations 1.0 with SkyHanni 9.8.0 (26.2) | `Matrix3x2fStack` push limit crash in item decorations, often after earlier recovered crashes | Known incompatibility, being looked at. Remove Pickup Animations if the game will not stay open. |

@@ -246,6 +246,10 @@ The page is drawn again more often than needed, most of all in Video Settings.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Turn off the OneClient badge next to names
+
+Turn off **PolyPlus User Indicators** in the PolyPlus settings. It is one switch for both name tags and the tab list.
+
 ## The OneClient badge shows in the tab list but not above players
 
 Some servers hide the normal name tag and draw their own above the player, so PolyPlus does not find it.

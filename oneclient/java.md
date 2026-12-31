@@ -36,7 +36,7 @@ The Java that OneClient installed is missing files. This happens after a PC clea
 
 ## JVM crash with `EXCEPTION_ACCESS_VIOLATION` on Java 25
 
-Seen on 1.21.11 on an older Intel CPU, in compiled code. Compact object headers on Java 25 trigger it.
+Seen on 1.21.11, in compiled code or in `jvm.dll`. The launcher turns on compact object headers, and Java 25 has a bug with them that can corrupt the game's memory.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
@@ -67,5 +67,7 @@ If it still fails, open a support ticket with your launcher log.
 ## `Unrecognized VM option 'UseBASE64Intrinsics'` (1.8.9)
 
 The instance is set to an older Java, such as Java 8, which does not know this option. OneClient's 1.8.9 bundles need Java 25, so set the instance's Java back to Automatic.
+
+Older versions that need Java 8, such as 1.16.1, fail the same way with Fabric Loader 0.20.1. Known bug. Fixed in the next OneClient launcher update.
 
 It can also happen right after you accept the Java download, because the game starts before the new Java is ready. Wait for the download to finish, then launch again. Known bug, being fixed.

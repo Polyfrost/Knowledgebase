@@ -240,3 +240,15 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 **Only Send Changes** is a new Polydium 1.6.0 option and is off by default.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Leaves flicker see-through at a low render distance (1.8.9)
+
+It happens below 4 chunks of render distance with Fast leaves, when a HUD shows an enchanted or glowing item, such as a nether star in the hotbar.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The world flashes black with one resource pack, but the HUD stays (1.8.9)
+
+It can happen when the pack has a fully transparent vignette texture and a glowing entity is on screen.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

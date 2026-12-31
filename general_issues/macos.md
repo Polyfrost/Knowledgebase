@@ -20,6 +20,12 @@ Remove Essential to play, and open a support ticket with your latest.log so we c
 
 On MacBooks with a camera notch, Cubes Without Borders "Borderless" places the window below the notch on purpose. The hidden menu bar leaves that row black. This is normal. Use Windowed or Exclusive mode if you want the full screen.
 
+## Black window with Skyblocker (Apple Silicon, OpenGL, 26.2)
+
+The log repeats `GL_INVALID_OPERATION in a GL call`. Skyblocker 6.11.0 has a Mac workaround that stops buffers from updating.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Voxy freezes the game when joining a world (Apple Silicon)
 
 Log shows `librocksdbjni-osx-arm64.jnilib was not found inside JAR`, then a black screen or beachball. The Modrinth Voxy build (0.2.20-beta) leaves out the macOS storage library, and a Voxy bug then hangs the game instead of crashing.

@@ -275,6 +275,12 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Fixed in Keyframe 1.0.2. Update (OneClient: restart the launcher).
 
+## Terrain is missing at the start of an exported video
+
+Seen on slow CPUs. Keyframe can save the first frames before all chunks are built.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## The game crashes when you export without a sound device (1.8.9)
 
 It happens when the PC has no speakers, headphones or other sound output.

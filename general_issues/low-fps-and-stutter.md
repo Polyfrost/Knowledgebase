@@ -50,6 +50,8 @@ Power saving mode slows the CPU and GPU.
 
 Plug the laptop in and set Windows power mode to Best performance. OneClient already ships the usual FPS mods, so adding more FPS mods will not help.
 
+On an NVIDIA laptop, FPS can also drop much more than normal on battery with Vulkan (seen on 1.21.11). Known bug, being fixed. Open a support ticket with your latest.log and a spark profile from while it is slow.
+
 ## FPS drops the longer you play (overheating)
 
 The GPU or CPU overheats and throttles. `nvidia-smi` shows `HW/SW Thermal Slowdown Active`, or the CPU sits near 98 C. Vanilla and other clients drop the same way.

@@ -54,6 +54,6 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## Much lower FPS with High DPI on (macOS, 1.8.9)
 
-High DPI draws many more pixels, and the Vulkan renderer also copies every frame once more than needed.
+High DPI draws many more pixels, and the Vulkan renderer also copied every frame once more than needed.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Polydium 1.6.1 for 1.8.9 skips most of that copying when VSync is off, so High DPI costs less FPS. Update (OneClient: restart the launcher).

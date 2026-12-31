@@ -42,7 +42,7 @@ Polydium 1.5.0 for 1.8.9 adds an **Entity Distance** slider on the Polydium page
 
 They are in Video Settings and all off by default. Update (OneClient: restart the launcher).
 
-* **Display Decoupler**, with settings for shown frames and input polls. It ignores the FPS limit while it is on.
+* **Display Decoupler**, with settings for shown frames and input polls. It ignores the FPS limit while it is on. It does not make fake frames. It can skip some drawing on frames your monitor never shows, so those frames cost less.
 * **No Pause Between Frames**, **Read the Clock Once** and **Only Send Changes**.
 * How often lighting, the debug screen, the tab list and the sidebar update.
 * Toggles for sky, clouds, weather, particles and name tags, and an FPS counter.

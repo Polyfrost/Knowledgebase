@@ -8,6 +8,8 @@ description: How to add, update, remove and import mods, modpacks and instances 
 
 You do not need to install a hit colour or hitbox mod. Hit colour is in OverflowAnimations (**Other > Hit Color Style**), and custom hitboxes are in PolyHitbox. Both ship with OneClient.
 
+If you added the Custom Hitboxes mod, remove it. PolyHitbox does the same job, and drawing hitboxes twice costs FPS.
+
 ## OneClient mods gone on a 1.21.10 instance
 
 OneClient no longer ships 1.21.10. On the next launch, a 1.21.10 instance loses its OneClient mods and starts as plain Fabric.
@@ -133,6 +135,10 @@ After moving from 26.4 to 26.4.1, bundled mods such as Lithium 0.27.0 or Iris 1.
 ### Settings not copied when the old instance has no mods
 
 Migrating an instance without any mods to move skips copying its settings. Known bug, being fixed.
+
+### No option to copy settings when migrating
+
+The migrate window only shows **Copy settings and configs** when the two instances have separate game folders. If they share one, your settings and keybinds are already in both.
 
 ## Changing the game folder
 

@@ -135,9 +135,8 @@ Hiding a HUD such as the status effects also hid what other mods draw with it.
 
 Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.
 
-## Tab list, scoreboard and held item name positions (1.8.9)
+## Scoreboard and held item name positions (1.8.9)
 
-* **The tab list looks wrong for the first frames each time you open it.**
 * **A scoreboard anchored to Middle Right drifts up when its height changes.**
 * **The held item name moves after every restart, even when locked.**
 
@@ -147,19 +146,19 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 It happens when the rows are an odd number of pixels wide.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.
 
 ## Item counts in the hotbar are missing
 
 The stack numbers are gone, but durability bars still show. This happens when the hotbar's text shadow is off. Seen on 1.21.11 and 26.3 with VanillaHUD 3.5.27. The numbers can come back after F3+T and then go away again.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.
 
 ## Tab list looks wrong for a moment when it opens (1.8.9)
 
 The first frames can show a box without names, or names that stick out on the left.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.
 
 ## Dark band and squashed HUD on Hypixel Ravengard
 
@@ -177,7 +176,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 The name still leaves room for the ping bars that are not there.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.
 
 ## Fixed in the next VanillaHUD update
 
@@ -187,11 +186,18 @@ Restart the launcher once it is out.
 * **The Side option of the experience and status bars puts them in the wrong place.**
 * **The log fills up while the F3 profiler is open (1.21.1).**
 * **The tab list is empty when the player list key is a mouse button (1.8.9).**
+* **Some server name tags show only their background with Polydium installed.**
 * **Holding Tab in the HUD editor to see the tab list also jumps between buttons.**
 
 ## Held item name and other text sit left of center with Poppins (1.8.9)
 
 It also affects the action bar, title and subtitle, and bold text. Argentum 1.3.2 changed how text width is measured, so VanillaHUD uses the wrong width.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Extra heart rows still cover the item name or action bar
+
+VanillaHUD 3.5.27 moves this text up, but not if you moved it, resized it or changed its anchor in the HUD editor.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 

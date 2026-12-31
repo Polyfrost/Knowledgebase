@@ -76,17 +76,11 @@ It happens when the vanilla **Chat Text Size** is at 0% (OFF). Chatting then sav
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
-## Short freeze when you switch chat tabs, search or take a chat screenshot
-
-It is worse with many chat messages and many players online.
-
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
-
 ## Enter on an empty chat box sends `/pc` (1.21.1 and newer)
 
 With a tab such as PARTY selected, Chatting sends the tab's command without a message. Hypixel answers with `Usage: /party chat <message>`, which only shows in the ALL tab.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Chatting update. Restart the launcher once it is out.
 
 ## A leave message is indented but has no player head
 
@@ -95,5 +89,7 @@ It happens when the line above is a message from the same player. Chatting takes
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Short freeze when you switch chat tabs, search or take a chat screenshot
+
+It is worse with many chat messages and many players online.
 
 Known bug. Fixed in the next Chatting update. Restart the launcher once it is out.

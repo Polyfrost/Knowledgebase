@@ -415,3 +415,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Happens with Hybrid blur on 1.21.11 and newer.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## PolyNametag: holograms show through NPCs (1.8.9 and 1.21.1)
+
+With the name tag background off, hologram text behind an NPC or player is much easier to see than in vanilla.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
