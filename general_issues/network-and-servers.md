@@ -36,6 +36,14 @@ Join with a custom instance on the server's own Minecraft version.
 
 The server's Axiom plugin. Remove the Axiom client mod or ask the server.
 
+## Kicked on join with `Invalid custom payload payload!`
+
+Seen on DonutSMP and Minemen on 1.21.11 with both Flashback and Axiom installed. Each mod tells the server about its network channels, and some servers kick you when there are too many.
+
+### Solution
+
+OneClient does not include Flashback or Axiom. Remove one of them to join. A fix for Flashback is being made.
+
 ## Kicked with a `map_item_data` decode error
 
 Moonlight Lib changes map packets and needs to be on the server too. Remove it and the mods that need it.

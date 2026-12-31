@@ -202,6 +202,12 @@ The log says `lobby_hologram` failed to compile.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Iris Extra does nothing on Vulkan (1.21.11 to 26.2)
+
+Its shader fixes and options have no effect with a shader pack on Vulkan, because Polydium runs its own copy of Iris there.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Dark box around the held item with iterationT shaders and Punchy
 
 Seen on 26.3 with Vulkan. Punchy draws the held item a second time. Report it to Punchy's developer.

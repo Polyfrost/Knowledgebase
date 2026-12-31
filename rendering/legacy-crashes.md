@@ -44,6 +44,12 @@ The game closes with a `SIGSEGV` in `AppleMetalOpenGLRenderer` (`setTexturesAndS
 
 Known bug, being fixed. Open a support ticket with your latest.log and the `hs_err_pid` file from the game folder.
 
+## Crash with Afterglow on Vulkan (1.8.9)
+
+The crash report shows a `NullPointerException` at `Checks.check` under `glBlitNamedFramebuffer`. Other mods that use newer OpenGL functions can crash the same way.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Game freezes when switching lobbies or worlds near player heads (1.8.9)
 
 The game hangs for good during the switch. Windows can show exit code `0xcfffffff`. Legacy Skin Layers and the chunk loading wait for each other.

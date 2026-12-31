@@ -195,6 +195,18 @@ It also affects the action bar, title and subtitle, and bold text. Argentum 1.3.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Text sits 1 pixel too low in its background with Poppins
+
+It affects the held item name, action bar, title and subtitle.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Hotwire turns VanillaHUD off with clientcommands installed
+
+The log shows a `NullPointerException` in `SimpleWaypointsImpl` while VanillaHUD draws its HUD preview outside a world.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## The held item name jumps sideways for a moment when you switch items
 
 The old name shows for one frame at the new name's position. The action bar and scoreboard can do this too.

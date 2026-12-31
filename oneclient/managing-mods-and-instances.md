@@ -180,6 +180,14 @@ Run the OneClient migration for the instance. If it still happens, this is a kno
 
 Fixed in OneClient launcher 2.16.1. Restart the launcher to update it.
 
+## "This instance is up to date" but the modpack is old
+
+In an instance made from a modpack, such as the OneClient modpack from Modrinth, **Check for Updates** does not check the modpack itself.
+
+### Solution
+
+Open the instance's settings, scroll down to **Modpack Updates** and update there. A fix for **Check for Updates** is being made.
+
 ## Using the OneClient pack in Prism or other launchers
 
 * **1.21.1 and newer:** in your launcher, Add Instance > Modrinth > search "oneclient" and install the OneClient modpack. Instances made without the Modrinth pack link never update. Your old instance stays as it is. To move over, copy `saves`, `servers.dat` and any mods you added yourself into the new instance.

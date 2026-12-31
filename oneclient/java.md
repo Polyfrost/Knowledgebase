@@ -40,6 +40,18 @@ Seen on 1.21.11 on an older Intel CPU, in compiled code. Compact object headers 
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## `Invalid maximum heap size: -Xmx4096M` (Windows)
+
+The game closes before it starts. The launcher picked a 32-bit Java 8, which cannot use that much RAM. This happens when it is the only Java 8 on the PC.
+
+Known bug, being fixed.
+
+### Workaround
+
+1. Uninstall the 32-bit Java 8 in Windows Settings.
+2. Restart the launcher and launch again.
+3. Pick **Download** in the "Java required" prompt.
+
 ## Whole PC loses internet or the mouse freezes while the game runs
 
 Seen on 1.21.11 on a 2-core CPU with 8 GB RAM, only on Java 25.

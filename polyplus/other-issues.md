@@ -96,7 +96,7 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 
 The V1 menu does not show the buttons of replay mods. The lobby has a **Replays** tab.
 
-Known bug, being fixed. Open a support ticket with your latest.log.
+Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
 
 ## Short black screen before Create World opens
 

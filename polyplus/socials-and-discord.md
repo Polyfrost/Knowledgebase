@@ -82,6 +82,10 @@ By default your party sees which server you are on.
 
 Turn off **Share My Server With Party** in the PolyPlus party settings (OneConfig mod page).
 
+## Turn off the popup when your party leader switches servers
+
+The popup with a **Join** button shows when your party leader joins another server or hosts a world. The next PolyPlus update adds **Notify When My Leader Switches Servers** to the Party settings. Turn it off to hide the popup. You can still join from the Social menu.
+
 ## Others see your OneClient badge with PolyPlus disabled
 
 The server counts an open launcher as a PolyPlus user. Seen on 1.8.9.

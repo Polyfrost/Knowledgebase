@@ -56,7 +56,7 @@ Press `?` in the editor to see every shortcut.
 
 Keyframe's **Edit** button only shows on the vanilla title screen, and the V1 menu does not show replay buttons yet. Use the **Replays** tab in the lobby.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
 
 ## "Save the kill" or "Save the combo" prompts show with Keyframe turned off
 
@@ -274,6 +274,12 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## The game crashed when an export ended while minimized
 
 Fixed in Keyframe 1.0.2. Update (OneClient: restart the launcher).
+
+## The game crashes when you export without a sound device (1.8.9)
+
+It happens when the PC has no speakers, headphones or other sound output.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## The loading screen stays after you close a replay (1.21.1 and newer)
 

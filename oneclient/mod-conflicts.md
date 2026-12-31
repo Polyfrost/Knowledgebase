@@ -38,6 +38,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | FramedBlocks Unofficial Fabric 12.0.0 with Continuity (1.21.11) | Crash with `IncompatibleClassChangeError` and `getAppearance` | It adds a NeoForge class to every block that clashes with Fabric API. Remove FramedBlocks Unofficial Fabric. |
 | Sogar PvP Aqua resource pack | Name tags above other players are hidden, a little visible when sneaking | The pack has an outdated text shader. Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | Natural Motion Blur with OBS game capture (Vulkan) | `VK_ERROR_DEVICE_LOST` crash mid-game while OBS is open | Remove Natural Motion Blur and use the bundled PolyBlur instead. |
+| Blur+ 6.4.0 (1.21.11 to 26.3) | Crash at startup or when a book opens, `Scanned 0 target(s)` in `MixinBookViewScreen` | A bug in Blur+ 6.4.0. The OneClient bundle uses a version without it. Restart the launcher. If you added Blur+ 6.4.0 yourself, delete that copy. |
+| The Interstice with Smooth Scrolling Refurbished 1.1.4 (1.21.1) | Crash when you open the world list | Both mods change the same scrollbar. A fix for Smooth Scrolling Refurbished is being made. Remove The Interstice until then. |
 | Throwing Disc | Cannot join servers | Remove Throwing Disc. |
 | Carpet PVP | Sword blocking pose or right-click animation looks wrong | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Spatial GUI | Crash on startup (`spatialGUI$pokeHand` in `HandRendererMixin`), or crash when a server transfers you | The startup crash is fixed in Spatial GUI 1.13.2-hotfix (26.3). Update Spatial GUI. If it still crashes, remove it. |

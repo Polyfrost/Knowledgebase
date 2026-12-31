@@ -40,6 +40,8 @@ Each ChatBlock list entry is a regex that must match the whole message, not just
 
 The Tooltip Scroll mod does this on purpose. Use its keybinds instead of the wheel.
 
+In the creative inventory, scrolling the item list also moves the tooltip, until it is off the screen. Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+
 ## Extra info in tooltips
 
 That is Jade. Turn Jade off in the mods list.

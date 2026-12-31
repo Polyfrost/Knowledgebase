@@ -66,3 +66,9 @@ Fixed in PolyHitbox 1.5.1. Update (OneClient: restart the launcher).
 ## Hitboxes stay hidden because of a bad config value
 
 Known bug. Fixed in the next PolyHitbox update. Restart the launcher once it is out.
+
+## Low FPS with many hitboxes on screen
+
+Drawing many hitboxes at once, such as in a full lobby, costs a lot of CPU time, mostly with **Draw Over Entity** on.
+
+Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
