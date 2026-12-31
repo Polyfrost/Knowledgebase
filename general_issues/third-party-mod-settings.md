@@ -30,7 +30,7 @@ Large dark see-through shapes in the empty sky at the height limit are a bug in 
 
 ## HyBedWars: bed colors are wrong on the Treenan map
 
-The bed list HyBedWars uses has no entry for this map yet. Known bug, being fixed. Once the map is added, restart the game. No mod update is needed.
+The bed list HyBedWars uses had no entry for this map. It was added on December 31, 2026. Restart the game to get it. No mod update is needed.
 
 ## ChatBlock does not block a message
 

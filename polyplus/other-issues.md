@@ -144,6 +144,12 @@ A world made with the default settings on the Create World screen can have struc
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it. Until then, type a world name before you create the world, which sets structures correctly.
 
+## The media card ignores EvergreenHUD's media sources
+
+If you set **Sources** on EvergreenHUD's Media Player to one app, such as Spotify, the media card in the lobby and pause menu still shows other apps, for example a paused browser video.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Main menu or lobby buttons cannot be clicked where the media card is
 
 EvergreenHUD's media buttons took the clicks while the media card was hidden behind the menu.

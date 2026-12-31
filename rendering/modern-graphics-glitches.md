@@ -206,6 +206,10 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Seen on 26.3 with Vulkan. Punchy draws the held item a second time. Report it to Punchy's developer.
 
+## Held items are cut off close to a wall with shaders (Iris)
+
+Seen on 1.21.11 at a high FOV. With shaders on, Iris draws your hand into the same depth as the world, so a wall right in front of you can cut into it. It does not happen with shaders off. This comes from how Iris works, not from Polydium or the shader pack.
+
 ## Screenshots are black (old Intel graphics, OpenGL)
 
 F2 screenshots are fully black. Seen on an Intel HD 2500 with 1.21.11 to 26.2.

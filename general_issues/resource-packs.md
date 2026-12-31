@@ -20,6 +20,8 @@ The BestSaturation pack replaces the trim textures. Disable it or move it below 
 
 The log stops after the resource reload. Seen with the Bliss SMP pack on an Intel UHD iGPU with an old driver. The pack ships large core shader overrides that the old driver compiles very slowly or hangs on.
 
+The game can also crash in the Intel driver (`igxelpicd64.dll` or `ig8icd64.dll`) when a server loads such a pack on 1.21.11 with OpenGL. A newer driver did not help in one case.
+
 ### Workaround
 
 Find the pack by adding packs back one at a time. For that pack, delete its core shader overlay folder (for example `coreshaders12111`) from the zip. Updating the Intel GPU driver may also help.

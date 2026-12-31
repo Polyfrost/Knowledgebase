@@ -55,7 +55,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 The small 2D heads in the PolyPlus menus show the default skin, or keep the old skin after you change it. The 3D model is right. Seen on 26.4.
 
 * **Default skin on 26.4:** fixed in PolyPlus 2.7.7 with PolyCompose 3.2.2. Update (OneClient: restart the launcher).
-* **Old skin after you change it:** known bug, being fixed. Open a support ticket with your latest.log.
+* **Old skin after you change it, also in the tab list:** fixed in PolyPlus 2.8.1. Update (OneClient: restart the launcher).
 * **Your own head shows the previous account after switching accounts:** fixed in OneConfig 1.13.0. Update (OneClient: restart the launcher).
 * **Default skin, or a skin the server gave you, stays after leaving a server:** fixed in PolyCompose 3.3.0. Update (OneClient: restart the launcher).
 

@@ -80,6 +80,12 @@ The GPU profiler is off by default. Add this to the instance's JVM arguments, re
 -Dpolydium.gpuProfiler=true
 ```
 
+## F3 shows GPU usage near 99% on Vulkan (1.21.11 and 26.1)
+
+The number is wrong. On Vulkan it is based on CPU time, so other tools can show a much lower GPU usage at the same moment.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Change the HUD FPS on 1.8.9 Polydium
 
 Polydium for 1.8.9 has no in-game settings screen yet.

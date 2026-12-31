@@ -192,6 +192,14 @@ Fixed in Polydium 1.4.41. The same kind of startup crash on 26.4.1 with Vulkan i
 
 Known bug, being fixed. Open a support ticket with your crash report.
 
+## Crash in the lobby with Skyboxify 3.6 or 3.6.1 (26.2 and 26.3)
+
+`NullPointerException` in Skyboxify's `renderSkyboxes` while a custom sky is active. The Skyboxify in OneClient's bundle on these versions is older and does not have this bug.
+
+### Solution
+
+Remove the Skyboxify jar you added and turn the bundled one back on. Its developer has a fix waiting.
+
 ## Crash with many particles and Iris 1.12.5 (26.4.1)
 
 `ArrayIndexOutOfBoundsException: Index 1235 out of bounds for length 1024` (the numbers vary) in `iris$storeParticleId` or `iris$restoreParticleId`.

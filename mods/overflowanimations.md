@@ -134,3 +134,13 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## Old clouds are invisible with Improved Transparency (26.3)
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## 2D dropped items do not face the camera
+
+In OverflowAnimations 5.1.15 this is a separate option. Turn on **Dropped Items Face the Camera** under Items and Combat. From the next update, 2D items always face the camera.
+
+## Dropped items in one spot flicker with stripes
+
+It happens when different flat items lie on the same spot and face the camera, for example at a Bed Wars generator.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

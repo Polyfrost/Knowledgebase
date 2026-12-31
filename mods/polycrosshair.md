@@ -78,3 +78,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 It happens with **Customize Attack Indicator** on, as soon as Crosshair Addons shows an icon below the crosshair, such as its elytra icon.
 
 Known bug. Fixed in the next PolyCrosshair update. Restart the launcher once it is out.
+
+## Crosshairs from the old Forge version are missing or stretched
+
+PolyCrosshair 2 does not load designs saved by the old 1.8.9 Forge version (1.0.x). Its **Export** button copied an image, and the new editor's Paste only takes text. A saved crosshair can also look stretched if you click it while **Grid Size** is not the one it was made on.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

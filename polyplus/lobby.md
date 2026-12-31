@@ -133,6 +133,12 @@ OverflowAnimations can give a wrong camera height for the first frame. The lobby
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Dark screen with a loading bar after leaving a server with a resource pack (1.21.1 and newer)
+
+Leaving the server unloads its pack, so the game reloads resources before the lobby shows.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## The lobby's Wave reveal does not play (26.2 and 26.3)
 
 The log says `the terrain shader never got the wave's time`. It happens with Sodium 0.9.4.
@@ -161,9 +167,7 @@ The lobby uses a short white fade (about 0.3 seconds) when moving to and from th
 
 ### Lobby music keeps playing when the game is minimized or alt-tabbed
 
-Muting is opt-in. Open the OneConfig menu, go to Lobby (OneClient), and turn on **Mute When Unfocused**. It stays on once set.
-
-From the next PolyPlus update, the music always fades out when you click into another window, and the setting is gone.
+Since PolyPlus 2.8.1 the music always fades out when you click into another window, and the **Mute When Unfocused** setting is gone. Update (OneClient: restart the launcher).
 
 ### Game closes instantly when pressing X
 

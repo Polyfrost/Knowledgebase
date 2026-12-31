@@ -83,3 +83,9 @@ Seen on PojavLauncher / MobileGlues with a Mali GPU on 26.2. The phone GPU lacks
 The game and audio keep running but the picture stops, often right after alt-tabbing. The Adreno Vulkan driver resets the GPU without reporting it, so the picture never comes back. A `swapchain out of date` line in the log is harmless.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+### Flashback's replay editor has no buttons or panels
+
+Seen on Snapdragon laptops with ARM Java. Flashback only ships its editor files for x64 PCs. Exporting a video needs such files too.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

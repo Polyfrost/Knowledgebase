@@ -115,6 +115,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | bauloo_styles | FPS spikes in a custom pack (12-26% of the render thread) | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | rimulib 1.3.4 with Zoomify | Zoom does nothing | A bug in rimulib that needs a rimulib update. Known incompatibility, being looked at. |
 | Bobby | Freeze of about 300 ms when the server teleports you or you change arena | Reduced in Polydium 1.4.44. Update (OneClient: restart the launcher). Still freezing? Open a support ticket with a spark profile. |
+| Bobby with Dynamic Multi World on | FPS drops every few seconds | While it merges saved worlds, Bobby writes its whole world list again and again. Known bug, being fixed. Open a support ticket with a spark profile. |
 | Bobby with BactroMod | 1-2 second freezes | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Bobby with Hold That Chunk | Lower FPS on big packs | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Bobby with C2ME | Crash when you leave a world or open a Keyframe replay, `CancellationException` in Bobby `Worlds$CopyJob` | Happens while Bobby's Dynamic Multi World is merging worlds. Known bug, being fixed. Open a support ticket with your latest.log. |

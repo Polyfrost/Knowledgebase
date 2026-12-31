@@ -24,6 +24,10 @@ This is intended. Pressing the OneConfig key while the menu is open opens the HU
 
 Turn on **Keybind Closes GUI** in OneConfig settings to make the key close the menu instead.
 
+## Go back from the HUD editor to the mods menu
+
+Press the OneConfig key again (Right Shift by default).
+
 ## Right Shift opens the OverflowAnimations page
 
 OverflowAnimations has its own **Open Mod Configuration** keybind, and it is set to Right Shift too. Open OneConfig > Keybinds, find Right Shift and clear or change the OverflowAnimations bind.

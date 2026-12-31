@@ -36,4 +36,4 @@ If it turned off a mod OneClient ships, such as wWaypoints, that is a known bug,
 
 It can happen when Hotwire has to leave a server to turn a mod on or off. Escape does nothing. PolyPlus replaces Hotwire's screen, so Hotwire can't close it. Restart the game to get out of it.
 
-Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
+Fixed in PolyPlus 2.8.1. Update (OneClient: restart the launcher).
