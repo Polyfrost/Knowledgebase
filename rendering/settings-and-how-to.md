@@ -8,7 +8,7 @@ Answers to common questions about Polydium, Argentum and the other rendering mod
 
 ## Switch between Vulkan and OpenGL
 
-Polydium has its own Vulkan renderer on 1.21.11 and newer.
+Polydium has its own Vulkan renderer on 1.8.9 and on 1.21.11 and newer.
 
 1. Open **Video Settings > General > Graphics API**.
 2. Pick **Vulkan** or **OpenGL**.
@@ -18,7 +18,7 @@ F3 shows which backend is in use.
 
 Notes:
 
-* Vulkan is only available on 1.21.11 and newer. On older versions, stay on OpenGL.
+* Vulkan is available on 1.8.9 and on 1.21.11 and newer. 1.21.1 only has OpenGL.
 * Polydium switches NVIDIA GPUs to Vulkan on its own. If Vulkan gives you problems, open a support ticket with your latest.log.
 * Do not install VulkanMod to get Vulkan. See [Crashes](modern-crashes.md#game-wont-launch-with-vulkanmod-installed).
 
@@ -35,8 +35,8 @@ Notes:
 
 ## Shader packs
 
-* **Iris** shader packs do not work on Vulkan yet. Switch the Graphics API to **OpenGL** to use them.
-* **Beryl** shaders need VulkanMod and cannot run on Polydium's Vulkan renderer. Use Iris shaders on OpenGL instead.
+* **Iris** shader packs work on Vulkan on 1.21.11 and newer, with Iris installed. On 1.21.11, 26.1 and 26.2 this needs Polydium 1.5.0. Update (OneClient: restart the launcher).
+* **Beryl** shaders need VulkanMod and cannot run on Polydium's Vulkan renderer. Use Iris shaders instead.
 * **Voxy** does not render on Polydium's Vulkan backend yet. Support is in progress. Switch the Graphics API to **OpenGL** while using Voxy.
 
 ## F3 shows "T0: Fallback" on NVIDIA (OpenGL)
