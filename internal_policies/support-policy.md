@@ -32,7 +32,7 @@ Turning a feature off for some hardware, or changing a default to avoid a broken
 
 ## Low FPS, stutter and freezes
 
-* For low FPS, stutter, freezes (the game or the whole PC), input lag and recording problems, ask in the first reply if it also happens on another client (Lunar, or vanilla). If only OneClient does it, it is our bug. Do not blame the disk, drivers, OBS or the PC before you know.
+* For low FPS, stutter, freezes (the game or the whole PC), input lag and recording problems, ask in the first reply if it also happens on another client (Lunar, or vanilla). If only OneClient does it, treat it as our bug, not their PC, unless a mod they added causes it. Do not blame the disk, drivers, OBS or the PC before you know.
 * "I switched to Lunar and it's fine" is not a fix. Keep the ticket open and find what we do differently.
 * Lower FPS than another client (Lunar, Badlion, Feather and others) is our bug. Ask for the FPS in both clients in the same spot, and a spark profile from each where the client can run spark. Badlion cannot run spark, so ask for an FPS screenshot instead.
 * Check the spark profile was taken in a world, not the main menu or the PolyPlus lobby. If it was, ask for a new one in a world.
