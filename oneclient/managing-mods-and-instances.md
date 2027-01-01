@@ -233,3 +233,13 @@ Known bug. Fixed in the next OneClient launcher update. Restart the launcher onc
 It happens with a lot of screenshots, such as 3000, because the launcher loads all of them at once.
 
 Known bug, being fixed. Open a support ticket with your launcher log.
+
+## The launcher freezes when you open the log list or the Litematica tab
+
+It happens in instances with very many logs or schematics, because the launcher loads the whole list at once.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Play two instances at the same time
+
+You can run two at once. Duplicate the instance, then set the copy to its own folder: instance settings > **Game Directory** > Dedicated.

@@ -83,6 +83,8 @@ Known bug. Fixed in the next PolyCrosshair update. Restart the launcher once it 
 
 PolyCrosshair 2 does not load designs saved by the old 1.8.9 Forge version (1.0.x). Its **Export** button copied an image, and the new editor's Paste only takes text. A saved crosshair can also look stretched if you click it while **Grid Size** is not the one it was made on.
 
+An update will import the old designs from your OneConfig folder, so keep that folder.
+
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Set a different scale for each crosshair

@@ -163,3 +163,7 @@ We know of no bans for it. When a shift-click would hit a locked slot, Favorita 
 ## Shine: fog and mist do not show
 
 Shine's fog and mist are particles. With Minecraft's **Particles** video setting on Minimal, none of them show, and on Decreased only some do. Set it to All.
+
+## Clicking a chat message such as [ACCEPT] does nothing
+
+A mod that rewrites chat, for example to shorten ranks or channel names, can turn the message into plain text and remove its click action. Check the mods you added yourself. If you make the mod, edit each part of the message and keep its style instead of building a new message from `getFormattedText()`.

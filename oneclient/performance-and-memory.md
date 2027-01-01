@@ -80,6 +80,10 @@ Spark comes with OneClient. Do not add a second spark jar. If `/sparkc` says `No
 
 If the link does not load, stop with `/sparkc profiler stop --save-to-file` and send the `.sparkprofile` file from `config/spark`. See also [Spark logs](../diagnosing_issues/spark.md).
 
+### The profile fails with `Timestamp delta cannot be represented as uint32`
+
+A bug in spark on 1.8.9 and on 26.1 and newer. Every profile fails for up to an hour after it happens. Restart the game and make the profile again.
+
 ## Slow start on weak CPUs (1.21.1 and 1.21.11)
 
 StackDeobfuscator, which makes crash reports readable, builds its name cache while mods load. On a 2-core CPU this can add about 20 seconds to startup.
@@ -119,5 +123,17 @@ Known bug. Fixed in the next update of each of these mods. Restart the launcher 
 ## More RAM use than expected in singleplayer (26.3 and newer)
 
 Polydium keeps memory for world generation after new chunks stop generating, also after you leave the world. This is only part of the higher RAM use on 26.4.1.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## An instance still uses an old default amount of memory
+
+Older launcher versions copied the default memory into each instance. If the default was lowered later, those instances keep the old number, which can be too much for a PC with little RAM. Press reset on the instance's Memory setting to use the launcher's own value.
+
+A note in the launcher that points this out is being added.
+
+## The game lags in a language other than English
+
+Seen with Turkish on a 2-core CPU. SmartSearch has to prepare the translated settings text for its search, which likely keeps one CPU core busy for a long time.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

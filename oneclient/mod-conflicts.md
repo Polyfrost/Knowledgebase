@@ -45,6 +45,12 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Vivecraft with Iris on Vulkan (1.21.11 and 26.1) | Crash at startup that names `LevelRendererAccessor` | A Polydium bug. Known bug, being fixed. Open a support ticket with your latest.log. |
 | Voxy 0.2.16-beta (1.21.11) | The game does not start and says Voxy needs an older Sodium | OneClient ships Sodium 0.8.15, and this Voxy version only accepts up to 0.8.12. Known bug, being fixed. Remove Voxy until then. |
 | Throwing Disc | Cannot join servers | Remove Throwing Disc. |
+| Hybrid Birds 1.3.4 (1.21.11) | Crash with `Unable to find model file hybrid_birds:entity/seagull/baby_seagull` | The mod has no model for baby seagulls, so the game crashes when one is on screen. Remove Hybrid Birds until it is fixed. |
+| BuildPrint 0.6.0 (1.21.1 and newer) | PolyPlus features that servers control do not work | Both mods use the same server channel. Known bug, being fixed. Open a support ticket with your latest.log. |
+| Mercurizer | Its startup benchmark and integrated graphics warning never show | They only start from Minecraft's own title screen, which PolyPlus replaces. Known bug, being fixed. Open a support ticket with your latest.log. |
+| Respackopts with Pack Folders (older than 26.3) | Clicking Resource Packs does nothing | Known bug, being fixed. Open a support ticket with your latest.log. |
+| More Culling | Breaks other mods | You do not need it. It gives no extra FPS with OneClient. Remove it. |
+| MWE 4.11 (Forge, 1.8.9) | Crash when joining a world, `NoSuchMethodError` for `getPrefixes` | Known bug, being fixed in ForgeCompat. Open a support ticket with your latest.log. |
 | Carpet PVP | Sword blocking pose or right-click animation looks wrong | Known incompatibility, being looked at. Open a support ticket with your latest.log. |
 | Spatial GUI | Crash on startup (`spatialGUI$pokeHand` in `HandRendererMixin`), or crash when a server transfers you | The startup crash is fixed in Spatial GUI 1.13.2-hotfix (26.3). Update Spatial GUI. If it still crashes, remove it. |
 | totem_highlight 1.0.0 | `InvalidMixinException` (`HandledScreenMixin`) | Remove totem_highlight. |

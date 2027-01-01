@@ -228,6 +228,18 @@ Fixed in Polydium 1.4.47. Update (OneClient: restart the launcher). If you added
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Random crash with shaders (AMD, Windows, OpenGL)
+
+`EXCEPTION_ACCESS_VIOLATION` with Iris's `applyState` in the crash log. AMD's driver reads past the end of a list that Iris gives it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Crash while spectating a player in a Flashback replay (26.4)
+
+`IllegalStateException: Expected an AvatarRenderState for the local player`. Entity Culling hides the player you are watching, and Flashback does not expect that.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Crash at startup with AsyncParticles and Iris (Vulkan, 1.21.11 and 26.1)
 
 A critical mixin injection failure in AsyncParticles' `compat.iris.MixinParticlesRenderState`. Polydium turns off Iris's mixins on Vulkan on these versions, and AsyncParticles hooks into one of them.

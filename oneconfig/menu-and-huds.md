@@ -270,6 +270,22 @@ The outlines of Minecraft's own HUD parts blink, because Gnetum draws those part
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## The back button goes to a page from the last time the menu was open
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Some options stay hidden until you restart
+
+For example, the PolyPlus watermark's position and scale do not show after you turn the watermark on in the first-time setup. Restart the game to see them.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## A HUD moves after you switch fullscreen on or off
+
+Seen with text HUDs such as EvergreenHUD's CPS HUD.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Font weights such as Thin or Black change nothing
 
 The Minecraft font only has one weight. Pick a font with more weights, such as Poppins. The next OneConfig update grays out weights the font does not have.

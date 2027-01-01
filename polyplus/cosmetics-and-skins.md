@@ -85,6 +85,12 @@ Simple Nick Hider's "hide skin" option shows the default skin.
 
 Turn off "hide skin" in Simple Nick Hider.
 
+## Your avatar in the main menu is black and pink with Stream Hider (1.21.11 and newer)
+
+It happens when Stream Hider shows the default skin instead of yours.
+
+Known bug. Fixed in the next PolyPlus update. Restart the launcher once it is out.
+
 ## Unequipping a glove pair only removes one glove
 
 Fixed in PolyPlus 2.7.7. Update (OneClient: restart the launcher).

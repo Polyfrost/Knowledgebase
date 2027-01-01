@@ -151,6 +151,12 @@ The log says `the terrain shader never got the wave's time`. It happens with Sod
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Name tags in the lobby lag behind the player
+
+The name tag moves 20 times a second, while the player moves smoothly.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Intended behaviour
 
 These are not bugs.

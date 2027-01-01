@@ -216,6 +216,10 @@ Seen on 26.3 with Vulkan. Punchy draws the held item a second time. Report it to
 
 Seen on 1.21.11 at a high FOV. With shaders on, Iris draws your hand into the same depth as the world, so a wall right in front of you can cut into it. It does not happen with shaders off. This comes from how Iris works, not from Polydium or the shader pack.
 
+## White box in front of the camera with Skyblocker and shaders (Vulkan, 26.3)
+
+Skyblocker draws its highlight boxes in a way that shader packs break on Vulkan. Skyblocker 6.12.0 still has this bug. A fix for Skyblocker is waiting for review.
+
 ## Screenshots are black (old Intel graphics, OpenGL)
 
 F2 screenshots are fully black. Seen on an Intel HD 2500 with 1.21.11 to 26.2.
