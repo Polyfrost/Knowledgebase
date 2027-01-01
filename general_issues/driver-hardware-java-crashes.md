@@ -106,3 +106,9 @@ Do a clean reinstall of the NVIDIA driver from NVIDIA's site.
 ## Random crashes after adding or changing RAM
 
 Bad RAM crashes the game in different places, such as `jvm.dll`, and often not in the same spot twice. Test it with MemTest86. If it finds errors, test one stick at a time and stop using the bad one.
+
+## Crash at startup: `GLFW error before init`
+
+Seen on 1.21.11. A mod asked for a key name before the game window was ready. OneConfig can do this when PolyPlus moves an old keybind, and other mods can cause it too.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

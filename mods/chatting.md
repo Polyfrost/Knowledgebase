@@ -74,7 +74,7 @@ Known bug. Fixed in the next Chatting update. Restart the launcher once it is ou
 
 It happens when the vanilla **Chat Text Size** is at 0% (OFF). Chatting then saves a position that OneConfig cannot read.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next Chatting update. Restart the launcher once it is out.
 
 ## Enter on an empty chat box sends `/pc` (1.21.1 and newer)
 

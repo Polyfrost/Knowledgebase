@@ -258,3 +258,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Vanilla 1.8.9 does this too. The light pixels next to the cracks fade on the sides of a block.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## A thin ledge between a player's legs and body (1.8.9)
+
+Vanilla 1.8.9 draws standing legs slightly behind the body. Newer versions do not.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

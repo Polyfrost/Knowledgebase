@@ -67,6 +67,13 @@ Update (OneClient: restart the launcher). Outside OneClient, ForgeCompat now als
 * **Some mod settings go back to default every time you start the game.** This happened to config files saved as UTF-16.
 * **Replays break with Forge mods that hook into the server connection.**
 
+## ForgeCompat: crash with InstantCapes or MCLabs (1.8.9)
+
+* **InstantCapes:** the crash names `getSkinMap`.
+* **MCLabs:** the game crashes at startup because a mixin target such as `func_175068_a` is not found.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## ForgeCompat: Gui Scale Mod does nothing (1.8.9)
 
 `/guiscale` is an unknown command. ForgeCompat did not load the main part of mods that are built only as a coremod.
@@ -289,9 +296,27 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## wWaypoints: "Disabled on this server: non-vanilla sneak features"
 
-Updating from an older wWaypoints can turn its Extras on by itself. The popup then shows on servers that do not allow them.
+Updating from an older wWaypoints could turn its Extras on by itself. The popup then shows on servers that do not allow them.
 
-Known bug. Fixed in the next wWaypoints update. Restart the launcher once it is out.
+wWaypoints 0.9.3 turns Extras off again if you never set it up. Update (OneClient: restart the launcher). You can turn it back on in its settings.
+
+## wWaypoints: "Lost connection to backend" popups
+
+The popups can come back again and again.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## wWaypoints: fixed in 0.9.3
+
+Update (OneClient: restart the launcher).
+
+* **The last world stays in memory after you leave it.**
+* **The game freezes when a large group of block waypoints first appears.**
+* **Death waypoints disappear before you get back to them.**
+* **Worlds or dimensions with similar names share the same waypoints.**
+* **Changes to a Shared Folder or Party Folder are lost.**
+* **Decimal numbers in chat turn into clickable coordinates.**
+* **Its settings close at once when wWaypoints is turned off in OneClient.**
 
 ## ChatTweaks: Shift+Enter and timestamp fixes
 

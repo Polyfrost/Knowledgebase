@@ -152,6 +152,10 @@ Fixed in OneConfig 1.13.0. Update (OneClient: restart the launcher).
 
 Open the HUD editor, right-click the HUD and choose **Reset position**.
 
+## Keep a HUD the same size when its text changes
+
+Open the HUD editor, click the HUD and turn on **Static size** under Size.
+
 ## HUDs too big or hotbar off screen with a fractional GUI scale
 
 With a fractional GUI scale such as 3.5, for example from Precise GUI Scale or GUI Slider, HUDs draw too big. The hotbar and hearts can go off screen. Whole numbers are fine.

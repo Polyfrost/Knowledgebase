@@ -36,7 +36,7 @@ If the server or proxy skips one tab completion reply, every later completion is
 
 Close and reopen chat to get completions back.
 
-Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## SkyHanni 9.9.0 or newer does not start on 26.x
 

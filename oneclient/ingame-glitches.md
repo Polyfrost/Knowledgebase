@@ -61,3 +61,7 @@ The rocket stops boosting for about a second, then picks up again. Fine in singl
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## The block highlight's fill disappears while you mine (1.8.9)
+
+Custom Block Highlight drew its fill after the cracks. Fixed in Custom Block Highlight 2.98. Update (OneClient: restart the launcher).

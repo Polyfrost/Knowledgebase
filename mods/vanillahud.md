@@ -208,13 +208,13 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 It affects the held item name, action bar, title and subtitle.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.
 
 ## Hotwire turns VanillaHUD off with clientcommands installed
 
 The log shows a `NullPointerException` in `SimpleWaypointsImpl` while VanillaHUD draws its HUD preview outside a world.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.
 
 ## The held item name jumps sideways for a moment when you switch items
 

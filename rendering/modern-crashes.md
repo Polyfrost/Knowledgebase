@@ -93,6 +93,12 @@ Seen when the OneClient pack was run in the Modrinth App. That copy had very old
 
 Play through the OneClient launcher so the mods stay up to date.
 
+## Crash: "GPU timeout attempting to acquire next frame" (Vulkan, 1.21.11 to 26.3)
+
+The graphics driver did not give the game a new frame for 5 seconds. Seen on Linux with an AMD card while the game was closing.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Crash after taking two screenshots quickly (Essential, Vulkan)
 
 `IllegalStateException: Cannot acquire a surface while it is already acquired` at `GpuSurface.acquireNextTexture`, or `The screen image acquired early was not used by its frame`
@@ -120,6 +126,12 @@ Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). If you turned
 Melinoe's NanoVG renderer makes OpenGL calls while Polydium runs on Vulkan.
 
 Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
+
+## Crash with Odin 0.2.1 (Vulkan, 1.21.11)
+
+The game closes at `pc=0x0`, on the title screen or when you open Odin's settings. Odin draws them with NanoVG, which needs OpenGL.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Game won't launch with VulkanMod installed
 

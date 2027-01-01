@@ -159,3 +159,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## Can I get banned for Favorita?
 
 We know of no bans for it. When a shift-click would hit a locked slot, Favorita replaces it with several normal clicks in the same tick, which a strict server could notice. The server's own rules decide what is allowed.
+
+## Shine: fog and mist do not show
+
+Shine's fog and mist are particles. With Minecraft's **Particles** video setting on Minimal, none of them show, and on Decreased only some do. Set it to All.

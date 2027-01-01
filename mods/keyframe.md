@@ -319,6 +319,12 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Since Keyframe 1.1.0, a file that cannot be read is moved next to the original with `.damaged` at the end of its name, instead of being overwritten. The editor shows where it is. Keep the file and open a support ticket if you need what was in it.
 
+## A replay keeps loading forever
+
+If the start of a recording cannot be read, the preview never loads. The replay also stays active when you join a world after that, and can move you around. Restart the game to get out of it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Resize the editor panels or watch the preview fullscreen
 
 Both are being added.
