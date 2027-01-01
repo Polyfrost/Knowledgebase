@@ -40,11 +40,11 @@ Fixed in VanillaHUD 3.5.24. Update (OneClient: restart the launcher).
 
 ## Tab list goes off the top of the screen (1.8.9)
 
-The tab list grows upwards from where you placed it, so a long list can push its header off the screen. In the HUD editor it shows as one small line, `Tab List (hold Tab)`, so it is easy to miss.
+The tab list grows upwards from where you placed it, so a long list can push its header off the screen.
 
 ### Solution
 
-Known bug, being fixed. Until then, open the HUD editor, hold Tab to see the full list, and drag it lower. In the next VanillaHUD update the editor always shows the list with up to 5 players.
+Since VanillaHUD 3.5.28 the HUD editor always shows the list with up to 5 players, so it is easy to find. Open the HUD editor and drag the list lower.
 
 ## Names cut off in the tab list when the HUD is scaled down
 
@@ -133,32 +133,32 @@ Since VanillaHUD 3.5.27, **Text > Size** only scales the stack counts. Use **Sca
 
 Hiding a HUD such as the status effects also hid what other mods draw with it.
 
-Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.
+Fixed in VanillaHUD 3.5.28. Update (OneClient: restart the launcher).
 
 ## Scoreboard and held item name positions (1.8.9)
 
-* **A scoreboard anchored to Middle Right drifts up when its height changes.**
-* **The held item name moves after every restart, even when locked.**
+* **A scoreboard you placed in the middle of its side moves back up.**
+* **The held item name moves up or down by itself, for example after a restart, even when locked.**
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out. If the item name was already saved in the wrong place, move it once more after that update.
 
 ## Tab list background is one pixel short on the right
 
 It happens when the rows are an odd number of pixels wide.
 
-Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.
+Fixed in VanillaHUD 3.5.28. Update (OneClient: restart the launcher).
 
 ## Item counts in the hotbar are missing
 
 The stack numbers are gone, but durability bars still show. This happens when the hotbar's text shadow is off. Seen on 1.21.11 and 26.3 with VanillaHUD 3.5.27. The numbers can come back after F3+T and then go away again.
 
-Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.
+Fixed in VanillaHUD 3.5.28. Update (OneClient: restart the launcher).
 
 ## Tab list looks wrong for a moment when it opens (1.8.9)
 
 The first frames can show a box without names, or names that stick out on the left.
 
-Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.
+Fixed in VanillaHUD 3.5.28. Update (OneClient: restart the launcher).
 
 ## Dark band and squashed HUD on Hypixel Ravengard
 
@@ -170,17 +170,17 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 When the number of heart rows changes, VanillaHUD can save a wrong position for the Health HUD.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it. The fix does not repair a position that was already saved wrong, so reset Health once in the HUD editor after that update.
+Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out. The fix does not repair a position that was already saved wrong, so reset Health once in the HUD editor after that update.
 
 ## Tab list names are cut off when the ping is hidden
 
 The name still leaves room for the ping bars that are not there.
 
-Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.
+Fixed in VanillaHUD 3.5.28. Update (OneClient: restart the launcher).
 
-## Fixed in the next VanillaHUD update
+## Fixed in VanillaHUD 3.5.28
 
-Restart the launcher once it is out.
+Update (OneClient: restart the launcher).
 
 * **Hearts, armor, hunger and other bars leave the screen when the hotbar is docked to the top, left or right.** They go back to their usual place at the bottom.
 * **The Side option of the experience and status bars puts them in the wrong place.**
@@ -208,16 +208,16 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 It affects the held item name, action bar, title and subtitle.
 
-Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.
+Fixed in VanillaHUD 3.5.28. Update (OneClient: restart the launcher).
 
 ## Hotwire turns VanillaHUD off with clientcommands installed
 
 The log shows a `NullPointerException` in `SimpleWaypointsImpl` while VanillaHUD draws its HUD preview outside a world.
 
-Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.
+Fixed in VanillaHUD 3.5.28. Update (OneClient: restart the launcher).
 
 ## The held item name jumps sideways for a moment when you switch items
 
 The old name shows for one frame at the new name's position. The action bar and scoreboard can do this too.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next VanillaHUD update. Restart the launcher once it is out.

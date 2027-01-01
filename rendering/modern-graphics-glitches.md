@@ -229,3 +229,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## Parts of the world are missing in and around portals (Immersive Portals with Sodium)
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Blocks turn flat light blue or white after you dig (OpenGL, 1.21.11)
+
+Whole blocks lose their texture, and F3+A only helps for a short time. This is most likely a bug in Sodium 0.8.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

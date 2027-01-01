@@ -144,3 +144,9 @@ In OverflowAnimations 5.1.15 this is a separate option. Turn on **Dropped Items 
 It happens when different flat items lie on the same spot and face the camera, for example at a Bed Wars generator.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Thick fog in dark caves at normal heights (1.21.11 and newer)
+
+You only see a few blocks far above the bottom of the world in survival, but creative is clear. It happens when **[1.7] Void Fog and Particles** is set to Both or Fog Only, because the fog is still measured from Y 0.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

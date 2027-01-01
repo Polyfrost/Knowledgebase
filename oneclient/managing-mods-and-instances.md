@@ -210,7 +210,7 @@ It was added from the Mods tab, so the launcher stored it as a mod. From the nex
 
 ## Import a world from a zip
 
-The launcher cannot do this yet. The next launcher update adds **Import World** to the Worlds page. Until then, unzip the world into the instance's `saves` folder.
+The launcher cannot do this yet. The next launcher update adds **Import World** to the Worlds page. Until then, unzip the world into the instance's `saves` folder. The folder button on the Worlds page opens it. The folder button at the top of the instance can open a different folder.
 
 ## A mod I turned off still loads in game
 

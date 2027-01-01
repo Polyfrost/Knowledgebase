@@ -152,3 +152,7 @@ If 1.8.9 and a modern version share the same `.minecraft` folder, launching 1.8.
 With a hotbar or offhand key bound to Tab, an arrow key, Enter or Space, pressing it over an item swaps the helmet or first slot instead.
 
 Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
+
+## Turn off randomly rotated blocks (1.8.9)
+
+Cera's **Natural Textures** turns blocks such as end stone in different directions, and it is on by default. To make every block face the same way, go to Video Settings > World and turn off **Natural Textures**.

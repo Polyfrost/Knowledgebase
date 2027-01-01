@@ -28,6 +28,10 @@ HyBedWars **Height Overlay** (on by default) darkens blocks at the map's height 
 
 Large dark see-through shapes in the empty sky at the height limit are a bug in the same overlay. Known bug, being fixed.
 
+## HyBedWars: the height overlay does not show on 4v4 maps
+
+The height list HyBedWars and Hytils use has no entry for Cryptic, Frost, Gardens, Lions Temple, Picnic and Ruins. They are being added. No mod update is needed: once they are in, restart the game to get them.
+
 ## HyBedWars: bed colors are wrong on Treenan or Gingerbread Town
 
 The bed list HyBedWars uses had no entry for these maps. They were added on December 31, 2026. Restart the game to get them. No mod update is needed.

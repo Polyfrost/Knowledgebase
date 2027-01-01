@@ -45,6 +45,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Vivecraft with Iris on Vulkan (1.21.11 and 26.1) | Crash at startup that names `LevelRendererAccessor` | A Polydium bug. Known bug, being fixed. Open a support ticket with your latest.log. |
 | Voxy 0.2.16-beta (1.21.11) | The game does not start and says Voxy needs an older Sodium | OneClient ships Sodium 0.8.15, and this Voxy version only accepts up to 0.8.12. Known bug, being fixed. Remove Voxy until then. |
 | Throwing Disc | Cannot join servers | Remove Throwing Disc. |
+| Text Customiser with Polydium or Tekst 1.0.0 (1.21.1) | Text and text shadows have the wrong colors | Known bug, being fixed. Open a support ticket with your latest.log. |
+| Essential (Forge mods on 1.8.9) | The game does not start when Essential cannot download itself | Check your internet connection and start the game again. Known bug, being fixed in ForgeCompat. Open a support ticket with your latest.log. |
 | Hybrid Birds 1.3.4 (1.21.11) | Crash with `Unable to find model file hybrid_birds:entity/seagull/baby_seagull` | The mod has no model for baby seagulls, so the game crashes when one is on screen. Remove Hybrid Birds until it is fixed. |
 | BuildPrint 0.6.0 (1.21.1 and newer) | PolyPlus features that servers control do not work | Both mods use the same server channel. Known bug, being fixed. Open a support ticket with your latest.log. |
 | Mercurizer | Its startup benchmark and integrated graphics warning never show | They only start from Minecraft's own title screen, which PolyPlus replaces. Known bug, being fixed. Open a support ticket with your latest.log. |
@@ -113,6 +115,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Cart Optimizer | `ConcurrentModificationException` in `ExplosionOptimizer.processPendingExplosions` | Remove Cart Optimizer. |
 | Unstable Kingdoms 1.0.53 with C2ME | Crash at startup (`Bootstrap`), `BlendedNoiseMixin` `@WrapOperation` cannot inject | Remove Unstable Kingdoms until it updates. |
 | Shine 3.1 (Polydium) | The sky is drawn over the terrain | Known bug, being fixed. Open a support ticket with your latest.log. |
+| Shine 3.1 on Vulkan (1.21.11) | Crash when joining a world, `NoSuchMethodException` for `shouldUploadSodiumUniformsForRegion` | Known bug, being fixed. Open a support ticket with your latest.log. |
 | Shine 2.0.0 on Vulkan (1.21.11) | Its effects, such as Colored Light, do not show | Shine draws them with OpenGL calls, which do nothing on Vulkan. Known bug, being fixed. Open a support ticket with your latest.log. |
 | Voxy with Polydium (Indirect Terrain Draws) | Holes in the terrain near you, sky shows through the ground (Linux, Mesa drivers) | Voxy leaves a GPU buffer active that Mesa then uses for Polydium's terrain. Known bug, being fixed. Open a support ticket with your latest.log. |
 | Vitrail 0.13.0-beta | `MixinShaderChunkRenderer` fails to apply on Sodium 0.9.4 | Built for another Sodium. Remove Vitrail until it updates. |
@@ -172,6 +175,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Better Night Vision 1.0.4 (1.21.1, 1.21.11) | Crash when the camera has night vision and you do not, for example in a replay | Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher). |
 | HyInfo 3.4.0 (1.8.9) | Tab list names, stats and heads do not line up | Fixed: OneClient went back to HyInfo 3.3.2. Restart the launcher. |
 | Nvidium | Low FPS | Remove Nvidium and use Polydium's Vulkan renderer instead. |
+| Nvidium on OpenGL (26.3) | `ClassCastException` with `ReopenedMainPass`, CrashPatch may blame Flashback | Remove Nvidium and use Polydium's Vulkan renderer instead. |
 | gla (macOS older than 15.4) | 1.8.9 menus and GUI are invisible | Update macOS to 15.4 or newer. On older macOS: Known bug, being fixed. Open a support ticket with your latest.log. |
 | BestSaturation resource pack | Armor trims look grey on 26.x | Disable the pack. It replaces the trim textures. |
 | Ixeris | Flashback replay camera will not rotate or moves in the pause menu | Fixed in Ixeris 4.7.1. Update (OneClient: restart the launcher). |

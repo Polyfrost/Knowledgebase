@@ -267,6 +267,8 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 A fast drag jumps straight to the cursor instead of playing up to it. Dragging backward only shows about 4 pictures per second. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+One drag also stops at the end of a clip. Let go and drag again to go on in the next clip. This is being fixed too.
+
 When you drag forward, the preview could also stay on one picture until you slow down or let go. That part is fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher).
 
 ## An expired "Save the kill?" popup still shows

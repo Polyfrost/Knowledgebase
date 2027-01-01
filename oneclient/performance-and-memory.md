@@ -90,7 +90,9 @@ StackDeobfuscator, which makes crash reports readable, builds its name cache whi
 
 Known bug, being fixed. Open a support ticket with your latest.log.
 
-SmartSearch also loads its search model during startup, which can add a minute or more on a slow PC. Known bug. Fixed in the next SmartSearch update. Restart the launcher once it is out.
+SmartSearch also loads its search model during startup, which can add a minute or more on a slow PC. SmartSearch 1.2.3 opens its search index in the background, so the start is shorter. Update (OneClient: restart the launcher). It still loads the model at every start.
+
+OneConfig also rebuilds its settings search many times while the game starts, which keeps a slow CPU busy for a minute or two. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Regular lag spikes when Mojang's servers are slow or blocked
 

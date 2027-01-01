@@ -24,7 +24,7 @@ On MacBooks with a camera notch, Cubes Without Borders "Borderless" places the w
 
 The log repeats `GL_INVALID_OPERATION in a GL call`. Skyblocker 6.11.0 has a Mac workaround that stops buffers from updating.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Fixed in Skyblocker 6.12.0. Update (OneClient: restart the launcher).
 
 ## Voxy freezes the game when joining a world (Apple Silicon)
 

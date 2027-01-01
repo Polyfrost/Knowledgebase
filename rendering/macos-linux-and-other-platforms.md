@@ -89,3 +89,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Seen on Snapdragon laptops with ARM Java. Flashback only ships its editor files for x64 PCs. Exporting a video needs such files too.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+### "Poly+ multiplayer isn't supported on your processor"
+
+Snapdragon PCs run the game on ARM Java, and PolyPlus has no multiplayer library for it yet. Party voice does not work either.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

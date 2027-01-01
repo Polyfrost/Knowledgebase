@@ -99,3 +99,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## `Polydium's Sodium optimizations are off` in the log (1.21.11)
 
 Polydium's Sodium optimizations need Sodium 0.8.14 or 0.8.15 on 1.21.11. Voxy 0.2.16-beta only works with Sodium 0.8.12, so packs with that Voxy version lose them. Support for 0.8.12 is being worked on.
+
+## Low FPS near many mobs with Fresh Animations (1.21.1)
+
+Entity Model Features 3.3.17 cannot use its fast drawing path with Sodium 0.8.14 and 0.8.15. The log says `Custom model support for Sodium vertex writing unavailable`.
+
+Known bug. Fixed in the next Entity Model Features update. Restart the launcher once it is out.

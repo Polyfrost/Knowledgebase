@@ -114,6 +114,12 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Scrolling got faster in PolyCompose 3.2.1. Update (OneClient: restart the launcher). Still laggy, mostly on integrated GPUs? Known bug, being worked on. Open a support ticket with your latest.log and a spark profile taken while scrolling.
 
+## Lower FPS while the mods menu is open
+
+OneConfig and VanillaHUD redraw all HUDs from scratch every frame while the menu is open.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## A mod does not show up in Mod Menu
 
 The mod has no config screen, so there is nothing to list. This is not a bug. A mod only shows a config entry in Mod Menu if it ships a config screen.

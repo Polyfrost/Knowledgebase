@@ -59,3 +59,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 High DPI draws many more pixels, and the Vulkan renderer also copied every frame once more than needed.
 
 Polydium 1.6.1 for 1.8.9 skips most of that copying when VSync is off, so High DPI costs less FPS. Update (OneClient: restart the launcher).
+
+## The game freezes the first time you press Tab in a full lobby (1.8.9)
+
+Minecraft 1.8.9 reads every saved player skin from disk at once to draw the heads in the tab list.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
