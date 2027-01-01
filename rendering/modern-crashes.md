@@ -222,6 +222,12 @@ It happens when many particles are on screen, for example in a Hypixel lobby or 
 
 Fixed in Polydium 1.4.47. Update (OneClient: restart the launcher). If you added a test jar for this, delete it and turn the bundled Polydium back on in the Mods tab.
 
+## Crash at startup with Iris on old Intel drivers (Vulkan, 26.3 and newer)
+
+`NullPointerException` in Iris's `VulkanSynchronization.sync`. Iris uses a Vulkan feature (`VK_KHR_synchronization2`) that these drivers do not have.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Crash at startup with AsyncParticles and Iris (Vulkan, 1.21.11 and 26.1)
 
 A critical mixin injection failure in AsyncParticles' `compat.iris.MixinParticlesRenderState`. Polydium turns off Iris's mixins on Vulkan on these versions, and AsyncParticles hooks into one of them.

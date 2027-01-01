@@ -76,7 +76,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## HUD editor shortcuts use the wrong key on AZERTY
 
-Undo and the other HUD editor shortcuts follow the QWERTY key position, not the letter on your keyboard. Known bug, being fixed.
+Undo and the other HUD editor shortcuts follow the QWERTY key position, not the letter on your keyboard. Up to 26.2, Ctrl shortcuts in text fields do the same, so Ctrl + A does nothing on AZERTY. Known bug, being fixed.
 
 ## The same HUD layout shows on 1.8.9 and 26.x
 
@@ -255,6 +255,18 @@ Known bug. Fixed in the next OneConfig update. Restart the launcher once it is o
 ## Bold shows as off for a group of HUDs, but some are bold
 
 The button in the group's settings only shows as on when every HUD in the group has it on. Select one HUD to see its own setting.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## A HUD's Shadow setting changes nothing
+
+The HUD's shadow color is saved as fully transparent, so no shadow shows with any option. Pick a shadow color you can see.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Outlines flicker in the HUD editor with Gnetum
+
+The outlines of Minecraft's own HUD parts blink, because Gnetum draws those parts in different frames.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 

@@ -69,13 +69,13 @@ The third-party RenderScale mod resizes the render targets. That breaks the lobb
 
 Known incompatibility, being looked at. Open a support ticket with your `latest.log` (and a spark profile for stutter) so we can track it.
 
-## Main menu breaks with Controlify
+## Controller does not work in the OneClient menus (Controlify)
 
-The PolyPlus menu does not fully support controller input.
+On 26.1 to 26.4, a controller works in Minecraft's own menus but not in OneClient's menus. OneClient ships Controlify 4, and PolyCompose 3.3.0 only supports Controlify 3.
 
 ### Solution
 
-Known incompatibility, being looked at. Open a support ticket with your `latest.log` so we can track it.
+Known bug. Fixed in the next PolyCompose update. Restart the launcher once it is out.
 
 ## Lobby softlocks after pressing Back on the multiplayer page (Essential)
 

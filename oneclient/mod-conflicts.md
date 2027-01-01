@@ -67,6 +67,8 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Kind's Crystal Optimizer 1.6.3 | Crash at "Initializing game" on 26.x, `NoClassDefFoundError` for `class_8710` | Remove it. It is listed for 26.x but only works on 1.21.x. |
 | Spreak Indicator 0.2.2 | Crash on 26.2, missing `@Shadow getCameraPlayer` in `GuiMixin` | Remove it. Not updated for 26.2. |
 | Custom Shield Break Sound 1.0.1 (1.21.11) | `NoClassDefFoundError: main/walksy/lib/core/gui/impl/BaseScreen` | Remove Custom Shield Break Sound. |
+| Custom Shield Break Sound 1.1.1 (26.2) | The game does not start, the log says it needs WalksyLib below 2.0.0 | Remove it until it supports WalksyLib 2. The bundled Shield Statuses and Shield Fixes need WalksyLib 2. |
+| Crosshair Addons older than 2.2.0 (26.2) | The game does not start, WalksyLib 2 is not compatible with it | Update Crosshair Addons to 2.2.0 or newer. |
 | VanillaEnchantmentPlus (or another mod needing Forge Config API Port) | `NoClassDefFoundError: net/neoforged/fml/config/IConfigSpec` | Install Forge Config API Port, or remove the mod. |
 | Item Placer 2 (`ipla`) and akilib | `NoSuchFieldError: REPLACE_ATOMIC` in Forge Config API Port | Remove both. They ship an old copy of night-config. |
 | ExploitPreventer 1.2.1 | `InvalidInjectionException` in `KeyMappingRegistryImplMixin` (26.3) | Update to 1.2.2 or newer, or remove it. |

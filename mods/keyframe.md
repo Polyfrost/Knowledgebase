@@ -90,6 +90,12 @@ Closing a replay at a point where no player is loaded, such as its main menu par
 
 Fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher).
 
+## A map's own resource pack is missing in the replay (1.21.1 and newer)
+
+A singleplayer map that comes with its own resource pack plays back with the normal textures and models. Recordings made before the fix will stay without the pack.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## The picture is cropped while exporting (1.8.9)
 
 While exporting on 1.8.9, the preview is drawn at the export size, so it looks zoomed in and cut off in a smaller window. The exported video is normal.
@@ -116,6 +122,12 @@ Happens since OneConfig 1.13.0.
 * **In the preview, the hotbar, hearts and food sit too high and too far left:** fixed in Keyframe 1.1.0. Their position in the exported video was always right.
 
 Update (OneClient: restart the launcher). If a server's sidebar is still out of line with its background in the preview, open a support ticket with your latest.log.
+
+## Old scoreboard text stays on screen in free camera
+
+Seen with VanillaHUD on servers whose scoreboard uses a custom font. The text stays after the rest of the HUD is hidden.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## The last frames of an exported clip jump back and forth
 

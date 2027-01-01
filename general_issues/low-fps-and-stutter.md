@@ -156,3 +156,7 @@ In one case on an old GPU, FPS stayed very low until Windows was reinstalled. It
 The game stutters when your sound device disappears, for example when an HDMI monitor turns off. Minecraft then restarts its sound about 10 times a second until the device is back.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## FPS stuck at 60 with VSync off (AMD)
+
+If the FPS limit in Minecraft is higher too, the AMD driver may be capping the game. In AMD's Radeon software, turn off **Frame Rate Target Control**.
