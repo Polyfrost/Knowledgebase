@@ -105,3 +105,19 @@ Polydium's Sodium optimizations need Sodium 0.8.14 or 0.8.15 on 1.21.11. Voxy 0.
 Entity Model Features 3.3.17 cannot use its fast drawing path with Sodium 0.8.14 and 0.8.15. The log says `Custom model support for Sodium vertex writing unavailable`.
 
 Known bug. Fixed in the next Entity Model Features update. Restart the launcher once it is out.
+
+## Slow text, items and mobs with Iris or Particle Core (1.21.1)
+
+These mods turned off Polydium's faster drawing. Fixed in Polydium 1.5.4. Update (OneClient: restart the launcher).
+
+## Lower FPS near mobs after you turn on a resource pack (26.2 and newer)
+
+This can happen with a pack that replaces the entity shader. Polydium's faster mob drawing then stays off until you restart the game, even if you remove the pack. The log says `missing output at location 9`.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## FPS starts low and climbs for minutes (Vulkan, 1.21.11)
+
+Seen on Intel Iris Xe, where VulkanMod reached a high FPS sooner.
+
+Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.

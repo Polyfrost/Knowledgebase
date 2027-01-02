@@ -460,3 +460,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 With the name tag background off, hologram text behind an NPC or player is much easier to see than in vanilla.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## spark shows your Windows user name in chat
+
+When spark cannot upload a profile, it saves a file and prints the full path in chat, for example `C:\Users\<name>\...`. Keep this in mind when you stream or share a screenshot.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -145,7 +145,9 @@ On 1.21.11 and 26.1 to 26.3, turn on **Render Tweaks > Fishing Bobber > Hide Bob
 
 ## Keep Vulkan when you also play 1.8.9
 
-If 1.8.9 and a modern version share the same `.minecraft` folder, launching 1.8.9 rewrites `options.txt` and Polydium falls back to OpenGL. Use a separate game folder for 1.8.9 and for modern versions.
+If 1.8.9 and a modern version share the same `.minecraft` folder, launching 1.8.9 rewrites `options.txt`. Minecraft 26.2 and newer can then go back to OpenGL. Pick Vulkan again in the settings when that happens.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Tab as a hotbar key swaps the wrong slot (26.4)
 

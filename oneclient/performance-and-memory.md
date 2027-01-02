@@ -118,9 +118,11 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## The last world stays in memory after you leave it
 
-Polydium (26.1 and newer), PolyHitbox and EvergreenHUD can keep the old world in RAM until you join another one. On 1.8.9, OverflowAnimations does this too.
+PolyHitbox and EvergreenHUD can keep the old world in RAM until you join another one. On 1.8.9, OverflowAnimations does this too.
 
 Known bug. Fixed in the next update of each of these mods. Restart the launcher once they are out.
+
+Polydium did this too on 26.1 and newer. Fixed in Polydium 1.5.4. Update (OneClient: restart the launcher).
 
 ## More RAM use than expected in singleplayer (26.3 and newer)
 
@@ -137,5 +139,11 @@ A note in the launcher that points this out is being added.
 ## The game lags in a language other than English
 
 Seen with Turkish on a 2-core CPU. SmartSearch has to prepare the translated settings text for its search, which likely keeps one CPU core busy for a long time.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Mods with pictures in their settings use memory all the time
+
+OneConfig reads the settings of mods that use YACL, and their preview pictures then stay in memory until you close the game. In the OneClient pack this is about 25 MB of RAM and 25 MB of video memory, mostly from Zoomify.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -118,6 +118,8 @@ Options to hide the cooldown icon, the timer bar, chosen items or the height lim
 
 With an Apollo feature turned off, its HUD can still show greyed out in the HUD editor and cannot be deleted (seen on 1.8.9 and 26.4). Known bug, being fixed. Open a support ticket with your latest.log.
 
+Extra lines that a server adds to name tags show in the wrong order, from top to bottom. Known bug, being fixed.
+
 If you hide or delete a server's waypoint in wWaypoints, its beam stays. Known bug, being fixed. Open a support ticket with your latest.log.
 
 ## Hit animation wrong after a missed hit (Minemen, PvP Club)
@@ -273,3 +275,7 @@ Showing the reason and the time left in game is being added.
 If you remove every layer in Customize Superflat, or pick Bottomless Pit and remove its layers, you get a normal flat world. A **The Void** preset is being added too.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Get a sound instead of a popup for party invites
+
+Party invites always show a Join/Decline popup for now. A setting to get a sound instead, or both, is being added.

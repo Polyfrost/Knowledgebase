@@ -197,6 +197,12 @@ A smaller spike every 5 minutes can remain when your chat history is long, becau
 
 Still seeing lag spikes with Keyframe? Open a support ticket with your latest.log and a spark profile taken while it lags.
 
+## Log: `Unsupported font description type` (1.21.11 and newer)
+
+A player name in the tab list has an icon in it, and another mod changed that name. Keyframe then cannot save the full world state in the recording. Old chat messages with icons can also lose their colors and icons in the replay.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Kills on some servers do not offer a clip
 
 Keyframe reads the kill message in chat. It misses messages written in small capital letters, and messages that only say a player died. Kills with end crystals or respawn anchors are not counted either.

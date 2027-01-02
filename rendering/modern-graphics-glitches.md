@@ -182,7 +182,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 The fog jumps between full and none. This is a Minecraft bug (MC-298558).
 
-Known bug. Fixed in the next Polydium update. Restart the launcher once it is out.
+Fixed in Polydium 1.5.4. Update (OneClient: restart the launcher).
 
 ## No rain in a square right above you
 
@@ -235,3 +235,11 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Whole blocks lose their texture, and F3+A only helps for a short time. This is most likely a bug in Sodium 0.8.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Parts of the screen are cut off in a mod's menu or HUD (OpenGL, 1.21.11 and 26.1)
+
+Fixed in Polydium 1.5.4. Update (OneClient: restart the launcher).
+
+## WikiRenderer pictures show mob shadows outside the area
+
+Fixed in Polydium 1.5.4. Update (OneClient: restart the launcher).

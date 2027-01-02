@@ -36,6 +36,12 @@ It can go on after you leave the server if you used Keyframe, because of [a Keyf
 
 Known bug, being fixed. Open a support ticket with your latest.log.
 
+## Hoplite's pack does not load, or items are black (Vulkan, 1.21.11 and 26.1)
+
+Hoplite requires its pack, so you get disconnected when it fails to load. Items and other models can also turn black or look wrong with other packs that replace the item shaders.
+
+Fixed in Polydium 1.5.4. Update (OneClient: restart the launcher).
+
 ## Server HUD, minimap or icons missing or misplaced (26.3 and newer)
 
 Some servers draw their HUD with shaders in their resource pack, for example Ravengard. On Wynncraft, menus such as the character select are in the wrong place. Polydium replaces pack shaders it takes for outdated ones with the vanilla ones. The log then says `has a pre-26.3 shader` and `using the one from vanilla instead`.

@@ -391,3 +391,19 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 The 3D Skin Layers mod can cause this together with Entity Model Features and a resource pack that changes the player model.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Crash: `Range [0, 0 + 784) out of bounds for length 48` (26.2 and 26.3)
+
+The crash report shows `UniformRing.write`. The second number can be different. Another mod adds its own data to one of Minecraft's shader buffers, and Polydium's buffer is too small for it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Crash: `Failed to complete GPU fence: 0` (OpenGL)
+
+Seen on AMD integrated graphics on Windows after the monitor turned off. The cause is not known yet.
+
+Open a support ticket with the crash report and the latest.log from that same session.
+
+## Crash when a mod changes or reads a texture while the world is drawn (26.3 and 26.4)
+
+Fixed in Polydium 1.5.4. Update (OneClient: restart the launcher).

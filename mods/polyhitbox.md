@@ -72,3 +72,7 @@ Known bug. Fixed in the next PolyHitbox update. Restart the launcher once it is 
 Drawing many hitboxes at once, such as in a full lobby, costs a lot of CPU time, mostly with **Draw Over Entity** on.
 
 Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
+
+## Hide only the fishing bobber's hitbox
+
+There is no separate setting for it yet. On 1.8.9 the bobber follows **General**, so turning off **Projectile** does not hide it. A **Fishing Bobber** category is being added.

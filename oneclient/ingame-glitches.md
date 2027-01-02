@@ -20,7 +20,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## Scrambled textures on Vulkan (NVIDIA MX250)
 
-The vanilla Vulkan renderer also scrambles textures on this GPU and driver.
+The vanilla Vulkan renderer also scrambles textures on this GPU and driver. On 1.8.9, chests and particles can look scrambled too.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 

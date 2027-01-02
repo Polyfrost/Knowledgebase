@@ -145,3 +145,9 @@ Known bug. Fixed in the next EvergreenHUD update. Restart the launcher once it i
 Your own blast also sets the count back to 0 when it hurts you.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Media Player with "Only Show in GUIs" does not show in the tab list
+
+This happens even with **Show in Tab List** on. Lyrics has the same problem. Behind an open inventory, the card shows but is blurred with the background.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -108,3 +108,7 @@ PolyPlus 2.8.0 removed those sections. Better Cloaks now shows capes from outsid
 ## Minecraft cape shows instead of a cape from another cape mod
 
 Fixed in PolyPlus 2.8.0. Update (OneClient: restart the launcher).
+
+## The Add skin panel only shows the file name
+
+After you pick a skin file, the panel does not show the skin. A preview and a clear "Skin added" message are being added.

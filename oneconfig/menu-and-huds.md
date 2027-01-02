@@ -120,6 +120,12 @@ OneConfig and VanillaHUD redraw all HUDs from scratch every frame while the menu
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## A mod's settings do not open from the HUD editor (1.21.1 and newer)
+
+This happens with some mods that OneConfig lists through Mod Menu. Open the mod's page from the OneConfig mods list instead.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## A mod does not show up in Mod Menu
 
 The mod has no config screen, so there is nothing to list. This is not a bug. A mod only shows a config entry in Mod Menu if it ships a config screen.

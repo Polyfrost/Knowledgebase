@@ -57,3 +57,7 @@ Blur+ blurs the whole screen behind in-game menus, which is costly at high Mac r
 Newer Java builds are made for macOS 11 and cannot open a window on these versions. On 10.14 the game's sound library fails too.
 
 Known bug, being fixed. Open a support ticket with your launcher log.
+
+## No full screen button in the OneClient launcher
+
+The launcher hides the normal macOS window buttons, and its own button only makes the window bigger. A **View** menu with full screen is being added.
