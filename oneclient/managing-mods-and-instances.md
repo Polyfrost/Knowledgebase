@@ -8,6 +8,10 @@ description: How to add, update, remove and import mods, modpacks and instances 
 
 You do not need to install a hit colour or hitbox mod. Hit colour is in OverflowAnimations (**Other > Hit Color Style**), and custom hitboxes are in PolyHitbox. Both ship with OneClient.
 
+## BedWars, SkyWars and Duels stats in the tab list (1.8.9)
+
+You do not need to install a mod for stars. HyInfo is in the 1.8.9 **QoL** bundle. On Hypixel it can show BedWars stars, SkyWars stars and the Duels division in the tab list and above name tags. Turn on what you want in its settings.
+
 ## OneClient mods gone on a 1.21.10 instance
 
 OneClient no longer ships 1.21.10. On the next launch, a 1.21.10 instance loses its OneClient mods and starts as plain Fabric.
