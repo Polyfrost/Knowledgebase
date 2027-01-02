@@ -50,6 +50,8 @@ Power saving mode slows the CPU and GPU.
 
 Plug the laptop in and set Windows power mode to Best performance. OneClient already ships the usual FPS mods, so adding more FPS mods will not help.
 
+On an NVIDIA laptop, FPS can also drop much more than normal on battery with Vulkan (seen on 1.21.11). Known bug, being fixed. Open a support ticket with your latest.log and a spark profile from while it is slow.
+
 ## FPS drops the longer you play (overheating)
 
 The GPU or CPU overheats and throttles. `nvidia-smi` shows `HW/SW Thermal Slowdown Active`, or the CPU sits near 98 C. Vanilla and other clients drop the same way.
@@ -59,6 +61,12 @@ The GPU or CPU overheats and throttles. `nvidia-smi` shows `HW/SW Thermal Slowdo
 * Check temperatures with HWiNFO.
 * Clean the fans, raise the back of the laptop or use a cooling pad.
 * Cap FPS (for example 144).
+
+## Low FPS on a laptop that is plugged in and not hot (power limit)
+
+Some laptops hold the CPU at a very low power limit. In HWiNFO, while the game runs, **Power Limit Exceeded** says Yes, thermal throttling says No, and the CPU package power stays very low, for example 7 W. The CPU then runs far below its normal speed in every game.
+
+The limit comes from the laptop, not from OneClient. A dead or missing battery is a possible reason. Check the laptop maker's power settings, and the battery if it no longer holds a charge.
 
 ## FPS slowly drops, toggling fullscreen brings it back
 
@@ -142,3 +150,13 @@ Known performance gap, being fixed. Open a support ticket with your latest.log a
 ## Very low FPS that nothing fixes (Windows)
 
 In one case on an old GPU, FPS stayed very low until Windows was reinstalled. It then went to 100-250. A broken Windows install can be the cause when everything else checks out.
+
+## Lag while the sound device is gone
+
+The game stutters when your sound device disappears, for example when an HDMI monitor turns off. Minecraft then restarts its sound about 10 times a second until the device is back.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## FPS stuck at 60 with VSync off (AMD)
+
+If the FPS limit in Minecraft is higher too, the AMD driver may be capping the game. In AMD's Radeon software, turn off **Frame Rate Target Control**.

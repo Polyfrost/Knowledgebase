@@ -27,3 +27,9 @@ Known bug, being fixed. Open a support ticket with your latest.log and a spark p
 ## Camera stops turning while keys still work
 
 The same thing happens in other games, so it is the compositor or input setup, not the client. Check your compositor and input settings. Restarting the game sometimes helps.
+
+## Links and "Open Pack Folder" do nothing
+
+Clicking a link in game, **Open Pack Folder** or another button that opens a folder does nothing. It happens on 1.21.1 to 26.2 with GameMode on, which is the launcher's default.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

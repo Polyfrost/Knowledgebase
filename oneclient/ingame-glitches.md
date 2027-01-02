@@ -20,7 +20,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## Scrambled textures on Vulkan (NVIDIA MX250)
 
-The vanilla Vulkan renderer also scrambles textures on this GPU and driver.
+The vanilla Vulkan renderer also scrambles textures on this GPU and driver. On 1.8.9, chests and particles can look scrambled too.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
@@ -34,7 +34,9 @@ The resource pack changes vanilla's line shader, and Custom Block Highlight's ou
 
 ## 1.8.9: opening a menu in a world turns the window black or sky blue (AMD)
 
-Seen on older AMD Radeon GPUs (for example RX 560, R7 M340). Pylon 0.3.2 uses a drawing feature that these AMD drivers ignore. A fix is confirmed in a test build. Update when the next Pylon release ships.
+Seen on older AMD Radeon GPUs (for example RX 560, R7 M340). Pylon 0.3.2 uses a drawing feature that these AMD drivers ignore.
+
+Fixed in Pylon 0.3.3. Update (OneClient: restart the launcher). Remove any Pylon test jar you added by hand.
 
 ## 1.8.9: F11 does not leave fullscreen
 
@@ -48,10 +50,6 @@ Discord does not see the game started by OneClient as Minecraft. Adding the laun
 
 While the game runs, open Discord > Settings > Registered Games, add the game process (for example "Minecraft 1.8.9") and turn on the overlay for it. A launcher fix is coming.
 
-## 1.8.9: villages and temples in different places than vanilla for the same seed
-
-Sarcio's `fast_random` option changed the world's random generator. This moves structures such as villages, temples, witch huts and ocean monuments. Terrain is not affected. Fixed in Sarcio 1.2.1, which removes that option. Update (OneClient: restart the launcher).
-
 ## Game runs on the integrated GPU on Linux
 
 See [Linux](linux.md).
@@ -63,3 +61,7 @@ The rocket stops boosting for about a second, then picks up again. Fine in singl
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## The block highlight's fill disappears while you mine (1.8.9)
+
+Custom Block Highlight drew its fill after the cracks. Fixed in Custom Block Highlight 2.98. Update (OneClient: restart the launcher).

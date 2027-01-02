@@ -20,6 +20,12 @@ Remove Essential to play, and open a support ticket with your latest.log so we c
 
 On MacBooks with a camera notch, Cubes Without Borders "Borderless" places the window below the notch on purpose. The hidden menu bar leaves that row black. This is normal. Use Windowed or Exclusive mode if you want the full screen.
 
+## Black window with Skyblocker (Apple Silicon, OpenGL, 26.2)
+
+The log repeats `GL_INVALID_OPERATION in a GL call`. Skyblocker 6.11.0 has a Mac workaround that stops buffers from updating.
+
+Fixed in Skyblocker 6.12.0. Update (OneClient: restart the launcher).
+
 ## Voxy freezes the game when joining a world (Apple Silicon)
 
 Log shows `librocksdbjni-osx-arm64.jnilib was not found inside JAR`, then a black screen or beachball. The Modrinth Voxy build (0.2.20-beta) leaves out the macOS storage library, and a Voxy bug then hangs the game instead of crashing.
@@ -45,3 +51,13 @@ Fabric Loader wrongly reports MacOS Input Fixes as incompatible. This is a known
 ## Big FPS drop with the inventory or chat open (Blur+)
 
 Blur+ blurs the whole screen behind in-game menus, which is costly at high Mac resolutions. Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
+
+## The game does not start on macOS 10.14 or 10.15
+
+Newer Java builds are made for macOS 11 and cannot open a window on these versions. On 10.14 the game's sound library fails too.
+
+Known bug, being fixed. Open a support ticket with your launcher log.
+
+## No full screen button in the OneClient launcher
+
+The launcher hides the normal macOS window buttons, and its own button only makes the window bigger. A **View** menu with full screen is being added.

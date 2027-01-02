@@ -87,7 +87,9 @@ Windows hit its memory commit limit.
 
 ### Solution
 
-Increase the Windows page file size or close other apps.
+Increase the Windows page file size or close other apps. Windows refuses a larger page file if the drive does not have enough free space, so free up space first.
+
+If the crash log shows that Windows ran out of memory while the game itself uses little, check Discord. On one PC with an old graphics card, Discord's **Clips** feature filled the memory within a minute. Turning off Clips in Discord's settings stopped the crash.
 
 ## Is my access token in the crash log?
 
@@ -100,3 +102,13 @@ The log shows no NVIDIA GPU in the Vulkan device list, so the game runs on the i
 ### Solution
 
 Do a clean reinstall of the NVIDIA driver from NVIDIA's site.
+
+## Random crashes after adding or changing RAM
+
+Bad RAM crashes the game in different places, such as `jvm.dll`, and often not in the same spot twice. Test it with MemTest86. If it finds errors, test one stick at a time and stop using the bad one.
+
+## Crash at startup: `GLFW error before init`
+
+Seen on 1.21.11. A mod asked for a key name before the game window was ready. OneConfig can do this when PolyPlus moves an old keybind, and other mods can cause it too.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

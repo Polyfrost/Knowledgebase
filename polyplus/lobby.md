@@ -24,6 +24,14 @@ Dynamic FPS draws no frames while the game is minimized. If you minimize the gam
 
 Do not minimize the game while it starts, or restart the game. A PolyPlus fix is confirmed and ships in a PolyPlus update.
 
+## Vanilla menu instead of the lobby after watching a Keyframe replay
+
+Log line: `The lobby can't run because no scene could be loaded`
+
+A replay that shows the main menu can make the lobby load at the wrong moment. The lobby then stays off until you restart the game. Seen on 26.4.1.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Stuck on the blue PolyPlus startup screen, game freezes
 
 Dynamic FPS's "run garbage collector on state change" option, together with PolyPlus's Dynamic FPS support, runs a full garbage collection on every PolyPlus screen change. Large heaps make each one slow. Seen on 26.3.
@@ -55,19 +63,19 @@ A PolyPlus compatibility fix is in progress. Open a support ticket with your `la
 
 ## Lobby drawn in one corner or only part of the window, or heavy stutter
 
-The third-party RenderScale mod resizes the render targets. That breaks the lobby size and stalls slow integrated GPUs.
+The third-party RenderScale mod resizes the render targets. That breaks the lobby size and stalls slow integrated GPUs. With RenderScale 1.3.6 and older, the lobby is also drawn at your lower render scale and looks blurry.
 
 ### Solution
 
 Known incompatibility, being looked at. Open a support ticket with your `latest.log` (and a spark profile for stutter) so we can track it.
 
-## Main menu breaks with Controlify
+## Controller does not work in the OneClient menus (Controlify)
 
-The PolyPlus menu does not fully support controller input.
+On 26.1 to 26.4, a controller works in Minecraft's own menus but not in OneClient's menus. OneClient ships Controlify 4, and PolyCompose 3.3.0 only supports Controlify 3.
 
 ### Solution
 
-Known incompatibility, being looked at. Open a support ticket with your `latest.log` so we can track it.
+Known bug. Fixed in the next PolyCompose update. Restart the launcher once it is out.
 
 ## Lobby softlocks after pressing Back on the multiplayer page (Essential)
 
@@ -77,7 +85,7 @@ The lobby copied Essential's own Back and Refresh buttons. Back re-opened the lo
 
 ### Solution
 
-Known bug. Fixed in the next PolyPlus and PolyCompose updates. Restart the launcher once they are out.
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Discover button greyed out in the lobby (Essential)
 
@@ -87,22 +95,6 @@ The lobby copied the inactive state of Essential's Discover tab. That tab stays 
 
 Fixed in an upcoming PolyPlus release. Until then, open the vanilla multiplayer list and pick Favorites or Friends. That turns the button back on.
 
-## "More" (three dots) button flickers the screen, no menu opens
-
-Opening the menu focused the game window. On Windows, raising a window in exclusive fullscreen flickers and drops the popup.
-
-### Solution
-
-Fixed in PolyCompose 3.1.1. Update (OneClient: restart the launcher).
-
-## Main menu washed out with Gamma Utils or fullbright
-
-The lobby is a real world lit like any other, so very high gamma (for example Gamma Utils at 1500%) brightens it too. Seen on 1.21.11 and 26.x.
-
-### Solution
-
-Fixed in the PolyPlus release after 2.5.4. The lobby now ignores gamma and night vision. Fullbright still works in worlds. Update (OneClient: restart the launcher).
-
 ## Lobby "Real time" mode still bright after sunset
 
 Real time mode assumed sunrise at 6:00 and sunset at 18:00 all year.
@@ -110,28 +102,6 @@ Real time mode assumed sunrise at 6:00 and sunset at 18:00 all year.
 ### Solution
 
 A fix that uses the real sun times is confirmed and ships in a PolyPlus update.
-
-## Lobby freezes
-
-### Solution
-
-Fixed in PolyPlus 2.5.4. Update (OneClient: restart the launcher).
-
-## Lobby error with a creaking heart
-
-A lobby error shows up in the log.
-
-### Solution
-
-Fixed in PolyPlus 2.5.1. Update (OneClient: restart the launcher).
-
-## Flashback "Save Replay" or recovery prompt does not show
-
-Flashback only opens its prompts over vanilla menus. The OneClient lobby replaces those menus. Affects 1.21.x and 26.x.
-
-### Solution
-
-Fixed in PolyPlus 2.6.1. The prompt now opens over the lobby. Update (OneClient: restart the launcher).
 
 ## 1.8.9 main menu missing after switching from a newer version
 
@@ -141,9 +111,59 @@ Cause unknown. Seen after switching between a 26.3 and a 1.8.9 instance.
 
 Reinstall the 1.8.9 instance.
 
+## The lobby shows an older server instead of the last one
+
+In **Automatic** mode this can happen when you switch servers without going back to the lobby in between, for example with the Server List button in the pause menu.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Turn off the lanterns, presents, tree or cats in the lobby
+
+Options for these are being added.
+
+## An empty blurred box stays in the lobby
+
+It can stay after a menu had an error. Restart the game to clear it.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The lobby has no terrain or players with Reduced Motion on (1.8.9)
+
+OverflowAnimations can give a wrong camera height for the first frame. The lobby camera stands still with Reduced Motion on, so the terrain never loads.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Dark screen with a loading bar after leaving a server with a resource pack (1.21.1 and newer)
+
+Leaving the server unloads its pack, so the game reloads resources before the lobby shows.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Clicks do nothing on the "problematic mods detected" popup
+
+While the lobby still loads, the popup can already show but the startup screen takes the clicks. This is most visible on slow PCs. Wait until the lobby has loaded, then click again.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The lobby's Wave reveal does not play (26.2 and 26.3)
+
+The log says `the terrain shader never got the wave's time`. It happens with Sodium 0.9.4.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Name tags in the lobby lag behind the player
+
+The name tag moves 20 times a second, while the player moves smoothly.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Intended behaviour
 
 These are not bugs.
+
+### Dark gray main menu for some seconds at startup
+
+The lobby is still loading. On a slow PC this can take about 20 seconds.
 
 ### Ground looks curved like a dome
 
@@ -159,7 +179,7 @@ The lobby uses a short white fade (about 0.3 seconds) when moving to and from th
 
 ### Lobby music keeps playing when the game is minimized or alt-tabbed
 
-Muting is opt-in. Open the OneConfig menu, go to Lobby (OneClient), and turn on **Mute When Unfocused**. It stays on once set.
+Since PolyPlus 2.8.1 the music always fades out when you click into another window, and the **Mute When Unfocused** setting is gone. Update (OneClient: restart the launcher).
 
 ### Game closes instantly when pressing X
 

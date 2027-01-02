@@ -6,16 +6,6 @@ description: Messages from the PolyPlus lobby scene check and scene capture, and
 
 PolyPlus can capture a spot in your world and use it as a lobby scene. These messages come from that feature.
 
-## "Turn off <pack> to use this scene"
-
-Error: `Turn off <pack> to use this scene`
-
-A resource pack is turned on above the packs the scene was captured with. Scenes were locked when an extra pack was added.
-
-### Solution
-
-Fixed in PolyPlus 2.6.3. Scenes stay available with extra packs on. Update (OneClient: restart the launcher).
-
 ## "Needs <pack> above <pack>"
 
 Error: `Needs <pack> ...` (the rest of the text can be cut off on the scene card)

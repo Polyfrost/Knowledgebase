@@ -12,13 +12,26 @@ The lobby setting **Quit Without Asking** is on. With it on, the X button quits 
 
 The launcher sets the Discord status, so it has to stay open while you play. To keep it out of the way, set **While Playing** to **Hide while playing** in the launcher settings instead of closing it.
 
+## Discord status does not show the server you play on
+
+An option for this is being added. It will be off by default and only name known public servers.
+
+## Discord status is gone after Discord restarts
+
+It can take up to an hour to come back while the launcher stays open. Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out.
+
+## Discord status never shows (Windows)
+
+Discord is running as administrator, so Windows does not let the launcher connect to it. A stuck Discord process can also block it. The next OneClient launcher update fixes that second case.
+
+### Solution
+
+1. End every Discord process in Task Manager.
+2. Open Discord normally, not with **Run as administrator**.
+
 ## Flashback recording does nothing
 
 Starting a Flashback recording does nothing and no replay is saved. Flashback is turned off in OneConfig's mod list. Open OneConfig, find Flashback in the mods list and turn it back on.
-
-## Game crashes right away after adding JVM arguments
-
-Some JVM flags only work on newer Java versions. For example, `-XX:+UseCompactObjectHeaders` needs Java 24 or newer, and makes the game fail to start on Java 21 (unrecognized VM option). Remove any custom JVM arguments you added in the instance settings and launch again. Only use that flag on Java 25 instances.
 
 ## Friends list empty in game
 
@@ -53,6 +66,8 @@ Iris costs FPS even with no shader pack active. Known bug, being fixed. Open a s
 They come from the Loot Beams mod in the pack. Since PolyPlus 2.7.2 they are off by default. You can turn Loot Beams on or off in the mods list.
 
 Beams that flicker with many items on the ground are a Loot Beams bug. It counts beams wrong at high FPS. Known bug, being fixed.
+
+Do not add **Loot Beams Up**. It lowers FPS a lot, and the pack already has Loot Beams.
 
 ## Block or entity info tooltip at the top of the screen
 
@@ -103,3 +118,7 @@ When a new Minecraft version comes out, the launcher keeps old cached art until 
 ## "BLClient" folders on my PC
 
 These belong to Badlion Client. OneClient does not create them.
+
+## The picture of a modpack is blurred
+
+The launcher blurs the picture of instances that are linked to a modpack. This is intended.

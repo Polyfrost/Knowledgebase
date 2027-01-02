@@ -45,7 +45,6 @@
 * [Sign-in and network problems](oneclient/sign-in-and-network.md)
 * [Linux](oneclient/linux.md)
 * [macOS](oneclient/macos.md)
-* [Windows on ARM](oneclient/windows-on-arm.md)
 
 ## Performance & Rendering
 

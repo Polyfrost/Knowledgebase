@@ -10,16 +10,6 @@ description: Help with PolyPlus socials, friends, party voice, Discord linking a
 
 Click your profile icon in the PolyPlus menu, or open the Accounts panel. Press **Link** next to Discord.
 
-## Discord link says "Finish in your browser" but no browser opens
-
-Opening the browser failed silently on Linux (`xdg-open`), and the waiting screen had no link to copy.
-
-### Solution
-
-Fixed in PolyPlus 2.5.1. Update (OneClient: restart the launcher). The Discord link row now has **Copy link** and **Open again**. Paste the link into your browser.
-
-A OneConfig fix for opening links on Linux is also confirmed and ships in a OneConfig update.
-
 ## "Couldn't unlink Discord. Check your connection."
 
 Error: `Couldn't unlink Discord. Check your connection.`
@@ -37,16 +27,6 @@ The socials menu and its keybind come from Poly+. The instance does not have it.
 ### Solution
 
 Add Poly+ to the instance from the launcher's mod browser, then relaunch.
-
-## Game minimizes in fullscreen when the Discord overlay pops up
-
-Log spam while minimized: `Couldn't configure surface` / `Couldn't acquire next surface texture`
-
-Shift + \` is Discord's "Toggle Overlay Lock" hotkey. It was also the default PolyPlus Socials key. Discord takes focus and Windows minimizes the game when it is in exclusive fullscreen.
-
-### Solution
-
-Fixed in PolyPlus 2.6.3, which changes the default Socials key to Shift + K. Update (OneClient: restart the launcher).
 
 ## Friends list empty in game
 
@@ -72,7 +52,21 @@ Party voice drops about every 5 minutes, then comes back or stays silent.
 
 ### Solution
 
-Fixed in PolyPlus 2.6.2. Update (OneClient: restart the launcher). A server-side part of the fix is still in progress, so short drops may still happen until it is live.
+Known bug, being fixed. The rest of the fix is on the server, so no mod update is needed. Short drops may still happen until it is live.
+
+## Party voice silent and friends cannot join your world (macOS)
+
+Seen with very large mod lists (500+ mods). Voice and world hosting stop working on macOS when the game has more than about 1000 files open. Joining a friend times out, then a screen says "the EOS SDK is shutting down".
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Friends lag in a world you host
+
+**Private Relay** is on by default when you host. It hides your IP address from the players who join, but all traffic goes through a relay server, which can add lag.
+
+A note about this next to the setting is being added. Open a support ticket with the host's latest.log so we can track the lag.
 
 ## Change a party member's voice volume
 
@@ -87,6 +81,10 @@ By default your party sees which server you are on.
 ### Solution
 
 Turn off **Share My Server With Party** in the PolyPlus party settings (OneConfig mod page).
+
+## Turn off the popup when your party leader switches servers
+
+The popup with a **Join** button shows when your party leader joins another server or hosts a world. The next PolyPlus update adds **Notify When My Leader Switches Servers** to the Party settings. Turn it off to hide the popup. You can still join from the Social menu.
 
 ## Others see your OneClient badge with PolyPlus disabled
 
@@ -112,7 +110,7 @@ Wait for the outage to end, and keep PolyPlus updated.
 
 ## "Not signed in", skins missing and cannot join servers on 26.3
 
-Error: `Services are unavailable, unable to fetch uri for SESSION/join`
+Error: `Services are unavailable, unable to fetch uri for SESSION/join`, or "authentication servers are currently not reachable" when you join a server.
 
 Minecraft 26.3 could not reach Mojang's service discovery (`discovery.minecraftservices.com`) at launch. This is not a OneClient bug: the vanilla launcher fails the same way.
 
@@ -120,4 +118,5 @@ Minecraft 26.3 could not reach Mojang's service discovery (`discovery.minecrafts
 
 * Restart the game once your network works, or wait up to about an hour for the automatic retry.
 * Check your VPN, proxy, antivirus web filtering, DNS and hosts file for `discovery.minecraftservices.com`.
+* If it still times out, your router or internet provider may not reach that address. Cloudflare WARP fixed it for one user.
 * If vanilla also fails, Mojang is blocking the request on their side.

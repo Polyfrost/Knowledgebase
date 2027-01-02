@@ -14,7 +14,7 @@ OverflowAnimations > Other > **Hit Color Style**.
 
 ## Where are the "viewmodel" settings?
 
-The options do not use the word "viewmodel", so search finds nothing. Open OverflowAnimations > **Custom Item Size and Position**: Item Offset, Rotation and Scale X/Y/Z, Scale Hand With Item, First Person Item Positions.
+The options do not use the word "viewmodel", so search finds nothing. From the next OverflowAnimations update, searching for it works. Open OverflowAnimations > **Custom Item Size and Position**: Item Offset, Rotation and Scale X/Y/Z, Scale Hand With Item, First Person Item Positions.
 
 ## Screen shake and swing style on 1.21+
 
@@ -22,11 +22,7 @@ Set the hurt shake setting to the version you want (1.8 for the old style). **Sw
 
 ## Disable the item swing rotation
 
-Items > **Disable Swing Rotation**. Added in the release after 5.1.13. Update.
-
-## Held item position is wrong in 1.7 mode
-
-Fixed in OverflowAnimations 5.1.8. Update. It moves everyone to the AUTO mode.
+The next OverflowAnimations update adds a **Disable Swing Rotation** option. Restart the launcher once it is out.
 
 ## Swapped-to item plays the spear's stab swing (26.3)
 
@@ -63,3 +59,94 @@ Caused by OverflowAnimations' equip animation.
 ### Solution
 
 Known bug. The instant armor swap fix ships in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## Fishing Rod Position does nothing (1.8.9)
+
+The 1.13 and 1.17+ options only moved the line, not the held rod. The 1.7 option was skipped with the Lunar-style item positions option on, or with a 3D rod model from a resource pack.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Potions keep the old colour after turning off Colored Potion Bottles (1.8.9)
+
+Argentum keeps the already drawn item icons. Press F3+T to refresh them.
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Shield only shows raised for a moment while blocking (1.21.11 and older)
+
+With the 1.7 or 1.8 Equip Animation, holding right click with a shield shows it lowered most of the time, with only short raised frames.
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## Enchant glint missing on armor or held items
+
+With OverflowAnimations 5.1.15, the glint is missing on some worn armor, and on held or dropped items in third person and on other players.
+
+* **Worn armor on 26.3:** known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+* **Held or dropped items:** known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Hotbar icons show the background through enchanted items
+
+With item glint set to 1.7 style, enchanted items in the VanillaHUD hotbar let the background show through the icon.
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## No arrow on the bow while drawing it (1.21.11 to 26.2)
+
+Happens in first person with the 1.7 or 1.8 Equip Animation.
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## "Equip Animation When Using Items" does nothing
+
+Happens with the 1.7 or 1.8 Equip Animation.
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## Server armor textures look wrong while a player is hurt
+
+The hurt tint replaced the special armor shaders some server packs use.
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## 2D dropped items vanish for half of every spin
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## Stripes on hurt mobs with the 1.7 hit color (1.8.9)
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## Strikethrough text is too high with ViaFabricPlus
+
+The line moves up twice on 1.12.2 and older servers, and the option to turn the fix off is missing.
+
+Known bug. Fixed in the next OverflowAnimations update. Restart the launcher once it is out.
+
+## Two settings do the opposite of their name (1.21.11 and newer)
+
+**Show Projectiles Right Away** and **Don't Move Cape With a Chestplate** are reversed.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Old clouds are invisible with Improved Transparency (26.3)
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## 2D dropped items do not face the camera
+
+In OverflowAnimations 5.1.15 this is a separate option. Turn on **Dropped Items Face the Camera** under Items and Combat. From the next update, 2D items always face the camera.
+
+## Dropped items in one spot flicker with stripes
+
+It happens when different flat items lie on the same spot and face the camera, for example at a Bed Wars generator.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Thick fog in dark caves at normal heights (1.21.11 and newer)
+
+You only see a few blocks far above the bottom of the world in survival, but creative is clear. It happens when **[1.7] Void Fog and Particles** is set to Both or Fog Only, because the fog is still measured from Y 0.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

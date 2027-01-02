@@ -1,5 +1,5 @@
 ---
-description: Microsoft sign-in, Discord linking, "No internet connection" and download errors in OneClient.
+description: Microsoft sign-in, Discord linking, connection and download errors in OneClient.
 ---
 
 # Sign-in and network problems
@@ -23,15 +23,31 @@ Errors: a 404 during login, or `MinecraftProfile ... 404`.
 
 The page is `account.live.com/Consent/Update`. This is a problem on Microsoft's side and it hits other launchers too. Try again in a few hours.
 
+### Child account cannot sign in
+
+Xbox error `2148916238`. Child accounts cannot sign in to OneClient at the moment.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+### Servers reject you after you changed your Minecraft username
+
+The launcher can keep your old name for up to a day after the change.
+
+Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out.
+
+### OneClient shows a different name than my Xbox name
+
+OneClient shows your Minecraft Java name. The Xbox gamertag is separate, so changing it does not change your Java name. Change the Java name on minecraft.net.
+
 ### Discord linking says "you must verify your account"
 
 This is Discord's own check, not OneClient. Verify your Discord account (email or phone), then try the link again, or in another browser.
 
-## "No internet connection" or social features do not load
+## Social features or the marketplace do not load
 
-Error: `No internet connection`, and socials or the marketplace do not load while normal internet works.
+Socials or the marketplace do not load while normal internet works.
 
-Your ISP blocks or cannot reach Cloudflare. The launcher's connection check and Polyfrost online services are behind Cloudflare.
+Your ISP blocks or cannot reach Cloudflare. Polyfrost online services are behind Cloudflare.
 
 ### Workaround
 
@@ -52,13 +68,21 @@ The network or DNS drops the connections. A VPN is a common cause.
 1. Turn off the VPN, or restart the PC and router.
 2. Launch again.
 
+## Downloads freeze after a few KB on every try
+
+Small files download, but libraries and images fail each time, also after a restart. Some networks cut every connection after about 16 KB.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Mods do not download, `UnknownIssuer` in the launcher log (Windows)
 
 Every download from `cdn.modrinth.com` fails with `UnknownIssuer`, and the game starts without the OneClient mods. Windows is missing the root certificate Modrinth uses, often because automatic root certificate updates are off or blocked.
 
+Sometimes only some downloads fail. The game can then close at launch because a mod such as Fabric API or OneConfig is missing. The launcher should not start the game in that state. That is also being fixed.
+
 ### Solution
 
-Known bug, being fixed. Until then, open `https://cdn.modrinth.com` once in Microsoft Edge so Windows can fetch the certificate, install pending Windows updates, then restart the launcher. If it still fails, open a support ticket with your launcher log.
+Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out. Until then, open `https://cdn.modrinth.com` once in Microsoft Edge so Windows can fetch the certificate, install pending Windows updates, then restart the launcher. If it still fails, open a support ticket with your launcher log.
 
 ## Black screen on first launch, `PKIX path building failed` in the log
 
@@ -69,3 +93,9 @@ The router, ISP filter or antivirus intercepts secure connections, so downloads 
 1. Connect through another network, for example a phone hotspot.
 2. Run **Verify Files** on the instance.
 3. Launch again.
+
+## Can't join an Aternos server, `cookie_request` error
+
+The game or a Hotwire report shows a `DecoderException` for `clientbound/minecraft:cookie_request`. This is a kick from Aternos that the game can't read, not a crash. Aternos sends it when the server is still starting or when the address has no port.
+
+Wait until the server is online, then copy the full address with the port from Aternos. The port can change, so copy it again if joining stops working.

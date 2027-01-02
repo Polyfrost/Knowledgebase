@@ -18,20 +18,6 @@ Seen on Intel and AMD integrated GPUs and older NVIDIA cards (for example GT 730
 
 Fixed in PolyReflex 0.2.4. Update (OneClient: restart the launcher). Remove any PolyReflex jar you added by hand so the bundled one loads.
 
-## Crash on startup with Polydium (Vulkan)
-
-`Mixin transformation of org.polyfrost.polydium.vulkan.VulkanQueue$Submission failed`
-
-or
-
-`VulkanQueueSubmissionMixin ... (0/1) succeeded. Scanned 0 target(s)`
-
-Polydium 1.4.24 changed how it submits Vulkan work. PolyReflex 0.2.1 still hooks the old method.
-
-### Solution
-
-Update PolyReflex to 0.2.3 or newer and Polydium to 1.4.33 or newer (OneClient: restart the launcher). Also remove the third-party "Reflex AntiLag" mod if installed.
-
 ## PolyReflex says it needs a newer Polydium
 
 `polyreflex 0.2.3 requires polydium >=1.4.33`, or PolyReflex will not load.
@@ -49,3 +35,21 @@ If it still fails, open a support ticket with the newest launcher log.
 ## Don't use a third-party "Reflex" mod with PolyReflex
 
 Third-party reflex mods (for example "Reflex AntiLag") hook the same frame timing as PolyReflex. Remove the third-party mod and keep PolyReflex.
+
+## Keyframe exports are slow with PolyReflex (NVIDIA)
+
+NVIDIA Reflex also paces and caps the frames of an export.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The FPS limit is applied twice (1.21.11)
+
+With Reflex or Anti-Lag 2 on, Minecraft's own FPS limiter still runs on top of the driver's limit.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## No FPS limit on the "Saving world" screen (26.1 and newer)
+
+With Reflex or Anti-Lag 2 on, the game ignores your FPS limit while it saves a singleplayer world.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

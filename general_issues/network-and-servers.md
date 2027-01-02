@@ -36,6 +36,14 @@ Join with a custom instance on the server's own Minecraft version.
 
 The server's Axiom plugin. Remove the Axiom client mod or ask the server.
 
+## Kicked on join with `Invalid custom payload payload!`
+
+Seen on DonutSMP and Minemen on 1.21.11 with both Flashback and Axiom installed. Each mod tells the server about its network channels, and some servers kick you when there are too many.
+
+### Solution
+
+OneClient does not include Flashback or Axiom. Remove one of them to join. A Polydium fix for Flashback's part is being made. With a lot of other mods you can still be over the server's limit after it.
+
 ## Kicked with a `map_item_data` decode error
 
 Moonlight Lib changes map packets and needs to be on the server too. Remove it and the mods that need it.
@@ -45,6 +53,18 @@ Moonlight Lib changes map packets and needs to be on the server too. Remove it a
 Your log is full of `[voicechat] Connection timeout`. Simple Voice Chat 2.6.x keeps sending packets after a voice timeout until the server kicks you. Long freezes (for example from full RAM) can start the timeout.
 
 Known bug. Fixed in the next Simple Voice Chat update (2.7.0). Restart the launcher once it is out.
+
+## The screen freezes about 10 seconds when a round starts or you switch servers
+
+Your log shows `[Render thread] [voicechat] Connecting to voice chat server`, then nothing for about 11 seconds. Simple Voice Chat 2.6.x looks up the voice server's address while the game waits, so a slow DNS lookup freezes the screen. Seen on 1.21.11.
+
+Known bug. Fixed in the next Simple Voice Chat update (2.7.0). Restart the launcher once it is out. A faster DNS server can also help, see [Windows issues](windows.md#slow-server-join-from-dns).
+
+## Voice chat stops when you connect headphones in game
+
+Simple Voice Chat 2.6.x may not follow a change of audio device. Connect your headphones before you start the game, or restart the game after connecting them.
+
+If it still does not work, open a support ticket with your latest.log.
 
 ## Slow server join
 

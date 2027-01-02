@@ -4,17 +4,9 @@ description: 1.8.9 fullscreen, borderless, alt-tab and window problems with Arge
 
 # 1.8.9 fullscreen and window issues
 
-On 1.8.9, Argentum and Pylon handle the game window. The fullscreen mode is set in **Video Settings > Fullscreen Mode** or **OneConfig > Argentum > General > Fullscreen Mode**. Since Argentum 1.1.1, **Borderless** is the default.
+On 1.8.9, Argentum and Pylon handle the game window. The fullscreen mode is set in **Video Settings > Fullscreen Mode** or **OneConfig > Argentum > General > Fullscreen Mode**. **Borderless** is the default.
 
 For crashes when entering fullscreen, see [1.8.9 crashes](legacy-crashes.md).
-
-## Crashes or hangs with NVIDIA ShadowPlay
-
-Argentum 1.1.0's default "overhanging" borderless mode breaks ShadowPlay capture.
-
-### Solution
-
-Update Argentum to 1.1.1 or newer (OneClient: restart the launcher). Borderless is the default there.
 
 ## Alt-tab goes black, "Borderless" acts like exclusive fullscreen (NVIDIA)
 
@@ -48,7 +40,7 @@ A fix is coming in the Pylon release after 0.3.2. Update when it is out.
 
 Pylon ignores Essential's **Windowed Fullscreen** handling, so the window keeps its title bar or goes back to the old size after F11.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Fixed in ForgeCompat 1.1.12. Update (OneClient: restart the launcher).
 
 ## Hazy or washed-out picture, screenshots look fine
 
@@ -62,4 +54,18 @@ FPS roughly halved, or lower than OptiFine. Seen on NVIDIA Optimus laptops and A
 
 ### Solution
 
-A fix is coming in the Pylon release after 0.3.2. It only uses window alpha when needed. Update when it is out.
+Pylon 0.3.3 only uses window alpha when needed. Update (OneClient: restart the launcher). Still low? Open a support ticket with your latest.log and a spark profile.
+
+## External CPS limiter does nothing in game (1.8.9, Windows)
+
+A separate CPS limiter program works in the inventory but not while playing. Pylon reads mouse buttons directly from the mouse, so the program cannot block them.
+
+### Solution
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+## The game does not close while it is loading (1.8.9)
+
+The X button and Alt+F4 do nothing until loading is done.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

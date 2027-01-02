@@ -28,6 +28,16 @@ HyBedWars **Height Overlay** (on by default) darkens blocks at the map's height 
 
 Large dark see-through shapes in the empty sky at the height limit are a bug in the same overlay. Known bug, being fixed.
 
+## HyBedWars: the height overlay does not show on 4v4 maps
+
+The height list HyBedWars and Hytils use has no entry for Cryptic, Frost, Gardens, Lions Temple, Picnic and Ruins. They are being added. No mod update is needed: once they are in, restart the game to get them.
+
+## HyBedWars: bed colors are wrong on Treenan or Gingerbread Town
+
+The bed list HyBedWars uses had no entry for these maps. They were added on December 31, 2026. Restart the game to get them. No mod update is needed.
+
+Still wrong, or wrong on another map? Open a support ticket with the map name and a screenshot of each bed.
+
 ## ChatBlock does not block a message
 
 Each ChatBlock list entry is a regex that must match the whole message, not just part of it. A bare name only blocks a message that is exactly that name. Wrap it like `.*Name.*` to block any message that contains it.
@@ -35,6 +45,8 @@ Each ChatBlock list entry is a regex that must match the whole message, not just
 ## Mouse wheel moves item tooltips, or tooltips scroll by themselves
 
 The Tooltip Scroll mod does this on purpose. Use its keybinds instead of the wheel.
+
+In the creative inventory, scrolling the item list also moves the tooltip, until it is off the screen. Fixed in Polydium 1.5.4. Update (OneClient: restart the launcher).
 
 ## Extra info in tooltips
 
@@ -68,12 +80,6 @@ PVP Optimizer adds these on purpose. Turn them off in its settings, or remove it
 
 HQ Tiers rebuilds the whole chat history each time it fetches tier data (about 300 ms stutters). Turn off its "chat stats" setting.
 
-## Hypixel text colours switch back to vanilla colours (Tekst)
-
-Tekst's **String Quads** option bakes text colour into a texture, so the Hypixel pack's text shader cannot recolour it.
-
-Fixed in Tekst 2.2.0. Update (OneClient: restart the launcher).
-
 ## SkyBlock: left click acts like middle click in chests
 
 LegacySkyblock's **Middle Click GUI Items** exclude list only matches English chest titles. In other languages, island chests are not excluded. Turn the option off, or switch the game language to English.
@@ -104,7 +110,9 @@ Their shutdown threads are slow. Harmless. Wait or close the window.
 
 ## Game freezes when leaving a Flashback replay
 
-Flashback finishes work on exit. Wait, it recovers after a short time.
+Flashback finishes work on exit. A short freeze is normal, so wait first.
+
+If it never recovers and stays on "Saving worlds": Fixed in Polydium 1.5.0. Update (OneClient: restart the launcher).
 
 ## Skyblocker or SkyHanni features missing on 26.3
 
@@ -125,3 +133,41 @@ Dynamic FPS **Run garbage collector** (off by default) forces a full garbage col
 The AutoReconnect mod (arrf) skips timeouts by default, with or without PolyPlus. You only get its manual Reconnect button.
 
 In Mod Menu, open AutoReconnect > Conditions and remove `disconnect.timeout` from **Condition Keys**.
+
+## Show player stats in chat when a Bed Wars game starts
+
+The Mellow mod (1.8.9, on Modrinth) can do this. Turn on Stats > **Print Stats to Chat**. **Minimum BedWars FKDR** limits it to strong players.
+
+## Clear water does not work on servers (Sodium Extra)
+
+Sodium Extra only changes water fog in singleplayer and on servers that allow it. This is intended.
+
+## Walking turns a chest tracker on and off (MaLiLib)
+
+MaLiLib's `enableChestDataTracker` hotkey is bound to W. It has no key by default. Open MaLiLib's hotkey settings and clear it.
+
+## Sword stays low while using riptide with a trident in the offhand
+
+Vanilla also raises the sword. Debugify's MC-127970 fix only moves the hand that holds the trident. To get the vanilla look, turn off MC-127970 in Mod Menu > **Debugify** > **Basic Fixes** and restart the game.
+
+## Hide Foliage leaves flowers (Render Tweaks)
+
+**Hide Foliage** only covers grass-like plants, such as grass and ferns. This is how the option works.
+
+## SkyBlock: the amount you type on a sign is not used
+
+Clicking **Done** sometimes does nothing, for example when withdrawing from the bank. Seen on 26.3. When the click closes the sign, Polydium can also count it as a use click in the world. It happens if your use key is the left mouse button. Pressing Escape also submits the sign and does not have this problem.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Can I get banned for Favorita?
+
+We know of no bans for it. When a shift-click would hit a locked slot, Favorita replaces it with several normal clicks in the same tick, which a strict server could notice. The server's own rules decide what is allowed.
+
+## Shine: fog and mist do not show
+
+Shine's fog and mist are particles. With Minecraft's **Particles** video setting on Minimal, none of them show, and on Decreased only some do. Set it to All.
+
+## Clicking a chat message such as [ACCEPT] does nothing
+
+A mod that rewrites chat, for example to shorten ranks or channel names, can turn the message into plain text and remove its click action. Check the mods you added yourself. If you make the mod, edit each part of the message and keep its style instead of building a new message from `getFormattedText()`.

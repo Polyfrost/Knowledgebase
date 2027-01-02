@@ -8,7 +8,7 @@ Answers to common questions about Polydium, Argentum and the other rendering mod
 
 ## Switch between Vulkan and OpenGL
 
-Polydium has its own Vulkan renderer on 1.8.9 and on 1.21.11 and newer.
+Polydium has its own Vulkan renderer on 1.8.9 and on 1.21.11 and newer. For 1.8.9, see "Vulkan on 1.8.9" below.
 
 1. Open **Video Settings > General > Graphics API**.
 2. Pick **Vulkan** or **OpenGL**.
@@ -20,7 +20,34 @@ Notes:
 
 * Vulkan is available on 1.8.9 and on 1.21.11 and newer. 1.21.1 only has OpenGL.
 * Polydium switches NVIDIA GPUs to Vulkan on its own. If Vulkan gives you problems, open a support ticket with your latest.log.
+* On 1.21.11 and 26.1, the **Graphics API** option is missing when a mod that does not work with Polydium's Vulkan is installed: Photonics, Modern UI, Longview, Physics Mod or Distant Horizons 2.x. Sodium 0.9.0 and 0.9.1 hide it too. The game then uses OpenGL. An update that keeps the option visible and names the mod is being worked on.
 * Do not install VulkanMod to get Vulkan. See [Crashes](modern-crashes.md#game-wont-launch-with-vulkanmod-installed).
+
+## Vulkan on 1.8.9
+
+Polydium 1.5.0 for 1.8.9, released on December 28, 2026, adds an experimental Vulkan renderer. OneClient gets it with a bundle update, so restart the launcher to check for it.
+
+* It turns on by itself on Apple silicon and on computers with a dedicated graphics card.
+* The game goes back to OpenGL if Vulkan can't start.
+* Polydium 1.5.1 for 1.8.9 sends every frame to the display and lets the graphics driver drop the extra ones.
+* To choose it yourself, use **Graphics API** on the Polydium page in Video Settings.
+
+If something looks wrong or crashes, open a support ticket with your latest.log.
+
+## Draw entities only up to a distance (1.8.9)
+
+Polydium 1.5.0 for 1.8.9 adds an **Entity Distance** slider on the Polydium page in Video Settings. It goes from 8 to 120 blocks and starts at the vanilla distance.
+
+## New performance options in Polydium 1.6.0 (1.8.9)
+
+They are in Video Settings and all off by default. Update (OneClient: restart the launcher).
+
+* **Display Decoupler**, with settings for shown frames and input polls. It ignores the FPS limit while it is on. It does not make fake frames. It can skip some drawing on frames your monitor never shows, so those frames cost less.
+* **No Pause Between Frames**, **Read the Clock Once** and **Only Send Changes**.
+* How often lighting, the debug screen, the tab list and the sidebar update.
+* Toggles for sky, clouds, weather, particles and name tags, and an FPS counter.
+
+Polydium 1.6.0 also fixes a memory leak on Vulkan each time shaders load again, for example after you change resource packs.
 
 ## Where are the Polydium settings?
 
@@ -37,13 +64,13 @@ Notes:
 
 * **Iris** shader packs work on Vulkan on 1.21.11 and newer, with Iris installed. On 1.21.11, 26.1 and 26.2 this needs Polydium 1.5.0. Update (OneClient: restart the launcher).
 * **Beryl** shaders need VulkanMod and cannot run on Polydium's Vulkan renderer. Use Iris shaders instead.
-* **Voxy** does not render on Polydium's Vulkan backend yet. Support is in progress. Switch the Graphics API to **OpenGL** while using Voxy.
+* **Voxy** does not render on Polydium's Vulkan backend yet. Support is in progress.
 
 ## F3 shows "T0: Fallback" on NVIDIA (OpenGL)
 
 On 26.3, vanilla turns off persistent buffer mapping on all NVIDIA OpenGL drivers, so Sodium uses its fallback path. This is expected.
 
-To change it, turn on **NVIDIA Persistent Buffers** in the Polydium settings (Polydium 1.4.38 and newer) and restart. F3 then shows "Mapped". It is off by default because it causes lag spikes on some setups, and the FPS gain on Windows was small in testing.
+To change it, turn on **NVIDIA Persistent Buffers** in the Polydium settings and restart. F3 then shows "Mapped". It is off by default because it causes lag spikes on some setups, and the FPS gain on Windows was small in testing.
 
 ## `/polydium gpuprofile` command is missing
 
@@ -52,6 +79,12 @@ The GPU profiler is off by default. Add this to the instance's JVM arguments, re
 ```
 -Dpolydium.gpuProfiler=true
 ```
+
+## F3 shows GPU usage near 99% on Vulkan (1.21.11 and 26.1)
+
+The number is wrong. On Vulkan it is based on CPU time, so other tools can show a much lower GPU usage at the same moment.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Change the HUD FPS on 1.8.9 Polydium
 
@@ -80,11 +113,17 @@ Your own cape only shows if your account owns an OptiFine cape.
 
 ## Can't find Shader Packs on 1.8.9
 
-Newer PolyPlus versions (after 2.5.4) add a **Shader Packs** page to the OneClient settings when Cera is installed. Restart the launcher to update.
+Go to **Options > Shader Packs**, or the **Shader Packs** tab in Video Settings. It only shows when Cera is installed.
 
 ## Armor is invisible on 1.8.9
 
 The Argentum setting **Equipment > Armor** is off. Turn it back on.
+
+## Custom sky from a pack does not show (1.8.9)
+
+* **The sky is one flat color:** open Video Settings, go to **Environment** under Argentum Extras, turn on **Sky** and press **Apply**. Turning it off also hides pack skies.
+* **You see the vanilla sky:** turn on **Custom Sky** in Cera's **Colors** page.
+* **PolyTime is on:** some packs have no sky for a few minutes around sunrise, and PolyTime's first preset is in that time. Pick another time in PolyTime.
 
 ## Custom sky disappears in rain or snow (1.8.9)
 
@@ -102,8 +141,20 @@ The server spawns a lightning bolt as a kill effect, and lightning brightens the
 
 ## Hide a fishing bobber hooked onto you
 
-Update RenderTweaks to 2.3.0 or newer (1.21.11 and 26.1 to 26.3), then turn on **Render Tweaks > Fishing Bobber > Hide Bobbers Hooked On You**.
+On 1.21.11 and 26.1 to 26.3, turn on **Render Tweaks > Fishing Bobber > Hide Bobbers Hooked On You**.
 
 ## Keep Vulkan when you also play 1.8.9
 
-If 1.8.9 and a modern version share the same `.minecraft` folder, launching 1.8.9 rewrites `options.txt` and Polydium falls back to OpenGL. Use a separate game folder for 1.8.9 and for modern versions.
+If 1.8.9 and a modern version share the same `.minecraft` folder, launching 1.8.9 rewrites `options.txt`. Minecraft 26.2 and newer can then go back to OpenGL. Pick Vulkan again in the settings when that happens.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Tab as a hotbar key swaps the wrong slot (26.4)
+
+With a hotbar or offhand key bound to Tab, an arrow key, Enter or Space, pressing it over an item swaps the helmet or first slot instead.
+
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
+
+## Turn off randomly rotated blocks (1.8.9)
+
+Cera's **Natural Textures** turns blocks such as end stone in different directions, and it is on by default. To make every block face the same way, go to Video Settings > World and turn off **Natural Textures**.

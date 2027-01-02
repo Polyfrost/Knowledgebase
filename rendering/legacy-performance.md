@@ -8,9 +8,11 @@ If FPS dropped after a Pylon update, see [1.8.9 fullscreen and window issues](le
 
 ## Motion blur costs a lot of FPS
 
-PolyBlur's default Hybrid blur ran about 6 full-screen passes every frame on 1.8.9, even when standing still. It hurts most on integrated GPUs (one Intel iGPU went from 620+ to about 320 FPS).
+PolyBlur's default Hybrid blur ran about 6 full-screen passes every frame on 1.8.9, even when standing still. It hurt most on integrated GPUs.
 
-Known bug. Fixed in the next PolyBlur update. Restart the launcher once it is out.
+PolyBlur 2.2.13 needs much less work and skips the motion pass while the camera is still. Update (OneClient: restart the launcher).
+
+Still losing a lot of FPS? Open a support ticket with your latest.log and a spark profile so we can track it.
 
 ## Low FPS on older Intel integrated graphics from the HUD (1.8.9)
 
@@ -32,25 +34,11 @@ When the GPU is the limit, Argentum waits for the GPU after reading mouse input,
 
 Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
 
-## Input lag and low FPS in lobbies full of maps
-
-Argentum 1.1.0 drew item frame maps one by one.
-
-### Solution
-
-Fixed in Argentum 1.1.1. Update (OneClient: restart the launcher).
-
-## World load freezes for a long time at high view distance
-
-Vanilla loads all chunks at once after a view distance change, and Sarcio dropped terrain it had loaded ahead.
-
-### Solution
-
-Known bug. Fixed in the next Sarcio update. Restart the launcher once it is out.
-
 ## World load stalls while new terrain generates
 
-Singleplayer worlds on 1.8.9 can load slowly where terrain is not generated yet. A Sarcio bug. Known bug, being fixed.
+Singleplayer worlds on 1.8.9 can load slowly where terrain is not generated yet. A Sarcio bug.
+
+Fixed in Sarcio 1.2.2. Update (OneClient: restart the launcher).
 
 ## 0 FPS after a server resource pack downloads (1.8.9)
 
@@ -59,3 +47,21 @@ Seen on servers whose pack has many CIT lore rules (for example Hyleria). The ga
 ### Solution
 
 Known bug, being fixed. Open a support ticket with your latest.log.
+
+## Game freezes near a firework (1.8.9)
+
+A spark profile or thread dump shows `FireworksEntity.tick` and `Level.getCollisions`. In 1.8.9 a firework speeds up every tick until the server removes it. If it is never removed, the game checks more and more blocks until it hangs.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Much lower FPS with High DPI on (macOS, 1.8.9)
+
+High DPI draws many more pixels, and the Vulkan renderer also copied every frame once more than needed.
+
+Polydium 1.6.1 for 1.8.9 skips most of that copying when VSync is off, so High DPI costs less FPS. Update (OneClient: restart the launcher).
+
+## The game freezes the first time you press Tab in a full lobby (1.8.9)
+
+Minecraft 1.8.9 reads every saved player skin from disk at once to draw the heads in the tab list.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

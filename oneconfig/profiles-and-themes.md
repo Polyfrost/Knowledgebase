@@ -22,7 +22,9 @@ Open the Profiles page, open the header menu, choose **Import profile...** and p
 
 ## Keybinds reset when switching profiles (1.8.9)
 
-Switching profiles did not refresh the Minecraft binding of OneConfig keybinds. A fix is coming in the next OneConfig release.
+Switching profiles does not refresh the Minecraft binding of OneConfig keybinds.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## A custom theme in custom-themes.json disappears or edits are lost
 
@@ -35,3 +37,9 @@ Only 8-digit `#AARRGGBB` colors and `"v":1` are accepted. Bad entries are skippe
 * Restart the game after editing the file.
 
 A fix that also accepts `#RRGGBB` is coming in a OneConfig update.
+
+## An option takes its value from the previous profile
+
+If a profile has no saved value for an option, for example because a mod added it later, the option kept the value of the profile you used before. It gets its default instead after the update.
+
+Known bug. Fixed in the next OneConfig update. Restart the launcher once it is out.

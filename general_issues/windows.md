@@ -57,3 +57,11 @@ Windows took about 11 seconds to look up the server address.
 ### Solution
 
 Change your DNS server.
+
+## Vulkan crash in `vkDestroySwapchainKHR` (Wondershare DemoCreator)
+
+The game crashes on Vulkan in `vkDestroySwapchainKHR`, also without Polydium. Wondershare DemoCreator leaves a Vulkan capture layer behind, even after it is closed or uninstalled.
+
+### Solution
+
+Delete the `C:\ProgramData\Wondershare DemoCreator 8\CaptureGameHook2` folder (the version number may differ), then restart the game.

@@ -31,11 +31,13 @@ The saved crosshair config is bad. In the crosshair settings, click reset to def
 
 ## Enemy crosshair never shows in Minemen duels
 
-The server puts both duel players on one team, so PolyCrosshair treats the opponent as a friend. Known bug. Fixed in the next PolyCrosshair update (after 2.0.14). Restart the launcher once it is out.
+The server puts both duel players on one team, so PolyCrosshair treated the opponent as a friend.
+
+Fixed in PolyCrosshair 2.1.0. Update (OneClient: restart the launcher). Delete any PolyCrosshair test jar you added by hand. If it still happens, open a support ticket with your latest.log from a Minemen match.
 
 ## Resource pack crosshair has a black square behind it (1.8.9)
 
-PolyCrosshair drew the pack's crosshair without blending it. Known bug, being fixed. Open a support ticket with the name of the pack.
+PolyCrosshair drew the pack's crosshair without blending it. This can happen even with PolyCrosshair turned off, if **Customize Vanilla Crosshair** is still on. Known bug, being fixed. Open a support ticket with the name of the pack.
 
 ## Much lower FPS with PolyCrosshair
 
@@ -44,3 +46,47 @@ PolyCrosshair decoded the crosshair image again every frame. On a fast PC this c
 ### Solution
 
 Fixed in PolyCrosshair 2.0.14. Update (OneClient: restart the launcher).
+
+## Where did Invert Colors go?
+
+PolyCrosshair 2.1.0 replaced it with **Blending**. Turn Blending on and set **Blend Mode** to **Invert** for the vanilla look. Opacity now works with it too.
+
+## Friendly crosshair does not show on villagers, golems or axolotls
+
+Fixed in PolyCrosshair 2.1.1. Update (OneClient: restart the launcher).
+
+## Undo and Redo buttons stay grey in the crosshair editor
+
+Fixed in PolyCrosshair 2.1.1. Update (OneClient: restart the launcher).
+
+## Ready-made crosshairs
+
+PolyCrosshair 2.1.1 adds 56 presets, including see-through ones. Update (OneClient: restart the launcher).
+
+## Stuck on the loading screen and packs turned off with VulkanMod (1.21.1)
+
+Known bug. Fixed in the next PolyCrosshair update. Restart the launcher once it is out.
+
+## OneConfig keybinds stop working after a server switch
+
+If the server moves you while your mouse is over the crosshair editor, OneConfig keybinds, including the menu key, stop working.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it. To get them back, open OneConfig with `/oneconfig` or its pause menu button.
+
+## Attack indicator disappears with Crosshair Addons
+
+It happens with **Customize Attack Indicator** on, as soon as Crosshair Addons shows an icon below the crosshair, such as its elytra icon.
+
+Known bug. Fixed in the next PolyCrosshair update. Restart the launcher once it is out.
+
+## Crosshairs from the old Forge version are missing or stretched
+
+PolyCrosshair 2 does not load designs saved by the old 1.8.9 Forge version (1.0.x). Its **Export** button copied an image, and the new editor's Paste only takes text. A saved crosshair can also look stretched if you click it while **Grid Size** is not the one it was made on.
+
+An update will import the old designs from your OneConfig folder, so keep that folder.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Set a different scale for each crosshair
+
+In PolyCrosshair 2, the scale is set per tab, such as General or Enemy. The old version saved one for each design. A scale for each crosshair is being added back.

@@ -41,14 +41,6 @@ More RAM does not add FPS. Setting it close to your total system RAM makes the P
 * **8 GB Macs (M1/M2):** set RAM to 3072 MB and keep JVM arguments empty. 4 GB leaves too little for the GPU and system. Older installs may still have a 4096 MB default saved.
 * **4 GB PCs:** set the instance max memory to about 1500 MB and close the browser and other apps. The full 26.3 pack needs about 3 GB on its own. Do not set a very low custom max heap.
 
-## Very high RAM use or freezes everywhere
-
-Older launchers used the ZGC garbage collector, which took the whole heap, and froze PCs that had little free RAM.
-
-### Solution
-
-Fixed in OneClient 2.12.1. Update (OneClient: restart the launcher). The launcher now caps the heap and picks G1 on PCs with little free RAM. Do not add custom JVM flags. Close other heavy apps to free RAM.
-
 ## Launcher memory keeps growing, huge `cluster-output.log`
 
 Flashback Extras 1.3.3 is broken on Flashback 0.50 and spams an `EditorStateMixin` error every tick. The log grows to gigabytes and the launcher keeps it in memory.
@@ -56,6 +48,10 @@ Flashback Extras 1.3.3 is broken on Flashback 0.50 and spams an `EditorStateMixi
 ### Workaround
 
 Remove Flashback Extras until it is updated. Delete the huge `cluster-output.log` in the instance folder.
+
+## Launcher uses all memory on startup
+
+Fixed in OneClient launcher 2.16.1. Restart the launcher to update it.
 
 ## Keyboard and mouse freeze together for a moment (1.21.11)
 
@@ -83,3 +79,71 @@ Spark comes with OneClient. Do not add a second spark jar. If `/sparkc` says `No
 3. Run `/sparkc profiler stop` and send the link from chat.
 
 If the link does not load, stop with `/sparkc profiler stop --save-to-file` and send the `.sparkprofile` file from `config/spark`. See also [Spark logs](../diagnosing_issues/spark.md).
+
+### The profile fails with `Timestamp delta cannot be represented as uint32`
+
+A bug in spark on 1.8.9 and on 26.1 and newer. Every profile fails for up to an hour after it happens. Restart the game and make the profile again.
+
+## Slow start on weak CPUs (1.21.1 and 1.21.11)
+
+StackDeobfuscator, which makes crash reports readable, builds its name cache while mods load. On a 2-core CPU this can add about 20 seconds to startup.
+
+Known bug, being fixed. Open a support ticket with your latest.log.
+
+SmartSearch also loads its search model during startup, which can add a minute or more on a slow PC. SmartSearch 1.2.3 opens its search index in the background, so the start is shorter. Update (OneClient: restart the launcher). It still loads the model at every start.
+
+OneConfig also rebuilds its settings search many times while the game starts, which keeps a slow CPU busy for a minute or two. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Regular lag spikes when Mojang's servers are slow or blocked
+
+The game fetches Mojang's server block list. When that fails, it retries on the render thread, so every retry freezes the game for a moment. Common on networks that block or slow Mojang's hosts.
+
+Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
+
+## The launcher uses more and more RAM
+
+The launcher keeps every image it has shown in memory for an hour, for example while you browse mods.
+
+Known bug, being fixed. Open a support ticket with your launcher log.
+
+## Launcher image cache uses gigabytes of disk space
+
+The launcher never deleted images you saw while browsing. Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out. It then keeps the cache under 512 MB.
+
+## The lobby stays in memory after you use an emote
+
+PolyPlus can keep an old world or the lobby in RAM after you join another world.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The last world stays in memory after you leave it
+
+PolyHitbox and EvergreenHUD can keep the old world in RAM until you join another one. On 1.8.9, OverflowAnimations does this too.
+
+Known bug. Fixed in the next update of each of these mods. Restart the launcher once they are out.
+
+Polydium did this too on 26.1 and newer. Fixed in Polydium 1.5.4. Update (OneClient: restart the launcher).
+
+## More RAM use than expected in singleplayer (26.3 and newer)
+
+Polydium keeps memory for world generation after new chunks stop generating, also after you leave the world. This is only part of the higher RAM use on 26.4.1.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## An instance still uses an old default amount of memory
+
+Older launcher versions copied the default memory into each instance. If the default was lowered later, those instances keep the old number, which can be too much for a PC with little RAM. Press reset on the instance's Memory setting to use the launcher's own value.
+
+A note in the launcher that points this out is being added.
+
+## The game lags in a language other than English
+
+Seen with Turkish on a 2-core CPU. SmartSearch has to prepare the translated settings text for its search, which likely keeps one CPU core busy for a long time.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Mods with pictures in their settings use memory all the time
+
+OneConfig reads the settings of mods that use YACL, and their preview pictures then stay in memory until you close the game. In the OneClient pack this is about 25 MB of RAM and 25 MB of video memory, mostly from Zoomify.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
