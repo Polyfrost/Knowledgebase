@@ -110,7 +110,7 @@ The lobby is not drawn for a moment while the game loads the world settings. Har
 
 ## Cooldown box, timers or waypoints from the server (Apollo)
 
-Some servers, such as PvPHQ, send their own cooldowns, timers, waypoints and holograms through Lunar Client's Apollo API. PolyPlus 2.7.8 and newer draw them like Lunar does. An ender pearl cooldown box above the hotbar is one of these.
+Some servers, such as PvPHQ, send their own cooldowns, timers, waypoints and holograms through Lunar Client's Apollo API. PolyPlus 2.7.8 and newer draw them like Lunar does. An ender pearl cooldown box above the hotbar is one of these. On 1.8.9, waypoints such as a team rally point also need wWaypoints 0.9.3 or newer.
 
 Since PolyPlus 2.7.10, the cooldowns, timers and height limit are HUDs you can move in the HUD editor, and each Apollo feature has its own on/off setting.
 
@@ -279,3 +279,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## Get a sound instead of a popup for party invites
 
 Party invites always show a Join/Decline popup for now. A setting to get a sound instead, or both, is being added.
+
+## Settings window looks too big on a small screen
+
+On a 1366x768 screen, text and rows in the in-game settings window are too large, so only a few fit. The server list, world list and resource pack windows have the same problem.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

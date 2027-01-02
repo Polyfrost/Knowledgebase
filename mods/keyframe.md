@@ -161,7 +161,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## `Could not install ffmpeg (request timed out)`
 
-Keyframe downloads ffmpeg to export videos. On a slow connection the download can run out of time.
+Keyframe downloads ffmpeg to export videos. On a slow connection the download can run out of time. If the connection breaks partway, the install fails too and the next try starts from zero.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it. Until then, you can install ffmpeg yourself and set its path in the Export tab under **More settings**.
 
@@ -273,7 +273,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 A fast drag jumps straight to the cursor instead of playing up to it. Dragging backward only shows about 4 pictures per second. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
-One drag also stops at the end of a clip. Let go and drag again to go on in the next clip. This is being fixed too.
+One drag also stops at the end of a clip. Let go and drag again to go on in the next clip. This is being fixed too. The preview can also turn black for a moment when it switches clips.
 
 When you drag forward, the preview could also stay on one picture until you slow down or let go. That part is fixed in Keyframe 1.1.0. Update (OneClient: restart the launcher).
 
@@ -371,11 +371,22 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## The game freezes when you delete a clip
+
+After you press Delete, the editor can stay frozen for 10 seconds or more. Seen on 1.21.11 on an old PC.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Name & Skin Changer names are missing in a replay
+
+Replays show the real names and skins. Name & Skin Changer forgets its changes when you leave the world, and it does not save them in the recording. This needs an update of that mod.
+
 ## Fixed in Keyframe 1.1.0
 
 Update (OneClient: restart the launcher).
 
 * **Exports of clips that start partway into a recording are out of sync.**
+* **The end of a clip shakes in an exported video.** Export the video again after you update.
 * **A server resource pack that was removed during the recording stays on when you watch it back.** Custom models from server plugins such as Nexo can also be missing.
 * **Editor shortcuts trigger while you type, for example when you rename a project.**
 * **Long descriptions and tooltips in the editor are cut off.**

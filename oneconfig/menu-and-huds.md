@@ -301,3 +301,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## Font weights such as Thin or Black change nothing
 
 The Minecraft font only has one weight. Pick a font with more weights, such as Poppins. The next OneConfig update grays out weights the font does not have.
+
+## The game minimizes after you pick a file (exclusive fullscreen, Windows)
+
+The file window takes the focus, so Windows minimizes the game, and your clicks then land outside it. Click the game in the taskbar to go back. It happens on 1.8.9, 1.21.1 to 26.2 and 26.4.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

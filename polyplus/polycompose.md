@@ -76,3 +76,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Seen on 26.3 with OpenGL and a mod that adds chroma text. It can happen on 26.2 and newer when you open the OneConfig menu.
 
 The bug is in the mod that adds the chroma text: it moves to its next buffer several times per frame instead of once. Update that mod. If it has no fix yet, remove it and report the crash to its developer.
+
+## Mod cards or menus flash with blue, yellow or red boxes
+
+This is most likely PolyCompose's debug option **Flash redrawn areas**. It marks the parts of a menu that were just drawn again. It is off by default, but stays on after a restart once you turn it on.
+
+Run `/polycompose profiler off`. If the boxes still show, open a support ticket with your latest.log and a screenshot.

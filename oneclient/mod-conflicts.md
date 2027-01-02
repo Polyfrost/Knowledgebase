@@ -45,11 +45,12 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Vivecraft with Iris on Vulkan (1.21.11 and 26.1) | Crash at startup that names `LevelRendererAccessor` | A Polydium bug. Known bug, being fixed. Open a support ticket with your latest.log. |
 | Voxy 0.2.16-beta (1.21.11) | The game does not start and says Voxy needs an older Sodium | OneClient ships Sodium 0.8.15, and this Voxy version only accepts up to 0.8.12. Known bug, being fixed. Remove Voxy until then. |
 | Throwing Disc | Cannot join servers | Remove Throwing Disc. |
+| Xaero's Minimap added with Hotwire while the game runs (Vulkan, 1.21.11) | Crash when the minimap draws | Fixed in the Hotwire 0.9.8.3 betas. Update (OneClient: restart the launcher). |
 | Snowy Spirit or Supplementaries (1.21.1 and 26.1.2) | Crash when the game starts, `VoxelVolumeApi` in the crash report | They need a newer Polytone than the one OneClient ships. Known bug, being fixed. Open a support ticket with the crash report. |
 | Flashback added with Hotwire while the game runs (26.1.2 and newer) | Crash when you open a replay, `NullPointerException` in ModernFix | Restart the game once after you add Flashback. A ModernFix fix is being made. |
 | Text Customiser with Polydium or Tekst 1.0.0 (1.21.1) | Text and text shadows have the wrong colors | Known bug, being fixed. Open a support ticket with your latest.log. |
 | Essential (Forge mods on 1.8.9) | The game does not start when Essential cannot download itself | Check your internet connection and start the game again. Known bug, being fixed in ForgeCompat. Open a support ticket with your latest.log. |
-| Hybrid Birds 1.3.4 (1.21.11) | Crash with `Unable to find model file hybrid_birds:entity/seagull/baby_seagull` | The mod has no model for baby seagulls, so the game crashes when one is on screen. Remove Hybrid Birds until it is fixed. |
+| Hybrid Birds 1.3.4 | Crash with `Unable to find model file hybrid_birds:entity/seagull/baby_seagull` | The mod has no model for baby seagulls, so the game crashes when one is on screen. The developer has fixed it, but no version with the fix is out yet. Remove Hybrid Birds until then. |
 | BuildPrint 0.6.0 (1.21.1 and newer) | PolyPlus features that servers control do not work | Both mods use the same server channel. Known bug, being fixed. Open a support ticket with your latest.log. |
 | Mercurizer | Its startup benchmark and integrated graphics warning never show | They only start from Minecraft's own title screen, which PolyPlus replaces. Known bug, being fixed. Open a support ticket with your latest.log. |
 | Respackopts with Pack Folders (older than 26.3) | Clicking Resource Packs does nothing | Known bug, being fixed. Open a support ticket with your latest.log. |
@@ -106,7 +107,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | Voxy 0.2.20-beta (26.3) | Lobby falls back to the vanilla menu, worlds fail to load, `MixinTransformerError` on Sodium `DefaultChunkRenderer` | Disable Voxy until a version for the new Sodium (0.2.21+) is out. |
 | Devonian 1.37.9 | Crash entering SkyBlock dungeons, `Cannot dereference handle with no underlying resource` | Disable Devonian until a fixed version is released. |
 | Time & Weather Changer with wWaypoints | `NullPointerException` in `wwaypoints$openSneakSettings` when opening Time & Weather Changer settings | Remove Time & Weather Changer and use PolyTime and PolyWeather instead. |
-| Cosmetica | `NoSuchElementException` in `onSubmitNametag` | Remove Cosmetica. |
+| Cosmetica with PolyNametag (1.21.11 and newer) | `NoSuchElementException` in `onSubmitNametag`, often next to a mannequin or when you open your inventory | Known bug, being fixed in PolyNametag. Open a support ticket with the crash report. If you cannot play until then, remove Cosmetica. |
 | Mine Frame Gen | `Cannot configure a surface while it is acquired` | Remove Mine Frame Gen. |
 | Frostbyte Improved Inventory | Crash on shulker tooltip (`NullPointerException`) | Remove it. |
 | Sodium LOD Renderer Fixer with Bobby | Crash | Remove one of them. |
@@ -133,7 +134,7 @@ Hotwire may turn off the crashing mod instead of letting the game crash. See [Ho
 | mc-armor-hud, Armor Durability HUD | FPS loss | These read their config file from disk every frame. Known incompatibility, being looked at. Open a support ticket with a spark profile. EvergreenHUD's Armor HUD does the same job. |
 | bauloo_styles | FPS spikes in a custom pack (12-26% of the render thread) | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | rimulib 1.3.4 with Zoomify | Zoom does nothing | A bug in rimulib that needs a rimulib update. Known incompatibility, being looked at. |
-| Bobby | Freeze of about 300 ms when the server teleports you or you change arena | Reduced in Polydium 1.4.44. Update (OneClient: restart the launcher). Still freezing? Open a support ticket with a spark profile. |
+| Bobby | Freeze of about 300 ms when the server teleports you or you change arena | Reduced in Polydium 1.4.44. Update (OneClient: restart the launcher). On a slow disk it can still freeze when you join or change dimension, which is being fixed. Open a support ticket with a spark profile. |
 | Bobby with Dynamic Multi World on | FPS drops every few seconds | While it merges saved worlds, Bobby writes its whole world list again and again. Known bug, being fixed. Open a support ticket with a spark profile. |
 | Bobby with BactroMod | 1-2 second freezes | Known incompatibility, being looked at. Open a support ticket with a spark profile. |
 | Bobby with Hold That Chunk | Lower FPS on big packs | Known incompatibility, being looked at. Open a support ticket with a spark profile. |

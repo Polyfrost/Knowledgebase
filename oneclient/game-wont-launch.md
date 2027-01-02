@@ -40,6 +40,14 @@ Errors such as `Mod resolution failed`, `requires fabric-api`, `requires fabric-
 * **Copied mod without its dependency:** install the missing one, for example Fabric Language Kotlin.
 * **Mods for another Minecraft version:** remove them. Examples: a Hotwire build for 26.3 in a 26.2 instance, or the MacOS Input Fixes 1.21.11 build on 26.x. The launcher's crash dialog lists these.
 
+## The launcher keeps the wrong Fabric API version
+
+A 1.21.11 instance does not start because it loads a Fabric API made for 26.1, even after you add the right one again. If an instance has several copies of a mod, the launcher keeps the newest one and does not check its Minecraft version.
+
+Delete all copies of that mod from the instance, then add the one for your Minecraft version.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Mods switched off after updating mods in game
 
 Error: a missing dependency, for example `tekst requires polydium >=1.4.29`, after you updated mods in game with Hotwire.

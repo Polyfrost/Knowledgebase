@@ -369,7 +369,7 @@ The chat message comes back until you finish the setup once. Press the key it na
 
 ## Gnetum: chat is gone or the HUD is cut off with a fractional GUI scale
 
-Since Gnetum 4.8.0, HUD parts can be cut off or shifted, and chat can be invisible while it is closed. It happens with a fractional GUI scale such as 3.5, for example from Precise GUI Scale or GUI Slider. Whole numbers are fine. Seen on 1.21.11 to 26.4.
+Since Gnetum 4.8.0, HUD parts can be cut off or shifted, and chat can be invisible while it is closed. It happens with a fractional GUI scale such as 3.5, for example from Precise GUI Scale or GUI Slider. Whole numbers are fine. Seen on 1.21.11 to 26.4. The whole HUD can also sit too far to the top left.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
@@ -464,5 +464,11 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 ## spark shows your Windows user name in chat
 
 When spark cannot upload a profile, it saves a file and prints the full path in chat, for example `C:\Users\<name>\...`. Keep this in mind when you stream or share a screenshot.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Particle Core: "No Culling" hides almost all particles
+
+The option does the opposite of its name. This is a bug in Particle Core.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -30,7 +30,7 @@ It can go on after you leave the server if you used Keyframe, because of [a Keyf
 
 ## Pack turns itself off: `Could not find any texture` for `packed_packs.folderpack`
 
-`Could not find any texture .png for slot 'default' of minecraft:packed_packs.folderpack`. Packed Packs leaves `packed_packs.folderpack.json` files inside a pack, and Polytone then reads them as its own files.
+`Could not find any texture .png for slot 'default' of minecraft:packed_packs.folderpack`. Packed Packs leaves `packed_packs.folderpack.json` files inside a pack, and Polytone then reads them as its own files. A reload can then turn off every pack.
 
 ### Solution
 
@@ -41,6 +41,8 @@ Known bug, being fixed. Open a support ticket with your latest.log.
 Hoplite requires its pack, so you get disconnected when it fails to load. Items and other models can also turn black or look wrong with other packs that replace the item shaders.
 
 Fixed in Polydium 1.5.4. Update (OneClient: restart the launcher).
+
+On 26.2 with a Snapdragon PC (Adreno GPU), the pack can still fail on Vulkan and Hoplite kicks you. The log shows `VK_ERROR_UNKNOWN` for `minecraft:pipeline/gui_text`. Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Server HUD, minimap or icons missing or misplaced (26.3 and newer)
 
@@ -95,6 +97,8 @@ Yes. Moving a pack between lists in the Packed Packs screen only changes which l
 Servers whose resource pack has many large font textures can push VRAM over budget, which causes GPU spikes when chunks load. ImmediatelyFast keeps a large texture for every font page.
 
 On 1.21.11 to 26.2, ImmediatelyFast also rebuilds all fonts of a server's pack at full size when you leave that server or close a replay of it. If the GPU runs out of memory then, the game turns off your own resource packs. Turn them back on in the Resource Packs screen.
+
+Server packs with hundreds of fonts also use a lot of normal RAM. One pack took about 800 MB, which makes a PC with 8 GB freeze for seconds.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
