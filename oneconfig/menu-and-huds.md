@@ -307,3 +307,15 @@ The Minecraft font only has one weight. Pick a font with more weights, such as P
 The file window takes the focus, so Windows minimizes the game, and your clicks then land outside it. Click the game in the taskbar to go back. It happens on 1.8.9, 1.21.1 to 26.2 and 26.4.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The preview in a mod's settings looks uneven (1.8.9 and 1.21.1)
+
+One row and one column of pixels are thicker than the rest, which is easy to see in PolyCrosshair. Only the preview is wrong, not the crosshair in game.
+
+Known bug, being fixed.
+
+## A mod's card has no on/off switch
+
+OneConfig does not find the switch if the mod's config file has a different name than the mod.
+
+Known bug, being fixed. Open a support ticket and name the mod.
