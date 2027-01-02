@@ -10,7 +10,7 @@ You do not need to install a hit colour or hitbox mod. Hit colour is in Overflow
 
 ## BedWars, SkyWars and Duels stats in the tab list (1.8.9)
 
-You do not need to install a stats mod. HyInfo is in the 1.8.9 **QoL** bundle. On Hypixel it can show stars, FKDR and WLR in the tab list, and stars above name tags. Turn on what you want in its settings. It works in BedWars, SkyWars and Duels.
+You do not need to install a mod for stars. HyInfo is in the 1.8.9 **QoL** bundle. On Hypixel it can show BedWars stars, SkyWars stars and the Duels division in the tab list and above name tags. Turn on what you want in its settings.
 
 ## OneClient mods gone on a 1.21.10 instance
 
