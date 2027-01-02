@@ -42,7 +42,7 @@ Seen on DonutSMP and Minemen on 1.21.11 with both Flashback and Axiom installed.
 
 ### Solution
 
-OneClient does not include Flashback or Axiom. Remove one of them to join. A fix for Flashback is being made.
+OneClient does not include Flashback or Axiom. Remove one of them to join. A Polydium fix for Flashback's part is being made. With a lot of other mods you can still be over the server's limit after it.
 
 ## Kicked with a `map_item_data` decode error
 

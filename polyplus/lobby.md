@@ -63,7 +63,7 @@ A PolyPlus compatibility fix is in progress. Open a support ticket with your `la
 
 ## Lobby drawn in one corner or only part of the window, or heavy stutter
 
-The third-party RenderScale mod resizes the render targets. That breaks the lobby size and stalls slow integrated GPUs.
+The third-party RenderScale mod resizes the render targets. That breaks the lobby size and stalls slow integrated GPUs. With RenderScale 1.3.6 and older, the lobby is also drawn at your lower render scale and looks blurry.
 
 ### Solution
 

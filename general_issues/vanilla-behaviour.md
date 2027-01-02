@@ -58,6 +58,10 @@ The hood is painted on the skin's base head layer, not the hat layer, so it cann
 
 Vanilla void fog darkens the sky near the bottom of the world, for example on superflat.
 
+## Blue sky below the horizon (1.8.9)
+
+Vanilla draws a blue plane under you, which shows when you are low in the world. To hide it, open Options > Video Settings > Argentum Extras > Environment and turn off **Lower Sky**.
+
 ## Seeing through blocks from inside leaves (1.8.9)
 
 Vanilla leaf face culling. Inside a leaf block, the faces next to it are not drawn.
@@ -86,3 +90,7 @@ A Chinese (or other IME) input method is active. Vanilla does the same. Switch t
 ## Your own potion, firework or eating particles are missing
 
 **Particles** in Video Settings is set to **Minimal**, which stops these from spawning. Set it to **All**.
+
+## Barriers do not all show while you hold one
+
+Vanilla shows barrier markers at random spots around you, so some are always missing. A mod such as Visible Barriers shows all of them.

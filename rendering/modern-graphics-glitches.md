@@ -226,6 +226,12 @@ F2 screenshots are fully black. Seen on an Intel HD 2500 with 1.21.11 to 26.2.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
+## Water is see-through and lava is dark (old Intel graphics, OpenGL, 26.2)
+
+This is a Minecraft bug (MC-308593) that started in 26.2. Seen on an Intel HD 4000.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
 ## Parts of the world are missing in and around portals (Immersive Portals with Sodium)
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
@@ -243,3 +249,7 @@ Fixed in Polydium 1.5.4. Update (OneClient: restart the launcher).
 ## WikiRenderer pictures show mob shadows outside the area
 
 Fixed in Polydium 1.5.4. Update (OneClient: restart the launcher).
+
+## No Mojang logo while resource packs reload
+
+This is on purpose. Polydium's **Hide Reload Overlay** is on by default and hides the full loading screen. To get the logo back, turn it off in OneConfig > Polydium.

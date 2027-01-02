@@ -16,7 +16,7 @@ If you do add your own Java, pick the JDK's top folder (the one that contains `b
 
 ## The launcher does not find my own Java
 
-It can miss Java installed with Scoop on Windows, or with Homebrew or SDKMAN on macOS, and it ignores `JAVA_HOME` on macOS and Linux. Known bug, being fixed. You do not need your own Java: OneClient can install it for you.
+It can miss Java installed with Scoop on Windows, or with Homebrew or SDKMAN on macOS, which is being fixed. It also ignores `JAVA_HOME` on macOS and Linux, which is fixed in the next OneClient launcher update. You do not need your own Java: OneClient can install it for you.
 
 ## Game crashes at start because the managed Java is broken
 
@@ -38,7 +38,7 @@ The Java that OneClient installed is missing files. This happens after a PC clea
 
 Seen on 1.21.11, in compiled code or in `jvm.dll`. The launcher turns on compact object headers, and Java 25 has a bug with them that can corrupt the game's memory.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+This is a bug in Java 25 itself. Open a support ticket with your latest.log and the `hs_err_pid` file, so we can check that it is this bug.
 
 ## `Invalid maximum heap size: -Xmx4096M` (Windows)
 

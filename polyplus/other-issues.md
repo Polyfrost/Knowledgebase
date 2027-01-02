@@ -285,3 +285,13 @@ Party invites always show a Join/Decline popup for now. A setting to get a sound
 On a 1366x768 screen, text and rows in the in-game settings window are too large, so only a few fit. The server list, world list and resource pack windows have the same problem.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The sign editor opens with the pause menu camera
+
+You press Esc right after you place or click a sign. The sign editor then opens on top of the Spotlight pause menu, and the camera keeps looking at your player.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Hide message text in chat popups
+
+PolyPlus always shows the text of a new message in the popup. A setting that only shows who wrote to you is being made.

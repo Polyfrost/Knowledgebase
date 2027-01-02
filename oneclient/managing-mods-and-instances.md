@@ -106,12 +106,12 @@ Wait for the sync to finish. Launch turns back on by itself. If it does not, res
 * **Prism Launcher or Modrinth App:** use **Import instances** and pick the instance.
 * **Old resource packs show up after importing from Minecraft:** the import copies every pack in the vanilla launcher's `resourcepacks` folder, including ones you no longer use. Delete them from the instance's resource packs.
 * **Share an instance:** open the instance page > Share > save as file. Tick **Include settings** to export settings too. Import that file in the launcher.
-  * Share codes only work up to 50 MB (the launcher shows this as 52428800 bytes). For a bigger instance, use **Save as file**.
+  * Share codes only work up to 50 MB (the launcher shows this as 52428800 bytes until the next launcher update). For a bigger instance, use **Save as file**.
   * An export has mods, resource packs, shaders and settings, but no worlds. Copy the instance's `saves` folder by hand to move worlds, and the `xaero` folder to move Xaero's waypoints and maps.
 
 ### Imported pack keeps old versions of performance mods
 
-If the imported pack has its own copy of a mod that OneClient also ships (for example an old Sodium or ImmediatelyFast), OneClient does not replace it with its newer one. This can cause low FPS or missing fixes.
+If the imported pack has its own copy of a mod that OneClient also ships (for example an old Sodium or ImmediatelyFast), OneClient does not replace it with its newer one. This can cause low FPS or missing fixes. The game can also refuse to start, because the pack's old Fabric API or Entity Texture Features is too old for OneClient's mods.
 
 Known bug, being fixed. Open a support ticket with your latest.log.
 
@@ -242,7 +242,7 @@ Known bug, being fixed. Open a support ticket with your launcher log.
 
 It happens in instances with very many logs or schematics, because the launcher loads the whole list at once.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out.
 
 ## Play two instances at the same time
 

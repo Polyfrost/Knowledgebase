@@ -100,7 +100,7 @@ Happened with items that have more than about 21 million durability. Fixed in Ev
 
 ## A custom font does not change Keystrokes and other HUDs
 
-If you pick your own font, such as Nunito, in a HUD's Style tab, Keystrokes, Armor, Inventory, Clock, Direction, Media, Potion Effects and some other HUDs stay in the Minecraft font. The Minecraft and Poppins choices work. The bug is in OneConfig.
+If you pick your own font, such as Nunito, in a HUD's Style tab, Keystrokes, Armor, Inventory, Clock, Direction, Media, Potion Effects and some other HUDs stay in the Minecraft font. The Minecraft and Poppins choices work. The bug is in OneConfig. It also affects VanillaHUD. A font set in Global does not change HUDs that already have their own font.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 

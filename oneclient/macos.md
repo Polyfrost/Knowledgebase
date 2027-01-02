@@ -43,3 +43,9 @@ The game runs through Rosetta when the launcher picks an Intel (`x86_64`) Java t
 ### Solution
 
 Known bug, being fixed. Until then, open the launcher's **Settings > Java**, install an ARM64 (`aarch64`) Java 25, such as Azul Zulu 25, and use it for the instance.
+
+## Crash at startup in `NarratorMac.setDelegate`
+
+The game closes with `SIGSEGV` in `objc_msgSend`. macOS could not start its speech voice, and Minecraft's narrator does not check for that.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

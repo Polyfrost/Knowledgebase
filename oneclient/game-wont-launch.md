@@ -8,7 +8,7 @@ description: Fixes for OneClient games that crash on startup, hang, or fail with
 
 Open the instance (version) settings and run **Mod Diagnostics**. It tests your mods and names the one causing the crash. Also check [Known mod conflicts](mod-conflicts.md).
 
-After a Mod Diagnostics run, some mod keybinds can be back on their defaults. Known bug, being fixed. Set them again in Controls.
+After a Mod Diagnostics run, some mod keybinds can be back on their defaults. Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out. Until then, set them again in Controls.
 
 ## Fabric "Incompatible mods" after adding jars by hand
 
@@ -158,7 +158,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Seen with Forge 1.20.1. A library file is most likely damaged but still has the right size, so the launcher does not download it again.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out.
 
 ## Game will not launch, nothing obvious in the log
 

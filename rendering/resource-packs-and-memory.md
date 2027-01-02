@@ -110,11 +110,17 @@ Fixed in Polydium 1.5.1. Update (OneClient: restart the launcher).
 
 ## All packs turn off: `Could not resolve explicit texture` (Polytone)
 
-`Could not resolve explicit texture at location ...`, then `Caught error loading resourcepacks, removing all selected resourcepacks`. One pack has a Polytone colormap that points to a texture it does not contain. A reload in a world then turns off every pack. Seen on 1.21.11.
+`Could not resolve explicit texture at location ...`, then `Caught error loading resourcepacks, removing all selected resourcepacks`. One pack has a colormap that points to a texture it does not contain, for example an OptiFine `.properties` file without its image. A reload in a world then turns off every pack. Seen on 1.21.11.
 
 ### Solution
 
 Remove the pack that names the missing texture in the log, then turn the others back on. A Polydium fix that keeps the other packs on is being worked on.
+
+## Packs with Polytone sky shaders turn off or look wrong (Vulkan)
+
+On 26.2, packs such as Sunbathing Godrays are removed while loading, with `Unable to find shader defined uniform (CloudsEnabled)` in the log. On 1.21.11 and 26.1, the pack's shader can show wrong colours, or the game crashes with `Missing uniform`.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 
 ## Crash or packs turn off when you enable resource packs (Vulkan, integrated graphics)
 

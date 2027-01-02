@@ -33,7 +33,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 The launcher can keep your old name for up to a day after the change.
 
-Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out.
 
 ### OneClient shows a different name than my Xbox name
 
@@ -82,7 +82,7 @@ Sometimes only some downloads fail. The game can then close at launch because a 
 
 ### Solution
 
-Known bug, being fixed. Until then, open `https://cdn.modrinth.com` once in Microsoft Edge so Windows can fetch the certificate, install pending Windows updates, then restart the launcher. If it still fails, open a support ticket with your launcher log.
+Known bug. Fixed in the next OneClient launcher update. Restart the launcher once it is out. Until then, open `https://cdn.modrinth.com` once in Microsoft Edge so Windows can fetch the certificate, install pending Windows updates, then restart the launcher. If it still fails, open a support ticket with your launcher log.
 
 ## Black screen on first launch, `PKIX path building failed` in the log
 

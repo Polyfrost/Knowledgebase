@@ -121,3 +121,9 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Seen on Intel Iris Xe, where VulkanMod reached a high FPS sooner.
 
 Known bug, being fixed. Open a support ticket with your latest.log and a spark profile so we can track it.
+
+## Short freeze when you switch worlds or servers (OpenGL, 1.21.1 to 26.1)
+
+Sodium builds its terrain shaders again on every world switch. On an Intel HD 530 this took about half a second each time.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

@@ -37,7 +37,7 @@ Fixed in PolyCrosshair 2.1.0. Update (OneClient: restart the launcher). Delete a
 
 ## Resource pack crosshair has a black square behind it (1.8.9)
 
-PolyCrosshair drew the pack's crosshair without blending it. Known bug, being fixed. Open a support ticket with the name of the pack.
+PolyCrosshair drew the pack's crosshair without blending it. This can happen even with PolyCrosshair turned off, if **Customize Vanilla Crosshair** is still on. Known bug, being fixed. Open a support ticket with the name of the pack.
 
 ## Much lower FPS with PolyCrosshair
 

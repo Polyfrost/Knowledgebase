@@ -264,3 +264,15 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 Vanilla 1.8.9 draws standing legs slightly behind the body. Newer versions do not.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Miniature Shader does not work on Vulkan (1.8.9)
+
+Most of the pack fails to compile, so blocks and water look like they do without shaders. The pack has its own `round` function, which clashes with a built-in one.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## Armor on baby zombies is too dark (1.8.9)
+
+It happens when the baby zombie holds an item. Armor on wither skeletons is too bright for the same reason. Argentum lights these differently than vanilla.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.

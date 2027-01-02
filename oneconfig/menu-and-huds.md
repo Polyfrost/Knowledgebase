@@ -294,7 +294,7 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 ## A HUD moves after you switch fullscreen on or off
 
-Seen with text HUDs such as EvergreenHUD's CPS HUD.
+Seen with text HUDs such as EvergreenHUD's CPS HUD. A column of HUDs that are joined together can also move, or come apart after you restart the game.
 
 Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
 

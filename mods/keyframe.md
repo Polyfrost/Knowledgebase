@@ -381,6 +381,26 @@ Known bug, being fixed. Open a support ticket with your latest.log so we can tra
 
 Replays show the real names and skins. Name & Skin Changer forgets its changes when you leave the world, and it does not save them in the recording. This needs an update of that mod.
 
+## Placed blocks and key presses show late in a replay
+
+Placed and broken blocks can show 1 or 2 frames late in an exported video. Key presses in EvergreenHUD's Keystrokes can be up to a tick late, and a key can look stuck if you hid Keystrokes while recording.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it. The Keystrokes part will need a new recording.
+
+## Keyframe keys work while you type in Essential, on a sign or in a book
+
+Typing the letter of your clip key saves a clip. The recipe book search has the same problem.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+## The editor shrinks when a replay shows Essential's friends menu (1.21.11)
+
+Essential uses its own GUI scale, and the whole editor takes it over.
+
+Known bug, being fixed. Open a support ticket with your latest.log so we can track it.
+
+The replay opens the real Essential menu, so it can show the chats you have now instead of the recorded ones. Check your video for private messages before you share it.
+
 ## Fixed in Keyframe 1.1.0
 
 Update (OneClient: restart the launcher).
